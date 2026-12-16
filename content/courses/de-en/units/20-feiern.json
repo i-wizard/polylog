@@ -1,0 +1,900 @@
+{
+  "id": "20-feiern",
+  "level": "A2",
+  "title": "Celebrations",
+  "description": "Birthdays, weddings and holidays: wish people well, say what you like with gefallen and schmecken, say whose things are with gehören, and give presents with schenken. Then a birthday party.",
+  "icon": "🎉",
+  "vocab": [
+    { "id": "feiern", "text": "feiern", "translations": ["to celebrate", "to party"], "partOfSpeech": "VERB", "pronunciation": "FY-ern", "example": { "text": "Wir feiern am Samstag.", "translation": "We're celebrating on Saturday." } },
+    { "id": "fest", "text": "Fest", "translations": ["festival", "celebration", "party"], "partOfSpeech": "NOUN", "gender": "n", "plural": "Feste", "pronunciation": "fest", "example": { "text": "Das Fest war sehr schön.", "translation": "The celebration was really lovely." } },
+    { "id": "geburtstag", "text": "Geburtstag", "translations": ["birthday"], "partOfSpeech": "NOUN", "gender": "m", "plural": "Geburtstage", "pronunciation": "ge-BOORTS-tahk (long oo)", "example": { "text": "Wann hast du Geburtstag?", "translation": "When is your birthday?" } },
+    { "id": "hochzeit", "text": "Hochzeit", "translations": ["wedding"], "partOfSpeech": "NOUN", "gender": "f", "plural": "Hochzeiten", "pronunciation": "HOKH-tsite (short o, back-of-throat ch)", "example": { "text": "Die Hochzeit ist im Juni.", "translation": "The wedding is in June." } },
+    { "id": "weihnachten", "text": "Weihnachten", "translations": ["Christmas"], "partOfSpeech": "NOUN", "gender": "n", "pronunciation": "VY-nakh-ten (back-of-throat ch)", "example": { "text": "Was machst du an Weihnachten?", "translation": "What are you doing at Christmas?" } },
+    { "id": "ostern", "text": "Ostern", "translations": ["Easter"], "partOfSpeech": "NOUN", "gender": "n", "pronunciation": "OH-stern", "example": { "text": "An Ostern besuchen wir meine Oma.", "translation": "At Easter we visit my grandma." } },
+    { "id": "silvester", "text": "Silvester", "translations": ["New Year's Eve"], "partOfSpeech": "NOUN", "gender": "n", "pronunciation": "zil-VES-ter", "example": { "text": "An Silvester feiern wir mit Freunden.", "translation": "On New Year's Eve we celebrate with friends." } },
+    { "id": "herzlichen-glueckwunsch", "text": "Herzlichen Glückwunsch!", "translations": ["Congratulations!", "Many happy returns!"], "partOfSpeech": "PHRASE", "pronunciation": "HAIRTS-li-khen GLÜK-voonsh (soft ch)", "example": { "text": "Herzlichen Glückwunsch zum Geburtstag!", "translation": "Happy birthday!" } },
+    { "id": "alles-gute", "text": "Alles Gute!", "translations": ["All the best!", "Best wishes!"], "partOfSpeech": "PHRASE", "pronunciation": "AL-les GOO-te", "example": { "text": "Alles Gute zur Hochzeit!", "translation": "All the best for your wedding!" } },
+    { "id": "frohe-weihnachten", "text": "Frohe Weihnachten!", "translations": ["Merry Christmas!", "Happy Christmas!"], "partOfSpeech": "PHRASE", "pronunciation": "FROH-e VY-nakh-ten", "example": { "text": "Frohe Weihnachten, Oma!", "translation": "Merry Christmas, Grandma!" } },
+    { "id": "gefallen", "text": "gefallen", "translations": ["to please (be liked by)", "to please", "to like"], "partOfSpeech": "VERB", "pronunciation": "ge-FAL-len", "example": { "text": "Die Blumen gefallen mir.", "translation": "I like the flowers." } },
+    { "id": "schmecken", "text": "schmecken", "translations": ["to taste (good)", "to taste"], "partOfSpeech": "VERB", "pronunciation": "SHMEK-ken", "example": { "text": "Der Kuchen schmeckt mir.", "translation": "I like the cake." } },
+    { "id": "kuchen", "text": "Kuchen", "translations": ["cake"], "partOfSpeech": "NOUN", "gender": "m", "plural": "Kuchen", "pronunciation": "KOO-khen (long oo, back-of-throat ch)", "example": { "text": "Der Kuchen ist sehr lecker.", "translation": "The cake is very tasty." } },
+    { "id": "blume", "text": "Blume", "translations": ["flower"], "partOfSpeech": "NOUN", "gender": "f", "plural": "Blumen", "pronunciation": "BLOO-me (long oo)", "example": { "text": "Im Garten sind viele Blumen.", "translation": "There are lots of flowers in the garden." } },
+    { "id": "kerze", "text": "Kerze", "translations": ["candle"], "partOfSpeech": "NOUN", "gender": "f", "plural": "Kerzen", "pronunciation": "KAIR-tse", "example": { "text": "Auf dem Kuchen sind zehn Kerzen.", "translation": "There are ten candles on the cake." } },
+    { "id": "gehoeren", "text": "gehören", "translations": ["to belong to", "to belong"], "partOfSpeech": "VERB", "pronunciation": "ge-HÖ-ren (long ö)", "example": { "text": "Das Buch gehört mir.", "translation": "The book is mine." } },
+    { "id": "wem", "text": "wem", "translations": ["to whom (dative of wer)", "whom", "who (dative)"], "partOfSpeech": "QUESTION_WORD", "pronunciation": "vaym", "example": { "text": "Wem gehört das Handy?", "translation": "Whose mobile is this?" } },
+    { "id": "danken", "text": "danken", "translations": ["to thank"], "partOfSpeech": "VERB", "pronunciation": "DAN-ken", "example": { "text": "Ich danke dir!", "translation": "Thank you!" } },
+    { "id": "gratulieren", "text": "gratulieren", "translations": ["to congratulate"], "partOfSpeech": "VERB", "pronunciation": "gra-too-LEE-ren", "example": { "text": "Ich gratuliere dir zum Geburtstag!", "translation": "Happy birthday! (literally: I congratulate you on your birthday)" } },
+    { "id": "geschenk", "text": "Geschenk", "translations": ["present (gift)", "present", "gift"], "partOfSpeech": "NOUN", "gender": "n", "plural": "Geschenke", "pronunciation": "ge-SHENK", "example": { "text": "Das Geschenk ist eine Überraschung.", "translation": "The present is a surprise." } },
+    { "id": "schenken", "text": "schenken", "translations": ["to give (as a present)", "to give"], "partOfSpeech": "VERB", "pronunciation": "SHEN-ken", "example": { "text": "Was schenkst du ihm?", "translation": "What are you giving him?" } },
+    { "id": "bekommen", "text": "bekommen", "translations": ["to get (receive)", "to receive", "to get"], "partOfSpeech": "VERB", "pronunciation": "be-KOM-men", "example": { "text": "Ich habe ein Buch bekommen.", "translation": "I got a book." } },
+    { "id": "einladen", "text": "einladen", "translations": ["to invite"], "partOfSpeech": "VERB", "pronunciation": "INE-lah-den", "example": { "text": "Ich lade dich zu meiner Party ein.", "translation": "I'm inviting you to my party." } },
+    { "id": "einladung", "text": "Einladung", "translations": ["invitation"], "partOfSpeech": "NOUN", "gender": "f", "plural": "Einladungen", "pronunciation": "INE-lah-doong", "example": { "text": "Danke für die Einladung!", "translation": "Thanks for the invitation!" } },
+    { "id": "ueberraschung", "text": "Überraschung", "translations": ["surprise"], "partOfSpeech": "NOUN", "gender": "f", "plural": "Überraschungen", "pronunciation": "ü-ber-RA-shoong (long ü)", "example": { "text": "Das ist eine Überraschung!", "translation": "That's a surprise!" } },
+    { "id": "gast", "text": "Gast", "translations": ["guest"], "partOfSpeech": "NOUN", "gender": "m", "plural": "Gäste", "pronunciation": "gast", "example": { "text": "Die Gäste kommen um acht Uhr.", "translation": "The guests are coming at eight o'clock." } },
+    { "id": "feier", "text": "Feier", "translations": ["celebration (a party)", "party"], "partOfSpeech": "NOUN", "gender": "f", "plural": "Feiern", "pronunciation": "FY-er", "example": { "text": "Die Feier fängt um acht Uhr an.", "translation": "The party starts at eight o'clock." } },
+    { "id": "prost", "text": "Prost!", "translations": ["Cheers!"], "partOfSpeech": "INTERJECTION", "pronunciation": "prohst (long o)", "example": { "text": "Prost! Alles Gute, Tom!", "translation": "Cheers! All the best, Tom!" } }
+  ],
+  "grammarNotes": [
+    {
+      "id": "feiern-occasions",
+      "title": "Celebrations and wishes",
+      "body": "**feiern** (to celebrate) is regular, but the *ich* form is **ich feiere**. Perfekt: *Wir haben **gefeiert**.*\n\nTo ask about a birthday, say **Wann hast du Geburtstag?** (literally *When do you have birthday?*): *Ich habe im Mai Geburtstag.*\n\n*Weihnachten, Ostern* and *Silvester* usually have **no article**. *At Christmas* is **an Weihnachten** (in the north also *zu Weihnachten*).\n\nThe wishes are fixed phrases. To say what they're for, add **zum** (zu + dem) for *der* and *das* words, and **zur** (zu + der) for *die* words, just like *zum Bahnhof, zur Post*: *Herzlichen Glückwunsch **zum** Geburtstag! Alles Gute **zur** Hochzeit!*\n\n*Frohes neues Jahr!* and *Guten Rutsch!* are fixed phrases too: learn them as they are.",
+      "table": [
+        ["Occasion", "What you say"],
+        ["der Geburtstag", "Alles Gute zum Geburtstag!"],
+        ["die Hochzeit", "Herzlichen Glückwunsch zur Hochzeit!"],
+        ["Weihnachten", "Frohe Weihnachten! / Frohes Fest!"],
+        ["Ostern", "Frohe Ostern!"],
+        ["Silvester, before midnight", "Guten Rutsch!"],
+        ["Silvester, after midnight", "Frohes neues Jahr!"],
+        ["raising a glass", "Prost!"]
+      ]
+    },
+    {
+      "id": "feiern-gefallen",
+      "title": "gefallen and schmecken: the thing is the subject",
+      "body": "**gefallen** means *to please*. German turns the sentence round: the thing you like is the **subject**, and the person who likes it is in the **dative**. *Das Kleid gefällt mir* is literally *The dress pleases me*.\n\nSo the verb agrees with the **thing**:\n\n- one thing → **gefällt**: *Die Blume gefällt mir.*\n- more than one → **gefallen**: *Die Blumen gefallen mir.*\n\n**schmecken** (to taste) works the same way for food and drink: *Der Kuchen schmeckt mir.* Use *gefallen* for everything else: clothes, films, cities, parties.\n\nTo ask: **Wie gefällt dir …?** (How do you like …?) and **Schmeckt es dir?** (Do you like it? / Is it nice?). In the Perfekt, both use *haben*: *Wie **hat** dir die Party **gefallen**? Es **hat** gut **geschmeckt**.*",
+      "table": [
+        ["English", "German"],
+        ["I like the dress.", "Das Kleid gefällt mir."],
+        ["I like the flowers.", "Die Blumen gefallen mir."],
+        ["He likes the cake.", "Der Kuchen schmeckt ihm."],
+        ["Do you like Berlin?", "Gefällt dir Berlin?"],
+        ["How did you like it?", "Wie hat es dir gefallen?"]
+      ]
+    },
+    {
+      "id": "feiern-dative-verbs",
+      "title": "Verbs with the dative: gehören, danken, gratulieren",
+      "body": "A few verbs always put the **person** in the **dative**. You know *helfen* from Unit 16. English uses a plain object for most of them, so learn them as a group.\n\n- **gehören** (to belong to) also turns the sentence round, like *gefallen*: *Das Buch gehört **mir**.* = The book is mine.\n- **danken** (to thank) is a bit more formal than *Danke!*\n- **gratulieren** (to congratulate) takes **zum** or **zur** for the occasion: *Ich gratuliere dir **zum** Geburtstag!* Like all *-ieren* verbs, it has no *ge-* in the Perfekt: *Ich habe ihr **gratuliert**.*\n\nTo ask about the dative person, use **wem**, the dative of *wer*: ***Wem** gehört das? **Wem** hilfst du?*",
+      "table": [
+        ["Verb", "Example", "English"],
+        ["helfen", "Ich helfe dir.", "I'm helping you."],
+        ["gefallen", "Das gefällt mir.", "I like it."],
+        ["schmecken", "Der Kuchen schmeckt ihm.", "He likes the cake."],
+        ["gehören", "Das Buch gehört ihr.", "The book is hers."],
+        ["danken", "Ich danke Ihnen.", "Thank you."],
+        ["gratulieren", "Wir gratulieren dir!", "Congratulations!"]
+      ]
+    },
+    {
+      "id": "feiern-dative-nouns",
+      "title": "Nouns in the dative: meinem Vater, meiner Mutter",
+      "body": "Instead of *mir, ihm, ihr*, you can use a noun. It takes the same **dative** forms you know from *mit* in Unit 12:\n\n- *der* and *das* words: **dem, einem, meinem**: *Das gefällt **meinem Vater**.*\n- *die* words: **der, einer, meiner**: *Das gefällt **meiner Mutter**.*\n- plural: **den, meinen**, and the noun adds **-n** if it can: *Ich helfe **meinen Eltern**.*\n\nThe question is **Wem?**: *Wem gehört das Auto? **Meinem Bruder**.*",
+      "table": [
+        ["", "Subject", "Dative: Wem?"],
+        ["der", "der / mein Vater", "dem / meinem Vater"],
+        ["das", "das / mein Kind", "dem / meinem Kind"],
+        ["die", "die / meine Mutter", "der / meiner Mutter"],
+        ["plural", "die / meine Eltern", "den / meinen Eltern"]
+      ]
+    },
+    {
+      "id": "feiern-schenken",
+      "title": "schenken: who gets what",
+      "body": "**schenken** (to give as a present) has **two objects**:\n\n- the **person** who gets it is in the **dative**: *meiner Mutter, dem Kind, ihm*\n- the **thing** is in the **accusative** (the object form): *einen Kuchen, ein Buch, Blumen*\n\nThe person comes **before** the thing, just like English *I'm giving my mother flowers*. That works with *mir, dir, ihm, ihr* too: *Ich schenke **ihm** ein Buch.*\n\nAsk **Was schenkst du ihm?** (the thing) or **Wem schenkst du das?** (the person).\n\n**einladen** (to invite) is different: the person you invite is in the **accusative**, not the dative: *Ich lade meinen Bruder ein. Ich lade **dich** ein.* (*dich* is the object form of *du*; more in the next unit.) It's separable and changes **a → ä** like *fahren*: *Sie **lädt** uns **ein***. Perfekt: *eingeladen*.\n\n**bekommen** is a false friend: it means **to get**, never *to become*. Perfekt: *Ich habe Blumen **bekommen**.*",
+      "table": [
+        ["Giver", "Verb", "Who gets it", "What"],
+        ["Ich", "schenke", "meiner Mutter", "Blumen."],
+        ["Wir", "schenken", "dem Kind", "einen Kuchen."],
+        ["Er", "schenkt", "ihr", "ein Buch."],
+        ["Ich", "schenke", "dir", "eine Kerze."]
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "ce1-feste",
+      "title": "Happy birthday!",
+      "kind": "LEARN",
+      "introduces": ["feiern", "fest", "geburtstag", "hochzeit", "weihnachten", "ostern", "silvester", "herzlichen-glueckwunsch", "alles-gute", "frohe-weihnachten"],
+      "exercises": [
+        {
+          "id": "ce1-e1",
+          "type": "TEACH",
+          "title": "feiern: to celebrate",
+          "body": "**feiern** = to celebrate, to have a party. It's regular, but watch the *ich* form: **ich feiere**. In the Perfekt: *Wir haben **gefeiert**.*\n\n**der Geburtstag** = the birthday. To ask when it is, Germans say **Wann hast du Geburtstag?** (literally *When do you have birthday?*). Answer with *im* + a month, or *am* + a day.\n\nYou already know **die Party** from Unit 14.",
+          "examples": [
+            { "text": "Wann hast du Geburtstag?", "translation": "When is your birthday?" },
+            { "text": "Ich habe im Mai Geburtstag.", "translation": "My birthday is in May." },
+            { "text": "Am Samstag feiere ich meinen Geburtstag.", "translation": "On Saturday I'm celebrating my birthday." },
+            { "text": "Wir haben bis zwei Uhr gefeiert.", "translation": "We partied until two o'clock." }
+          ]
+        },
+        {
+          "id": "ce1-e2",
+          "type": "CLOZE",
+          "before": "Am Samstag",
+          "after": "ich meinen Geburtstag.",
+          "accepted": ["feiere"],
+          "translation": "On Saturday I'm celebrating my birthday.",
+          "hint": "feiern → ich …"
+        },
+        {
+          "id": "ce1-e3",
+          "type": "TEACH",
+          "title": "Weihnachten, Ostern, Silvester",
+          "body": "- **Weihnachten** = Christmas. Germans celebrate mostly on the evening of 24 December.\n- **Ostern** = Easter\n- **Silvester** = New Year's Eve\n- **die Hochzeit** = the wedding\n\n*Weihnachten, Ostern* and *Silvester* are usually used with **no article**. To say *at Christmas* or *on New Year's Eve*, use **an**: *an Weihnachten, an Silvester*. In the north you'll also hear *zu Weihnachten*.",
+          "examples": [
+            { "text": "Was machst du an Weihnachten?", "translation": "What are you doing at Christmas?" },
+            { "text": "An Silvester feiern wir mit Freunden.", "translation": "On New Year's Eve we celebrate with friends." },
+            { "text": "An Ostern besuchen wir meine Oma.", "translation": "At Easter we visit my grandma." },
+            { "text": "Die Hochzeit ist im Juni.", "translation": "The wedding is in June." }
+          ]
+        },
+        {
+          "id": "ce1-e4",
+          "type": "MATCH_PAIRS",
+          "pairs": [
+            { "target": "Weihnachten", "base": "Christmas" },
+            { "target": "Ostern", "base": "Easter" },
+            { "target": "Silvester", "base": "New Year's Eve" },
+            { "target": "die Hochzeit", "base": "the wedding" },
+            { "target": "der Geburtstag", "base": "the birthday" }
+          ]
+        },
+        {
+          "id": "ce1-e5",
+          "type": "MULTIPLE_CHOICE",
+          "instruction": "Which word fits? Was machst du ___ Silvester?",
+          "prompt": "What are you doing on New Year's Eve?",
+          "promptLanguage": "BASE",
+          "options": ["an", "um", "im"],
+          "optionsLanguage": "TARGET",
+          "answerIndex": 0
+        },
+        {
+          "id": "ce1-e6",
+          "type": "TEACH",
+          "title": "Herzlichen Glückwunsch!",
+          "body": "Three fixed wishes:\n\n- **Herzlichen Glückwunsch!** = Congratulations! (literally *heartfelt good wish*)\n- **Alles Gute!** = All the best!\n- **Frohe Weihnachten!** = Merry Christmas! And at Easter: *Frohe Ostern!*\n\nTo say what it's for, add **zum** (zu + dem) for *der* and *das* words, and **zur** (zu + der) for *die* words, just like *zum Bahnhof, zur Post*.",
+          "examples": [
+            { "text": "Herzlichen Glückwunsch zum Geburtstag!", "translation": "Happy birthday!" },
+            { "text": "Alles Gute zum Geburtstag!", "translation": "Happy birthday! (literally: all the best for your birthday)" },
+            { "text": "Herzlichen Glückwunsch zur Hochzeit!", "translation": "Congratulations on your wedding!" },
+            { "text": "Frohe Weihnachten!", "translation": "Merry Christmas!" }
+          ]
+        },
+        {
+          "id": "ce1-e7",
+          "type": "CLOZE",
+          "before": "Herzlichen Glückwunsch",
+          "after": "Geburtstag!",
+          "accepted": ["zum"],
+          "translation": "Happy birthday!",
+          "hint": "zu + dem (der Geburtstag)"
+        },
+        {
+          "id": "ce1-e8",
+          "type": "MULTIPLE_CHOICE",
+          "instruction": "Your friends are getting married. What do you say?",
+          "prompt": "Congratulations on your wedding!",
+          "promptLanguage": "BASE",
+          "options": ["Herzlichen Glückwunsch zum Hochzeit!", "Herzlichen Glückwunsch zur Hochzeit!", "Frohe Hochzeit!"],
+          "optionsLanguage": "TARGET",
+          "answerIndex": 1
+        },
+        {
+          "id": "ce1-e9",
+          "type": "MATCH_PAIRS",
+          "pairs": [
+            { "target": "Herzlichen Glückwunsch!", "base": "Congratulations!" },
+            { "target": "Alles Gute!", "base": "All the best!" },
+            { "target": "Frohe Weihnachten!", "base": "Merry Christmas!" },
+            { "target": "Frohe Ostern!", "base": "Happy Easter!" },
+            { "target": "feiern", "base": "to celebrate" }
+          ]
+        },
+        {
+          "id": "ce1-e10",
+          "type": "TEACH",
+          "title": "das Fest and the New Year",
+          "body": "**das Fest** is a celebration or a festival: a big family party, a town festival, Christmas. At Christmas people also wish each other **Frohes Fest!**\n\nOn **Silvester** you'll hear two wishes. Learn them as fixed phrases:\n\n- before midnight: **Guten Rutsch!** (literally *good slide* into the new year)\n- after midnight: **Frohes neues Jahr!** = Happy New Year!",
+          "examples": [
+            { "text": "Das Fest war toll!", "translation": "The celebration was great!" },
+            { "text": "Frohes Fest!", "translation": "Happy holidays! (at Christmas)" },
+            { "text": "Guten Rutsch!", "translation": "Happy New Year! (said before midnight)" },
+            { "text": "Frohes neues Jahr!", "translation": "Happy New Year!" }
+          ]
+        },
+        {
+          "id": "ce1-e11",
+          "type": "WORD_ORDER",
+          "translation": "What are you doing at Christmas?",
+          "answer": "Was machst du an Weihnachten?",
+          "distractors": ["im", "macht"]
+        },
+        {
+          "id": "ce1-e12",
+          "type": "LISTEN_CHOOSE",
+          "instruction": "Which do you hear?",
+          "options": ["Frohe Weihnachten!", "Frohe Ostern!"],
+          "answerIndex": 1
+        },
+        {
+          "id": "ce1-e13",
+          "type": "TRANSLATE",
+          "source": "When is your birthday? (informal)",
+          "sourceLanguage": "BASE",
+          "accepted": ["Wann hast du Geburtstag?", "Wann ist dein Geburtstag?"]
+        },
+        {
+          "id": "ce1-e14",
+          "type": "TRANSLATE",
+          "source": "An Silvester haben wir bis drei Uhr gefeiert.",
+          "sourceLanguage": "TARGET",
+          "accepted": ["On New Year's Eve we celebrated until three o'clock.", "On New Year's Eve we partied until three o'clock.", "We celebrated until three o'clock on New Year's Eve.", "We partied until three o'clock on New Year's Eve.", "On New Year's Eve we celebrated until three.", "On New Year's Eve we partied until three.", "We celebrated until three on New Year's Eve.", "We partied until three on New Year's Eve.", "On New Year's Eve we celebrated till three o'clock.", "On New Year's Eve we partied till three o'clock."]
+        },
+        {
+          "id": "ce1-e15",
+          "type": "LISTEN_TYPE",
+          "text": "Herzlichen Glückwunsch zum Geburtstag!",
+          "translation": "Happy birthday!"
+        },
+        {
+          "id": "ce1-e16",
+          "type": "SHADOW",
+          "text": "Alles Gute zum Geburtstag! Wann feierst du?",
+          "translation": "Happy birthday! When are you celebrating?",
+          "hint": "Geburtstag: ge-BOORTS-tahk, stress on BOORTS. feierst: FY-erst."
+        }
+      ]
+    },
+    {
+      "id": "ce2-gefallen",
+      "title": "I like it: gefallen and schmecken",
+      "kind": "LEARN",
+      "introduces": ["gefallen", "schmecken", "kuchen", "blume", "kerze"],
+      "exercises": [
+        {
+          "id": "ce2-e1",
+          "type": "TEACH",
+          "title": "Das gefällt mir: now you know why",
+          "body": "You learned **Das gefällt mir** (I like it) in Unit 11 as a fixed phrase. Now you can build it yourself.\n\n**gefallen** means *to please*. The thing you like is the **subject**, and the person who likes it is in the **dative**:\n\n- *Das Kleid gefällt **mir**.* = The dress pleases me. → I like the dress.\n\nSo German says it the other way round from English. *gefallen* changes **a → ä** like *fahren*: *es **gefällt***.",
+          "examples": [
+            { "text": "Das Kleid gefällt mir.", "translation": "I like the dress." },
+            { "text": "Der Mantel gefällt ihm.", "translation": "He likes the coat." },
+            { "text": "Gefällt dir die Jacke?", "translation": "Do you like the jacket?" },
+            { "text": "Die Wohnung gefällt uns sehr gut.", "translation": "We really like the flat." }
+          ]
+        },
+        {
+          "id": "ce2-e2",
+          "type": "MULTIPLE_CHOICE",
+          "instruction": "What does it mean?",
+          "prompt": "Die Jacke gefällt ihr.",
+          "promptLanguage": "TARGET",
+          "options": ["She likes the jacket.", "I like her jacket.", "The jacket likes her."],
+          "optionsLanguage": "BASE",
+          "answerIndex": 0
+        },
+        {
+          "id": "ce2-e3",
+          "type": "CLOZE",
+          "before": "Der Mantel gefällt",
+          "after": ".",
+          "accepted": ["ihm"],
+          "translation": "He likes the coat.",
+          "hint": "er → dative"
+        },
+        {
+          "id": "ce2-e4",
+          "type": "TEACH",
+          "title": "gefällt or gefallen?",
+          "body": "The thing is the subject, so the verb agrees with the **thing**, not the person:\n\n- one thing → **gefällt**: *Die Blume gefällt mir.*\n- more than one → **gefallen**: *Die Blumen gefallen mir.*\n\n**die Blume** = the flower, plural *die Blumen*.\n\nTo ask someone's opinion: **Wie gefällt dir …?** = How do you like …? In the Perfekt, it's *hat … gefallen*.",
+          "examples": [
+            { "text": "Die Blumen gefallen ihr.", "translation": "She likes the flowers." },
+            { "text": "Die Schuhe gefallen mir nicht.", "translation": "I don't like the shoes." },
+            { "text": "Wie gefällt dir Berlin?", "translation": "How do you like Berlin?" },
+            { "text": "Wie hat dir die Party gefallen?", "translation": "How did you like the party?", "hint": "Perfekt: hat … gefallen" }
+          ]
+        },
+        {
+          "id": "ce2-e5",
+          "type": "MULTIPLE_CHOICE",
+          "instruction": "Which form fits? Die Blumen ___ mir.",
+          "prompt": "I like the flowers.",
+          "promptLanguage": "BASE",
+          "options": ["gefällt", "gefallen", "gefalle"],
+          "optionsLanguage": "TARGET",
+          "answerIndex": 1
+        },
+        {
+          "id": "ce2-e6",
+          "type": "CLOZE",
+          "before": "Wie",
+          "after": "dir die Party?",
+          "accepted": ["gefällt"],
+          "translation": "How do you like the party?",
+          "hint": "gefallen, one thing (die Party)"
+        },
+        {
+          "id": "ce2-e7",
+          "type": "TEACH",
+          "title": "schmecken: food you like",
+          "body": "For food and drink, use **schmecken** (to taste) the same way: the food is the subject, the person is in the dative.\n\n- *Der Kuchen schmeckt **mir**.* = I like the cake. (It tastes good to me.)\n- **Schmeckt es dir?** = Do you like it? / Is it nice?\n- *Ja, es schmeckt sehr gut!* or just *Lecker!*\n\n**der Kuchen** = the cake. The plural doesn't change: *zwei Kuchen*.",
+          "examples": [
+            { "text": "Der Kuchen schmeckt mir.", "translation": "I like the cake." },
+            { "text": "Schmeckt es dir?", "translation": "Do you like it? (food)" },
+            { "text": "Ja, es schmeckt sehr gut!", "translation": "Yes, it tastes very good!" },
+            { "text": "Der Kaffee schmeckt ihm nicht.", "translation": "He doesn't like the coffee." }
+          ]
+        },
+        {
+          "id": "ce2-e8",
+          "type": "CLOZE",
+          "before": "Der Kuchen",
+          "after": "mir sehr gut.",
+          "accepted": ["schmeckt"],
+          "translation": "The cake tastes very good to me.",
+          "hint": "food: schmecken"
+        },
+        {
+          "id": "ce2-e9",
+          "type": "TEACH",
+          "title": "Candles, and which verb?",
+          "body": "**die Kerze** = the candle, plural *die Kerzen*. A German birthday cake often has one candle for every year.\n\nWhich verb do you need?\n\n- **schmecken** for food and drink: how it tastes.\n- **gefallen** for everything else: how it looks, a film, a city, a party.\n\n*Der Kuchen **schmeckt** mir* is about the taste. *Der Kuchen **gefällt** mir* means you like how it looks!",
+          "examples": [
+            { "text": "Auf dem Kuchen sind zehn Kerzen.", "translation": "There are ten candles on the cake." },
+            { "text": "Die Kerzen gefallen mir.", "translation": "I like the candles." },
+            { "text": "Der Wein schmeckt uns.", "translation": "We like the wine." }
+          ]
+        },
+        {
+          "id": "ce2-e10",
+          "type": "MULTIPLE_CHOICE",
+          "instruction": "It's about the taste. Which verb fits? Der Salat ___ mir nicht.",
+          "prompt": "I don't like the salad.",
+          "promptLanguage": "BASE",
+          "options": ["gefällt", "schmeckt"],
+          "optionsLanguage": "TARGET",
+          "answerIndex": 1
+        },
+        {
+          "id": "ce2-e11",
+          "type": "MATCH_PAIRS",
+          "pairs": [
+            { "target": "der Kuchen", "base": "the cake" },
+            { "target": "die Blume", "base": "the flower" },
+            { "target": "die Kerze", "base": "the candle" },
+            { "target": "schmecken", "base": "to taste" },
+            { "target": "gefallen", "base": "to please" }
+          ]
+        },
+        {
+          "id": "ce2-e12",
+          "type": "WORD_ORDER",
+          "translation": "She likes the flowers.",
+          "answer": "Die Blumen gefallen ihr.",
+          "distractors": ["gefällt", "sie"]
+        },
+        {
+          "id": "ce2-e13",
+          "type": "TRANSLATE",
+          "source": "Do you like the cake? (informal, about the taste)",
+          "sourceLanguage": "BASE",
+          "accepted": ["Schmeckt dir der Kuchen?", "Schmeckt der Kuchen dir?"]
+        },
+        {
+          "id": "ce2-e14",
+          "type": "TRANSLATE",
+          "source": "Die Schuhe gefallen mir nicht.",
+          "sourceLanguage": "TARGET",
+          "accepted": ["I don't like the shoes.", "I do not like the shoes.", "I don't like those shoes.", "I don't really like the shoes.", "The shoes don't appeal to me."]
+        },
+        {
+          "id": "ce2-e15",
+          "type": "LISTEN_TYPE",
+          "text": "Wie gefällt dir die Party?",
+          "translation": "How do you like the party?"
+        },
+        {
+          "id": "ce2-e16",
+          "type": "SHADOW",
+          "text": "Der Kuchen schmeckt mir. Und die Blumen gefallen mir auch!",
+          "translation": "I like the cake. And I like the flowers too!",
+          "hint": "schmeckt: shmekt. gefallen: ge-FAL-len, stress the middle."
+        }
+      ]
+    },
+    {
+      "id": "ce3-gehoeren",
+      "title": "Whose is this? gehören, danken, gratulieren",
+      "kind": "LEARN",
+      "introduces": ["gehoeren", "wem", "danken", "gratulieren"],
+      "exercises": [
+        {
+          "id": "ce3-e1",
+          "type": "TEACH",
+          "title": "gehören: to belong to",
+          "body": "**gehören** = to belong to. Like *gefallen*, the thing is the subject and the owner is in the **dative**:\n\n- *Das Buch gehört **mir**.* = The book belongs to me. / The book is mine.\n- *Die Schuhe gehören **ihr**.* = The shoes are hers.\n\n**wem** = to whom. It's the dative of **wer** (who). **Wem gehört das?** = Whose is this?",
+          "examples": [
+            { "text": "Wem gehört das Handy?", "translation": "Whose mobile is this?" },
+            { "text": "Das Handy gehört mir.", "translation": "The mobile is mine." },
+            { "text": "Die Jacke gehört ihm.", "translation": "The jacket is his." },
+            { "text": "Die Schlüssel gehören uns.", "translation": "The keys are ours." }
+          ]
+        },
+        {
+          "id": "ce3-e2",
+          "type": "CLOZE",
+          "before": "Wem",
+          "after": "das Buch?",
+          "accepted": ["gehört"],
+          "translation": "Whose is the book?",
+          "hint": "gehören, one thing (das Buch)"
+        },
+        {
+          "id": "ce3-e3",
+          "type": "MULTIPLE_CHOICE",
+          "instruction": "Someone asks you this. Which answer is right?",
+          "prompt": "Wem gehört der Koffer?",
+          "promptLanguage": "TARGET",
+          "options": ["Der Koffer gehört mir.", "Der Koffer gehört ich.", "Ich gehöre den Koffer."],
+          "optionsLanguage": "TARGET",
+          "answerIndex": 0
+        },
+        {
+          "id": "ce3-e4",
+          "type": "TEACH",
+          "title": "wer or wem?",
+          "body": "- **wer** asks about the subject: *Wer kommt heute?*\n- **wem** asks about the person in the dative: *Wem hilfst du? Wem gefällt der Film?*\n\nThe *m* at the end is the same *m* as in *dem* and *ihm*.",
+          "examples": [
+            { "text": "Wer hat heute Geburtstag?", "translation": "Whose birthday is it today?" },
+            { "text": "Wem hilfst du?", "translation": "Who are you helping?" },
+            { "text": "Wem gefällt der Film?", "translation": "Who likes the film?" }
+          ]
+        },
+        {
+          "id": "ce3-e5",
+          "type": "MULTIPLE_CHOICE",
+          "instruction": "Which question word fits? ___ hilfst du?",
+          "prompt": "Who are you helping?",
+          "promptLanguage": "BASE",
+          "options": ["Wer", "Wem", "Was"],
+          "optionsLanguage": "TARGET",
+          "answerIndex": 1
+        },
+        {
+          "id": "ce3-e6",
+          "type": "TEACH",
+          "title": "danken and gratulieren",
+          "body": "Two more verbs put the person in the dative:\n\n- **danken** = to thank: *Ich danke **dir**!* It's a bit more formal than *Danke!* To say what for, add **für** (for): *Ich danke Ihnen für die Blumen.*\n- **gratulieren** = to congratulate: *Ich gratuliere **dir**!* For the occasion, use **zum** or **zur**: *Wir gratulieren dir zum Geburtstag!*\n\nVerbs ending in **-ieren** have no *ge-* in the Perfekt: *Ich habe ihr **gratuliert**.*",
+          "examples": [
+            { "text": "Ich danke dir!", "translation": "Thank you!" },
+            { "text": "Ich danke Ihnen für die Blumen.", "translation": "Thank you for the flowers." },
+            { "text": "Ich gratuliere dir zum Geburtstag!", "translation": "Happy birthday! (literally: I congratulate you on your birthday)" },
+            { "text": "Hast du ihr schon gratuliert?", "translation": "Have you congratulated her yet?" }
+          ]
+        },
+        {
+          "id": "ce3-e7",
+          "type": "CLOZE",
+          "before": "Ich gratuliere",
+          "after": "zum Geburtstag!",
+          "accepted": ["dir"],
+          "translation": "I congratulate you on your birthday!",
+          "hint": "du → dative"
+        },
+        {
+          "id": "ce3-e8",
+          "type": "MATCH_PAIRS",
+          "pairs": [
+            { "target": "gehören", "base": "to belong to" },
+            { "target": "danken", "base": "to thank" },
+            { "target": "gratulieren", "base": "to congratulate" },
+            { "target": "wem", "base": "to whom" },
+            { "target": "helfen", "base": "to help" }
+          ]
+        },
+        {
+          "id": "ce3-e9",
+          "type": "TEACH",
+          "title": "meinem Vater, meiner Mutter",
+          "body": "Instead of a pronoun, you can use a noun in the dative. You know these forms from *mit* in Unit 12:\n\n- *der* and *das* words: **dem, einem, meinem**: *Das gefällt **meinem Vater**.*\n- *die* words: **der, einer, meiner**: *Das gefällt **meiner Mutter**.*\n- plural: **den, meinen**, and the noun adds **-n**: *Ich helfe **meinen Eltern**.*\n\nThe question is still **Wem?**: *Wem gehört das Auto? **Meinem Bruder**.*",
+          "examples": [
+            { "text": "Die Blumen gefallen meiner Mutter.", "translation": "My mother likes the flowers." },
+            { "text": "Das Auto gehört meinem Bruder.", "translation": "The car belongs to my brother." },
+            { "text": "Ich gratuliere dem Chef.", "translation": "I'm congratulating the boss." },
+            { "text": "Wir helfen den Kindern.", "translation": "We're helping the children." }
+          ]
+        },
+        {
+          "id": "ce3-e10",
+          "type": "CLOZE",
+          "before": "Der Kuchen schmeckt",
+          "after": "Vater nicht.",
+          "accepted": ["meinem"],
+          "translation": "My father doesn't like the cake.",
+          "hint": "mein + der Vater, dative"
+        },
+        {
+          "id": "ce3-e11",
+          "type": "MULTIPLE_CHOICE",
+          "instruction": "Which form fits? Das Haus gehört ___ Oma.",
+          "prompt": "The house belongs to my grandma.",
+          "promptLanguage": "BASE",
+          "options": ["meine", "meiner", "meinem"],
+          "optionsLanguage": "TARGET",
+          "answerIndex": 1
+        },
+        {
+          "id": "ce3-e12",
+          "type": "WORD_ORDER",
+          "translation": "The car belongs to my brother.",
+          "answer": "Das Auto gehört meinem Bruder.",
+          "distractors": ["meiner", "gehören"]
+        },
+        {
+          "id": "ce3-e13",
+          "type": "TRANSLATE",
+          "source": "Whose is the jacket?",
+          "sourceLanguage": "BASE",
+          "accepted": ["Wem gehört die Jacke?"]
+        },
+        {
+          "id": "ce3-e14",
+          "type": "TRANSLATE",
+          "source": "Die Blumen gefallen meiner Mutter.",
+          "sourceLanguage": "TARGET",
+          "accepted": ["My mother likes the flowers.", "My mum likes the flowers.", "My mom likes the flowers.", "The flowers please my mother."]
+        },
+        {
+          "id": "ce3-e15",
+          "type": "LISTEN_TYPE",
+          "text": "Wem gehört das Handy?",
+          "translation": "Whose mobile is this?"
+        },
+        {
+          "id": "ce3-e16",
+          "type": "SHADOW",
+          "text": "Ich gratuliere dir zum Geburtstag!",
+          "translation": "Happy birthday! (I congratulate you on your birthday)",
+          "hint": "gratuliere: gra-too-LEE-re, stress on LEE."
+        }
+      ]
+    },
+    {
+      "id": "ce4-schenken",
+      "title": "What are you giving him?",
+      "kind": "LEARN",
+      "introduces": ["geschenk", "schenken", "bekommen", "einladen", "einladung", "ueberraschung"],
+      "exercises": [
+        {
+          "id": "ce4-e1",
+          "type": "TEACH",
+          "title": "schenken: to give a present",
+          "body": "**das Geschenk** = the present. **schenken** = to give something as a present. It's regular.\n\n*schenken* has **two objects**: the person who gets the present, and the present itself.\n\n- the **person** is in the **dative**: *meiner Mutter, ihm*\n- the **thing** is in the **accusative** (the object form): *einen Kuchen, ein Buch, Blumen*",
+          "examples": [
+            { "text": "Ich schenke meiner Mutter Blumen.", "translation": "I'm giving my mother flowers." },
+            { "text": "Was schenkst du ihm?", "translation": "What are you giving him?" },
+            { "text": "Ich schenke ihm ein Buch.", "translation": "I'm giving him a book." }
+          ]
+        },
+        {
+          "id": "ce4-e2",
+          "type": "TEACH",
+          "title": "Who gets what? The order",
+          "body": "In the middle of the sentence, the **person** (dative) comes **before** the **thing** (accusative):\n\n- *Ich schenke **meiner Schwester** **eine Kerze**.*\n- *Wir schenken **dem Kind** **einen Kuchen**.*\n\nThat's the same order as English *I'm giving my sister a candle*. Watch the endings: the person has the dative **-m** or **-r** (*dem, meinem, meiner*), and a *der* word as the thing takes **einen**.",
+          "examples": [
+            { "text": "Ich schenke meiner Schwester eine Kerze.", "translation": "I'm giving my sister a candle." },
+            { "text": "Wir schenken dem Kind einen Kuchen.", "translation": "We're giving the child a cake." },
+            { "text": "Sie schenkt ihrem Freund einen Pullover.", "translation": "She's giving her boyfriend a jumper." }
+          ]
+        },
+        {
+          "id": "ce4-e3",
+          "type": "CLOZE",
+          "before": "Ich schenke",
+          "after": "Mutter Blumen.",
+          "accepted": ["meiner"],
+          "translation": "I'm giving my mother flowers.",
+          "hint": "die Mutter gets the present → dative"
+        },
+        {
+          "id": "ce4-e4",
+          "type": "MULTIPLE_CHOICE",
+          "instruction": "Which is right?",
+          "prompt": "We're giving the child a cake.",
+          "promptLanguage": "BASE",
+          "options": ["Wir schenken das Kind einen Kuchen.", "Wir schenken dem Kind einen Kuchen.", "Wir schenken dem Kind ein Kuchen."],
+          "optionsLanguage": "TARGET",
+          "answerIndex": 1
+        },
+        {
+          "id": "ce4-e5",
+          "type": "WORD_ORDER",
+          "translation": "I'm giving my brother a jumper.",
+          "answer": "Ich schenke meinem Bruder einen Pullover.",
+          "distractors": ["meinen", "ein"]
+        },
+        {
+          "id": "ce4-e6",
+          "type": "TEACH",
+          "title": "Was schenkst du ihm?",
+          "body": "With *mir, dir, ihm, ihr* for the person, the order stays the same: *Ich schenke **ihm** ein Buch. Ich schenke **dir** Blumen.*\n\nTo ask, use **Was** for the thing and **Wem** for the person:\n\n- *Was schenkst du deiner Freundin?*\n- *Wem schenkst du die Blumen?*\n\nFor the occasion, use **zum** or **zu**: *zum Geburtstag, zu Weihnachten*. Perfekt: *Was hast du ihm **geschenkt**?*",
+          "examples": [
+            { "text": "Was schenkst du deiner Freundin zum Geburtstag?", "translation": "What are you giving your girlfriend for her birthday?" },
+            { "text": "Ich schenke ihr eine Kerze.", "translation": "I'm giving her a candle." },
+            { "text": "Wem schenkst du die Blumen?", "translation": "Who are you giving the flowers to?" },
+            { "text": "Was hast du ihm zu Weihnachten geschenkt?", "translation": "What did you give him for Christmas?" }
+          ]
+        },
+        {
+          "id": "ce4-e7",
+          "type": "CLOZE",
+          "before": "Tom hat Geburtstag. Was schenkst du",
+          "after": "?",
+          "accepted": ["ihm"],
+          "translation": "It's Tom's birthday. What are you giving him?",
+          "hint": "er → dative"
+        },
+        {
+          "id": "ce4-e8",
+          "type": "TEACH",
+          "title": "bekommen: to get",
+          "body": "**bekommen** = to get, to receive. Careful: it does **not** mean *become*! Like other verbs starting with *be-*, it has no extra *ge-* in the Perfekt: *Ich habe ein Buch **bekommen**.*\n\n**die Überraschung** = the surprise. **Was für eine Überraschung!** = What a surprise!",
+          "examples": [
+            { "text": "Was hast du zum Geburtstag bekommen?", "translation": "What did you get for your birthday?" },
+            { "text": "Ich habe Blumen bekommen.", "translation": "I got flowers." },
+            { "text": "Das Geschenk ist eine Überraschung.", "translation": "The present is a surprise." },
+            { "text": "Was für eine Überraschung!", "translation": "What a surprise!" }
+          ]
+        },
+        {
+          "id": "ce4-e9",
+          "type": "MULTIPLE_CHOICE",
+          "instruction": "Careful, a false friend! What does it mean?",
+          "prompt": "Ich habe ein Buch bekommen.",
+          "promptLanguage": "TARGET",
+          "options": ["I got a book.", "I became a book.", "I gave a book."],
+          "optionsLanguage": "BASE",
+          "answerIndex": 0
+        },
+        {
+          "id": "ce4-e10",
+          "type": "TEACH",
+          "title": "einladen: to invite",
+          "body": "**einladen** = to invite. It's separable, and changes **a → ä** in the *du* and *er / sie* forms, like *fahren*: *Sie **lädt** ihre Freunde **ein**.* Perfekt: *Ich habe Anna **eingeladen**.*\n\nThe person you invite is in the **accusative** (the object form), not the dative: *Ich lade **meinen** Bruder ein.* For *you*, that's **dich**: *Ich lade **dich** ein.* (*dich* is the object form of *du*; more on it in the next unit.)\n\nTo say what to, use **zu**: *zu meiner Party, zum Abendessen*. **die Einladung** = the invitation.",
+          "examples": [
+            { "text": "Ich lade dich zu meiner Party ein.", "translation": "I'm inviting you to my party." },
+            { "text": "Sie lädt ihre Freunde zum Abendessen ein.", "translation": "She's inviting her friends to dinner." },
+            { "text": "Ich habe Anna eingeladen.", "translation": "I've invited Anna." },
+            { "text": "Danke für die Einladung!", "translation": "Thanks for the invitation!" }
+          ]
+        },
+        {
+          "id": "ce4-e11",
+          "type": "CLOZE",
+          "before": "Lena",
+          "after": "ihre Freunde zu ihrer Party ein.",
+          "accepted": ["lädt"],
+          "translation": "Lena is inviting her friends to her party.",
+          "hint": "einladen → sie … (a → ä)"
+        },
+        {
+          "id": "ce4-e12",
+          "type": "MATCH_PAIRS",
+          "pairs": [
+            { "target": "das Geschenk", "base": "the present" },
+            { "target": "bekommen", "base": "to get" },
+            { "target": "einladen", "base": "to invite" },
+            { "target": "die Einladung", "base": "the invitation" },
+            { "target": "die Überraschung", "base": "the surprise" }
+          ]
+        },
+        {
+          "id": "ce4-e13",
+          "type": "TRANSLATE",
+          "source": "I'm giving my mother flowers.",
+          "sourceLanguage": "BASE",
+          "accepted": ["Ich schenke meiner Mutter Blumen.", "Meiner Mutter schenke ich Blumen.", "Ich schenke meiner Mutter die Blumen."]
+        },
+        {
+          "id": "ce4-e14",
+          "type": "TRANSLATE",
+          "source": "Was hast du zum Geburtstag bekommen?",
+          "sourceLanguage": "TARGET",
+          "accepted": ["What did you get for your birthday?", "What did you receive for your birthday?", "What have you got for your birthday?", "What have you been given for your birthday?", "What were you given for your birthday?"]
+        },
+        {
+          "id": "ce4-e15",
+          "type": "LISTEN_TYPE",
+          "text": "Was schenkst du ihm zum Geburtstag?",
+          "translation": "What are you giving him for his birthday?"
+        },
+        {
+          "id": "ce4-e16",
+          "type": "SHADOW",
+          "text": "Ich lade dich zu meiner Party ein.",
+          "translation": "I'm inviting you to my party.",
+          "hint": "lade: LAH-de, with a long a. Give ein at the end a little weight."
+        }
+      ]
+    },
+    {
+      "id": "ce5-party",
+      "title": "The birthday party",
+      "kind": "PRACTICE",
+      "introduces": ["gast", "feier", "prost"],
+      "exercises": [
+        {
+          "id": "ce5-e1",
+          "type": "TEACH",
+          "title": "Guests and toasts",
+          "body": "- **der Gast** = the guest, plural **die Gäste**\n- **die Feier** = the celebration, the party. A little more formal than *die Party*. A birthday party is a *Geburtstagsfeier*.\n- **Prost!** = Cheers! When you clink glasses, look the other person in the eye. Germans take that seriously!\n\nAnd for giving a present: **Das ist für dich!** = This is for you! (**für** = for.) **die Karte** can also mean a ticket, like *Fahrkarte*.",
+          "examples": [
+            { "text": "Wie viele Gäste kommen?", "translation": "How many guests are coming?" },
+            { "text": "Die Feier ist am Samstag um acht Uhr.", "translation": "The party is on Saturday at eight o'clock." },
+            { "text": "Prost! Alles Gute, Tom!", "translation": "Cheers! All the best, Tom!" },
+            { "text": "Das ist für dich!", "translation": "This is for you!" }
+          ]
+        },
+        {
+          "id": "ce5-e2",
+          "type": "TEACH",
+          "title": "Was schenken wir Tom?",
+          "body": "Max and Lena have been invited to their friend Tom's birthday party. What should they give him? Read along, and tap each line to hear it.",
+          "examples": [
+            { "text": "Lena, Tom hat uns zu seiner Geburtstagsfeier eingeladen! Hier ist die Einladung.", "translation": "Max: Lena, Tom has invited us to his birthday party! Here's the invitation." },
+            { "text": "Toll! Wann ist die Feier?", "translation": "Lena: Great! When is the party?" },
+            { "text": "Am Samstag um acht Uhr, bei ihm zu Hause. Er hat dreißig Gäste eingeladen!", "translation": "Max: On Saturday at eight o'clock, at his place. He's invited thirty guests!" },
+            { "text": "Was schenken wir ihm? Hast du eine Idee?", "translation": "Lena: What shall we give him? Do you have an idea?" },
+            { "text": "Vielleicht ein Buch? Er liest gern.", "translation": "Max: Maybe a book? He likes reading." },
+            { "text": "Hm, Bücher hat er schon viele. Aber er hört gern Musik. Wir schenken ihm zwei Karten für ein Konzert!", "translation": "Lena: Hm, he's already got lots of books. But he likes listening to music. Let's give him two tickets for a concert!" },
+            { "text": "Gute Idee! Konzerte gefallen ihm sehr.", "translation": "Max: Good idea! He really likes concerts." },
+            { "text": "Und ich mache einen Kuchen. Tom isst sehr gern Kuchen.", "translation": "Lena: And I'll make a cake. Tom loves cake." },
+            { "text": "Super! Dann kaufe ich die Kerzen.", "translation": "Max: Great! Then I'll buy the candles." }
+          ]
+        },
+        {
+          "id": "ce5-e3",
+          "type": "MULTIPLE_CHOICE",
+          "instruction": "From the conversation: how many guests has Tom invited?",
+          "prompt": "Wie viele Gäste hat Tom eingeladen?",
+          "promptLanguage": "TARGET",
+          "options": ["thirty", "thirteen", "three"],
+          "optionsLanguage": "BASE",
+          "answerIndex": 0
+        },
+        {
+          "id": "ce5-e4",
+          "type": "MULTIPLE_CHOICE",
+          "instruction": "From the conversation: what are Lena and Max giving Tom?",
+          "prompt": "Was schenken sie Tom?",
+          "promptLanguage": "TARGET",
+          "options": ["a book", "flowers", "two concert tickets"],
+          "optionsLanguage": "BASE",
+          "answerIndex": 2
+        },
+        {
+          "id": "ce5-e5",
+          "type": "CLOZE",
+          "before": "Was schenken wir",
+          "after": "? Hast du eine Idee?",
+          "accepted": ["ihm"],
+          "translation": "What shall we give him? Do you have an idea?",
+          "hint": "Tom → er → dative"
+        },
+        {
+          "id": "ce5-e6",
+          "type": "TEACH",
+          "title": "Auf der Feier",
+          "body": "Saturday evening at Tom's place. Read along, and tap each line to hear it.",
+          "examples": [
+            { "text": "Hallo Tom! Herzlichen Glückwunsch zum Geburtstag!", "translation": "Lena: Hi Tom! Happy birthday!" },
+            { "text": "Danke! Schön, dass ihr gekommen seid!", "translation": "Tom: Thanks! Lovely that you've come!" },
+            { "text": "Alles Gute, Tom! Das ist für dich. Wir schenken dir zwei Karten für ein Konzert.", "translation": "Max: All the best, Tom! This is for you. We're giving you two tickets for a concert." },
+            { "text": "Was für eine Überraschung! Danke, das gefällt mir sehr!", "translation": "Tom: What a surprise! Thank you, I really like it!" },
+            { "text": "Und hier ist der Kuchen. Max, wo sind die Kerzen?", "translation": "Lena: And here's the cake. Max, where are the candles?" },
+            { "text": "Oh nein! Die Kerzen liegen bei mir zu Hause auf dem Tisch!", "translation": "Max: Oh no! The candles are on the table at my place!" },
+            { "text": "Kein Problem! Der Kuchen sieht toll aus. Hm, und er schmeckt mir sehr gut!", "translation": "Tom: No problem! The cake looks great. Mmm, and it tastes really good!" },
+            { "text": "Ich danke euch für die tollen Geschenke. Prost!", "translation": "Tom: Thank you all for the great presents. Cheers!" },
+            { "text": "Prost, Tom! Alles Gute!", "translation": "Lena and Max: Cheers, Tom! All the best!" }
+          ]
+        },
+        {
+          "id": "ce5-e7",
+          "type": "MULTIPLE_CHOICE",
+          "instruction": "From the party: what went wrong?",
+          "prompt": "Max, wo sind die Kerzen?",
+          "promptLanguage": "TARGET",
+          "options": ["The candles are still at Max's place.", "Tom doesn't like the cake.", "Tom doesn't like the present."],
+          "optionsLanguage": "BASE",
+          "answerIndex": 0
+        },
+        {
+          "id": "ce5-e8",
+          "type": "MULTIPLE_CHOICE",
+          "instruction": "Your friend opens the door at her birthday party. What do you say?",
+          "prompt": "Hallo! Schön, dass du da bist!",
+          "promptLanguage": "TARGET",
+          "options": ["Herzlichen Glückwunsch zum Geburtstag!", "Frohe Weihnachten!", "Gute Besserung!"],
+          "optionsLanguage": "TARGET",
+          "answerIndex": 0
+        },
+        {
+          "id": "ce5-e9",
+          "type": "MATCH_PAIRS",
+          "pairs": [
+            { "target": "der Gast", "base": "the guest" },
+            { "target": "die Feier", "base": "the celebration" },
+            { "target": "Prost!", "base": "Cheers!" },
+            { "target": "Das ist für dich!", "base": "This is for you!" },
+            { "target": "Was für eine Überraschung!", "base": "What a surprise!" }
+          ]
+        },
+        {
+          "id": "ce5-e10",
+          "type": "CLOZE",
+          "before": "Ich danke",
+          "after": "für die tollen Geschenke!",
+          "accepted": ["euch"],
+          "translation": "Thank you all for the great presents!",
+          "hint": "ihr → dative"
+        },
+        {
+          "id": "ce5-e11",
+          "type": "WORD_ORDER",
+          "translation": "She's giving her boyfriend a cake.",
+          "answer": "Sie schenkt ihrem Freund einen Kuchen.",
+          "distractors": ["ihren", "ein"]
+        },
+        {
+          "id": "ce5-e12",
+          "type": "LISTEN_CHOOSE",
+          "instruction": "Which do you hear?",
+          "options": ["Der Kuchen schmeckt mir.", "Der Kuchen gefällt mir."],
+          "answerIndex": 0
+        },
+        {
+          "id": "ce5-e13",
+          "type": "TRANSLATE",
+          "source": "Thanks for the invitation!",
+          "sourceLanguage": "BASE",
+          "accepted": ["Danke für die Einladung!", "Vielen Dank für die Einladung!", "Danke schön für die Einladung!", "Ich danke dir für die Einladung!", "Ich danke Ihnen für die Einladung!", "Ich danke euch für die Einladung!"]
+        },
+        {
+          "id": "ce5-e14",
+          "type": "TRANSLATE",
+          "source": "Was schenken wir ihm zum Geburtstag?",
+          "sourceLanguage": "TARGET",
+          "accepted": ["What shall we give him for his birthday?", "What are we giving him for his birthday?", "What should we give him for his birthday?", "What do we give him for his birthday?", "What shall we get him for his birthday?", "What are we getting him for his birthday?", "What should we get him for his birthday?", "What are we going to give him for his birthday?"]
+        },
+        {
+          "id": "ce5-e15",
+          "type": "LISTEN_TYPE",
+          "text": "Ich danke euch für die tollen Geschenke!",
+          "translation": "Thank you all for the great presents!"
+        },
+        {
+          "id": "ce5-e16",
+          "type": "SHADOW",
+          "text": "Herzlichen Glückwunsch zum Geburtstag! Das ist für dich.",
+          "translation": "Happy birthday! This is for you.",
+          "hint": "Herzlichen: HAIRTS-li-khen, soft ch. Glückwunsch: GLÜK-voonsh."
+        }
+      ]
+    }
+  ]
+}

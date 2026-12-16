@@ -1,0 +1,909 @@
+{
+  "id": "21-zusammenleben",
+  "level": "A2",
+  "title": "Living together",
+  "description": "Shared flats, chores and neighbours: talk about cleaning and tidying, and learn reflexive verbs like sich freuen and sich beeilen with mich, dich and sich. Then a new flatmate moves into a WG.",
+  "icon": "🏘️",
+  "vocab": [
+    { "id": "wg", "text": "WG", "translations": ["shared flat (WG)", "shared flat", "flatshare", "flat share"], "partOfSpeech": "NOUN", "gender": "f", "plural": "WGs", "pronunciation": "vay-GAY", "example": { "text": "Ich wohne in einer WG.", "translation": "I live in a shared flat." } },
+    { "id": "mitbewohner", "text": "Mitbewohner", "translations": ["flatmate (male)", "flatmate", "roommate"], "partOfSpeech": "NOUN", "gender": "m", "plural": "Mitbewohner", "pronunciation": "MIT-be-voh-ner (long o)", "example": { "text": "Mein Mitbewohner heißt Ben.", "translation": "My flatmate is called Ben." } },
+    { "id": "mitbewohnerin", "text": "Mitbewohnerin", "translations": ["flatmate (female)", "flatmate", "roommate"], "partOfSpeech": "NOUN", "gender": "f", "plural": "Mitbewohnerinnen", "pronunciation": "MIT-be-voh-ne-rin (long o)", "example": { "text": "Meine Mitbewohnerin kommt aus Österreich.", "translation": "My flatmate comes from Austria." } },
+    { "id": "haushalt", "text": "Haushalt", "translations": ["household", "housework"], "partOfSpeech": "NOUN", "gender": "m", "plural": "Haushalte", "pronunciation": "HOWS-halt (ow as in cow)", "example": { "text": "Wir machen den Haushalt zusammen.", "translation": "We do the housework together." } },
+    { "id": "putzen", "text": "putzen", "translations": ["to clean"], "partOfSpeech": "VERB", "pronunciation": "POOT-sen (short oo)", "example": { "text": "Ich putze heute das Bad.", "translation": "I'm cleaning the bathroom today." } },
+    { "id": "aufraeumen", "text": "aufräumen", "translations": ["to tidy up", "to clear up"], "partOfSpeech": "VERB", "pronunciation": "OWF-roy-men", "example": { "text": "Ich räume mein Zimmer auf.", "translation": "I'm tidying up my room." } },
+    { "id": "spuelen", "text": "spülen", "translations": ["to wash up (the dishes)", "to wash up", "to do the dishes"], "partOfSpeech": "VERB", "pronunciation": "SHPÜ-len (long ü)", "example": { "text": "Wer spült heute?", "translation": "Who's washing up today?" } },
+    { "id": "muell", "text": "Müll", "translations": ["rubbish", "trash", "waste"], "partOfSpeech": "NOUN", "gender": "m", "pronunciation": "mül (short ü)", "example": { "text": "Wir haben viel Müll.", "translation": "We have a lot of rubbish." } },
+    { "id": "den-muell-rausbringen", "text": "den Müll rausbringen", "translations": ["to take out the rubbish", "to take the rubbish out", "to take out the trash"], "partOfSpeech": "PHRASE", "pronunciation": "dayn MÜL ROWS-bring-en", "example": { "text": "Wer bringt heute den Müll raus?", "translation": "Who's taking out the rubbish today?" } },
+    { "id": "teilen", "text": "teilen", "translations": ["to share", "to divide"], "partOfSpeech": "VERB", "pronunciation": "TY-len (ei as in 'eye')", "example": { "text": "Wir teilen die Küche.", "translation": "We share the kitchen." } },
+    { "id": "mich", "text": "mich", "translations": ["me (accusative)", "myself", "me"], "partOfSpeech": "PRONOUN", "pronunciation": "mikh (soft ch)", "example": { "text": "Ich wasche mich.", "translation": "I'm having a wash." } },
+    { "id": "dich", "text": "dich", "translations": ["you (accusative, informal)", "yourself (informal)", "you"], "partOfSpeech": "PRONOUN", "pronunciation": "dikh (soft ch)", "example": { "text": "Beeil dich!", "translation": "Hurry up!" } },
+    { "id": "sich", "text": "sich", "translations": ["himself, herself, themselves (reflexive)", "himself", "herself", "itself", "themselves", "yourself (formal)"], "partOfSpeech": "PRONOUN", "pronunciation": "zikh (soft ch)", "example": { "text": "Er wäscht sich.", "translation": "He's having a wash." } },
+    { "id": "sich-waschen", "text": "sich waschen", "translations": ["to wash (yourself)", "to have a wash", "to get washed"], "partOfSpeech": "VERB", "pronunciation": "zikh VA-shen", "example": { "text": "Du wäschst dich im Bad.", "translation": "You have a wash in the bathroom." } },
+    { "id": "sich-duschen", "text": "sich duschen", "translations": ["to have a shower", "to shower"], "partOfSpeech": "VERB", "pronunciation": "zikh DOO-shen (long oo)", "example": { "text": "Ich dusche mich morgens.", "translation": "I have a shower in the mornings." } },
+    { "id": "sich-anziehen", "text": "sich anziehen", "translations": ["to get dressed", "to dress"], "partOfSpeech": "VERB", "pronunciation": "zikh AN-tsee-en", "example": { "text": "Zieh dich warm an!", "translation": "Dress warmly!" } },
+    { "id": "sich-beeilen", "text": "sich beeilen", "translations": ["to hurry", "to hurry up"], "partOfSpeech": "VERB", "pronunciation": "zikh be-EYE-len", "example": { "text": "Ich muss mich beeilen.", "translation": "I have to hurry." } },
+    { "id": "sauber", "text": "sauber", "translations": ["clean"], "partOfSpeech": "ADJECTIVE", "pronunciation": "ZOW-ber (ow as in cow)", "example": { "text": "Die Küche ist jetzt sauber.", "translation": "The kitchen is clean now." } },
+    { "id": "schmutzig", "text": "schmutzig", "translations": ["dirty"], "partOfSpeech": "ADJECTIVE", "pronunciation": "SHMOOT-sikh (short oo, soft ch)", "example": { "text": "Das Bad ist schmutzig.", "translation": "The bathroom is dirty." } },
+    { "id": "sich-freuen", "text": "sich freuen", "translations": ["to be pleased", "to be happy", "to be glad"], "partOfSpeech": "VERB", "pronunciation": "zikh FROY-en", "example": { "text": "Ich freue mich sehr!", "translation": "I'm really pleased!" } },
+    { "id": "sich-freuen-auf", "text": "sich freuen auf", "translations": ["to look forward to"], "partOfSpeech": "PHRASE", "pronunciation": "zikh FROY-en owf", "example": { "text": "Ich freue mich auf das Wochenende.", "translation": "I'm looking forward to the weekend." } },
+    { "id": "sich-aergern", "text": "sich ärgern", "translations": ["to get annoyed", "to be annoyed", "to be angry"], "partOfSpeech": "VERB", "pronunciation": "zikh AIR-gern", "example": { "text": "Ich ärgere mich über den Müll.", "translation": "I'm annoyed about the rubbish." } },
+    { "id": "sich-interessieren", "text": "sich interessieren für", "translations": ["to be interested in"], "partOfSpeech": "VERB", "pronunciation": "zikh in-te-re-SEE-ren für", "example": { "text": "Ich interessiere mich für Musik.", "translation": "I'm interested in music." } },
+    { "id": "sich-setzen", "text": "sich setzen", "translations": ["to sit down", "to take a seat"], "partOfSpeech": "VERB", "pronunciation": "zikh ZET-sen", "example": { "text": "Setz dich, bitte!", "translation": "Please sit down!" } },
+    { "id": "sich-streiten", "text": "sich streiten", "translations": ["to argue", "to quarrel", "to have an argument"], "partOfSpeech": "VERB", "pronunciation": "zikh SHTRY-ten", "example": { "text": "Wir streiten uns nie.", "translation": "We never argue." } },
+    { "id": "nachbar", "text": "Nachbar", "translations": ["neighbour (male)", "neighbour", "neighbor"], "partOfSpeech": "NOUN", "gender": "m", "plural": "Nachbarn", "pronunciation": "NAKH-bahr (back-of-throat ch, long a)", "example": { "text": "Unser Nachbar ist sehr nett.", "translation": "Our neighbour is very nice." } },
+    { "id": "nachbarin", "text": "Nachbarin", "translations": ["neighbour (female)", "neighbour", "neighbor"], "partOfSpeech": "NOUN", "gender": "f", "plural": "Nachbarinnen", "pronunciation": "NAKH-bah-rin (back-of-throat ch)", "example": { "text": "Die Nachbarin über uns ist laut.", "translation": "The neighbour above us is loud." } },
+    { "id": "ordentlich", "text": "ordentlich", "translations": ["tidy", "neat", "orderly"], "partOfSpeech": "ADJECTIVE", "pronunciation": "OR-dent-likh (soft ch)", "example": { "text": "Mein Mitbewohner ist sehr ordentlich.", "translation": "My flatmate is very tidy." } },
+    { "id": "putzplan", "text": "Putzplan", "translations": ["cleaning rota", "cleaning schedule"], "partOfSpeech": "NOUN", "gender": "m", "plural": "Putzpläne", "pronunciation": "POOTS-plahn (short oo, long a)", "example": { "text": "Hier ist unser Putzplan.", "translation": "Here's our cleaning rota." } },
+    { "id": "kuehlschrank", "text": "Kühlschrank", "translations": ["fridge", "refrigerator"], "partOfSpeech": "NOUN", "gender": "m", "plural": "Kühlschränke", "pronunciation": "KÜL-shrank (long ü)", "example": { "text": "Wir teilen den Kühlschrank.", "translation": "We share the fridge." } }
+  ],
+  "grammarNotes": [
+    {
+      "id": "zusammen-chores",
+      "title": "Chores in a WG",
+      "body": "**die WG** (say *vay-GAY*) is short for **die Wohngemeinschaft**: a flat that several people share. Your flatmate is **der Mitbewohner** or **die Mitbewohnerin**.\n\nThe chores:\n\n- **putzen** = to clean (the bathroom, the kitchen, the windows)\n- **spülen** = to wash up\n- **aufräumen** = to tidy up. It's separable: *Ich **räume** mein Zimmer **auf**.*\n- **den Müll rausbringen** = to take out the rubbish. *raus* means *out*, and it's separable too: *Ich **bringe** den Müll **raus**.*\n- **den Haushalt machen** = to do the housework\n\n**teilen** (to share) takes an object: *Wir teilen **den** Kühlschrank.* To say who with, use **mit** + dative: *Ich teile die Wohnung mit zwei Freunden.*\n\nIn the Perfekt, all of them use **haben**. *putzen, spülen, aufräumen* and *teilen* are regular. *rausbringen* is irregular: **rausgebracht**.",
+      "table": [
+        ["Present", "Perfekt"],
+        ["Ich putze.", "Ich habe geputzt."],
+        ["Ich spüle.", "Ich habe gespült."],
+        ["Ich räume auf.", "Ich habe aufgeräumt."],
+        ["Ich teile.", "Ich habe geteilt."],
+        ["Ich bringe den Müll raus.", "Ich habe den Müll rausgebracht."]
+      ]
+    },
+    {
+      "id": "zusammen-reflexive",
+      "title": "Reflexive verbs: ich wasche mich",
+      "body": "In a **reflexive** sentence, the action goes back to the person doing it: *Ich wasche **mich**.* = I wash (myself). English often leaves *myself* out. German needs the little word every time.\n\nThe pronoun changes with the person:\n\n- **mich** and **dich** are new: the **object** (accusative) forms of *ich* and *du*. They're also used for other objects: *Kennst du **mich**?* You've heard *mich* before in **Freut mich!**, literally *(it) pleases me*.\n- **uns** and **euch** you know from Unit 16.\n- **sich** is only for the reflexive. It's used for *er, sie, es*, for *sie* (they) and for *Sie* (you, formal).\n\nIn the vocab list, these verbs are written with **sich**: *sich waschen*. When you use one, change *sich* to match the person.\n\n**waschen** changes **a → ä** like *fahren*: *du wäschst, er wäscht*.",
+      "table": [
+        ["Person", "Pronoun", "sich waschen"],
+        ["ich", "mich", "wasche mich"],
+        ["du", "dich", "wäschst dich"],
+        ["er / sie / es", "sich", "wäscht sich"],
+        ["wir", "uns", "waschen uns"],
+        ["ihr", "euch", "wascht euch"],
+        ["sie / Sie", "sich", "waschen sich"]
+      ]
+    },
+    {
+      "id": "zusammen-myself",
+      "title": "Myself or someone else?",
+      "body": "Many verbs work both ways. With **mich, dich, sich**, you do it to yourself. With another object, you do it to someone or something else.\n\nThe morning routine is full of reflexive verbs: **sich waschen, sich duschen, sich anziehen** (to get dressed), **sich beeilen** (to hurry). *sich anziehen* is separable, so the *an* goes to the end: *Ich ziehe mich an.*\n\nYou'll also hear *Ich dusche* without *mich*. Both are fine.\n\nFor teeth and hair, German uses **mir** (the dative) and names the body part: **Ich putze mir die Zähne.** = I brush my teeth. Learn it as a chunk for now.",
+      "table": [
+        ["Reflexive", "Not reflexive"],
+        ["Ich wasche mich.", "Ich wasche das Auto."],
+        ["Ich ziehe mich an.", "Ich ziehe das Kind an."],
+        ["Ich ärgere mich.", "Du ärgerst mich."]
+      ]
+    },
+    {
+      "id": "zusammen-feelings",
+      "title": "Feelings: sich freuen, sich ärgern",
+      "body": "Many feelings are reflexive in German. Some come with a fixed little word, and what follows it is in the **accusative**:\n\n- *Ich freue mich **auf** das Wochenende.* = I'm looking forward to the weekend. You'll often hear *aufs* for *auf das*, like *ins* for *in das*.\n- *Ich ärgere mich **über** den Müll.* = I'm annoyed about the rubbish. Here *über* means *about*.\n- *Ich interessiere mich **für** Musik.* = I'm interested in music. *für* means *for*.\n\nIn the **imperative**, the pronoun comes right after the verb: **Setz dich!** **Beeil dich!** (to a friend), **Streitet euch nicht!** (to two friends), **Setzen Sie sich!** (polite).",
+      "table": [
+        ["German", "English"],
+        ["sich freuen", "to be pleased"],
+        ["sich freuen auf …", "to look forward to …"],
+        ["sich ärgern über …", "to be annoyed about …"],
+        ["sich interessieren für …", "to be interested in …"],
+        ["sich streiten mit …", "to argue with …"],
+        ["sich setzen", "to sit down"]
+      ]
+    },
+    {
+      "id": "zusammen-word-order",
+      "title": "Where does the pronoun go?",
+      "body": "The reflexive pronoun stays close to the front of the sentence:\n\n- Normally it comes **right after the verb with the ending**: *Ich **freue mich**.* With a modal verb, that's the modal: *Ich **muss mich** beeilen.*\n- If something else comes first, the verb is still second, then the subject, then the pronoun: *Morgens **dusche ich mich**.*\n- In the **Perfekt**, reflexive verbs always use **haben**, and the pronoun goes after it: *Ich **habe mich** gefreut.* Watch out for **beeilt** (no *ge-*, like *besucht*) and **gestritten**.\n- After **weil** and **dass**, the verb goes to the end, but the pronoun stays near the front, right after the subject: *…, weil ich **mich** beeilen **muss**.*",
+      "table": [
+        ["Sentence", "Example"],
+        ["normal", "Ich freue mich."],
+        ["modal verb", "Ich muss mich beeilen."],
+        ["time first", "Morgens dusche ich mich."],
+        ["Perfekt", "Ich habe mich gefreut."],
+        ["weil / dass", "…, weil ich mich beeilen muss."]
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "lt1-wg",
+      "title": "Life in a WG",
+      "kind": "LEARN",
+      "introduces": ["wg", "mitbewohner", "mitbewohnerin", "haushalt", "putzen", "aufraeumen", "spuelen", "muell", "den-muell-rausbringen", "teilen"],
+      "exercises": [
+        {
+          "id": "lt1-e1",
+          "type": "TEACH",
+          "title": "die WG: a shared flat",
+          "body": "**die WG** (say *vay-GAY*) is short for **die Wohngemeinschaft**: a flat that several people share. Lots of students and young people in Germany live in a WG. The plural is *die WGs*.\n\n- **der Mitbewohner** = the flatmate (a man)\n- **die Mitbewohnerin** = the flatmate (a woman). Plural: *die Mitbewohnerinnen*.\n\n*mit* + *wohnen*: someone you live **with**. After *in*, use the dative: *Ich wohne **in einer** WG.*",
+          "examples": [
+            { "text": "Ich wohne in einer WG.", "translation": "I live in a shared flat." },
+            { "text": "In unserer WG wohnen vier Leute.", "translation": "Four people live in our shared flat." },
+            { "text": "Mein Mitbewohner heißt Ben.", "translation": "My flatmate is called Ben." },
+            { "text": "Meine Mitbewohnerin kommt aus Österreich.", "translation": "My flatmate comes from Austria." }
+          ]
+        },
+        {
+          "id": "lt1-e2",
+          "type": "MATCH_PAIRS",
+          "pairs": [
+            { "target": "die WG", "base": "the shared flat" },
+            { "target": "der Mitbewohner", "base": "the flatmate (man)" },
+            { "target": "die Mitbewohnerin", "base": "the flatmate (woman)" },
+            { "target": "die Küche", "base": "the kitchen" },
+            { "target": "das Bad", "base": "the bathroom" }
+          ]
+        },
+        {
+          "id": "lt1-e3",
+          "type": "TEACH",
+          "title": "teilen: to share",
+          "body": "**teilen** = to share. It's regular: *ich teile, du teilst, er teilt*.\n\nWhat you share is the object, so *der* words take **den**: *Wir teilen **den** Balkon.* To say who you share with, use **mit** + dative: *mit zwei Freunde**n***.",
+          "examples": [
+            { "text": "Wir teilen die Küche und das Bad.", "translation": "We share the kitchen and the bathroom." },
+            { "text": "Ich teile die Wohnung mit zwei Freunden.", "translation": "I share the flat with two friends." },
+            { "text": "Teilst du das Zimmer mit deinem Bruder?", "translation": "Do you share the room with your brother?" }
+          ]
+        },
+        {
+          "id": "lt1-e4",
+          "type": "CLOZE",
+          "before": "Wir",
+          "after": "die Küche und das Bad.",
+          "accepted": ["teilen"],
+          "translation": "We share the kitchen and the bathroom.",
+          "hint": "to share"
+        },
+        {
+          "id": "lt1-e5",
+          "type": "TEACH",
+          "title": "putzen, spülen, aufräumen",
+          "body": "Who does what in the flat? The chores:\n\n- **putzen** = to clean: the bathroom, the kitchen, the windows\n- **spülen** = to wash up, to do the dishes\n- **aufräumen** = to tidy up. It's separable: *Ich **räume** mein Zimmer **auf**.*\n\n**der Haushalt** = the household, and also the housework: **den Haushalt machen** = to do the housework.",
+          "examples": [
+            { "text": "Ich putze heute das Bad.", "translation": "I'm cleaning the bathroom today." },
+            { "text": "Wer spült heute?", "translation": "Who's washing up today?" },
+            { "text": "Ich räume mein Zimmer auf.", "translation": "I'm tidying up my room." },
+            { "text": "Wir machen den Haushalt zusammen.", "translation": "We do the housework together." }
+          ]
+        },
+        {
+          "id": "lt1-e6",
+          "type": "MATCH_PAIRS",
+          "pairs": [
+            { "target": "putzen", "base": "to clean" },
+            { "target": "spülen", "base": "to wash up" },
+            { "target": "aufräumen", "base": "to tidy up" },
+            { "target": "teilen", "base": "to share" },
+            { "target": "den Haushalt machen", "base": "to do the housework" }
+          ]
+        },
+        {
+          "id": "lt1-e7",
+          "type": "MULTIPLE_CHOICE",
+          "instruction": "Which verb fits? Ich ___ heute das Bad.",
+          "prompt": "I'm cleaning the bathroom today.",
+          "promptLanguage": "BASE",
+          "options": ["spüle", "putze", "teile"],
+          "optionsLanguage": "TARGET",
+          "answerIndex": 1
+        },
+        {
+          "id": "lt1-e8",
+          "type": "CLOZE",
+          "before": "Ich räume mein Zimmer",
+          "after": ".",
+          "accepted": ["auf"],
+          "translation": "I'm tidying up my room.",
+          "hint": "aufräumen is separable"
+        },
+        {
+          "id": "lt1-e9",
+          "type": "TEACH",
+          "title": "den Müll rausbringen",
+          "body": "**der Müll** = the rubbish. It has no plural.\n\n**den Müll rausbringen** = to take out the rubbish. *raus* means *out*, and **rausbringen** is separable, like *aufräumen*: *Ich **bringe** den Müll **raus**.*\n\nIn the Perfekt, all the chores use **haben**: *geputzt, gespült, aufgeräumt*. *rausbringen* is irregular: *Ich habe den Müll **rausgebracht**.*",
+          "examples": [
+            { "text": "Wer bringt heute den Müll raus?", "translation": "Who's taking out the rubbish today?" },
+            { "text": "Ich bringe den Müll raus.", "translation": "I'm taking out the rubbish." },
+            { "text": "Ich habe gestern das Bad geputzt.", "translation": "I cleaned the bathroom yesterday." },
+            { "text": "Hast du schon gespült?", "translation": "Have you washed up yet?" },
+            { "text": "Er hat sein Zimmer nicht aufgeräumt.", "translation": "He didn't tidy up his room." }
+          ]
+        },
+        {
+          "id": "lt1-e10",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "Wer bringt heute den Müll raus?",
+          "promptLanguage": "TARGET",
+          "options": ["Who's taking out the rubbish today?", "Who's washing up today?", "Who's cleaning the bathroom today?"],
+          "optionsLanguage": "BASE",
+          "answerIndex": 0
+        },
+        {
+          "id": "lt1-e11",
+          "type": "WORD_ORDER",
+          "translation": "I'm taking out the rubbish.",
+          "answer": "Ich bringe den Müll raus.",
+          "distractors": ["rausbringe", "der"]
+        },
+        {
+          "id": "lt1-e12",
+          "type": "WORD_ORDER",
+          "translation": "I cleaned the bathroom yesterday.",
+          "answer": "Ich habe gestern das Bad geputzt.",
+          "alternatives": ["Ich habe das Bad gestern geputzt."],
+          "distractors": ["putze", "bin"]
+        },
+        {
+          "id": "lt1-e13",
+          "type": "TRANSLATE",
+          "source": "We do the housework together.",
+          "sourceLanguage": "BASE",
+          "accepted": ["Wir machen den Haushalt zusammen.", "Zusammen machen wir den Haushalt."]
+        },
+        {
+          "id": "lt1-e14",
+          "type": "TRANSLATE",
+          "source": "Mein Mitbewohner räumt nie auf.",
+          "sourceLanguage": "TARGET",
+          "accepted": ["My flatmate never tidies up.", "My flatmate never tidies.", "My flatmate never cleans up.", "My roommate never tidies up.", "My roommate never cleans up.", "My flat mate never tidies up."]
+        },
+        {
+          "id": "lt1-e15",
+          "type": "LISTEN_TYPE",
+          "text": "Wir teilen die Küche und das Bad.",
+          "translation": "We share the kitchen and the bathroom."
+        },
+        {
+          "id": "lt1-e16",
+          "type": "SHADOW",
+          "text": "Ich wohne in einer WG. Wir teilen die Küche.",
+          "translation": "I live in a shared flat. We share the kitchen.",
+          "hint": "WG: vay-GAY, with the stress on GAY. teilen: TY-len, the ei sounds like English 'eye'."
+        }
+      ]
+    },
+    {
+      "id": "lt2-mich",
+      "title": "I wash myself: mich, dich, sich",
+      "kind": "LEARN",
+      "introduces": ["sauber", "schmutzig", "mich", "dich", "sich", "sich-waschen", "sich-duschen", "sich-anziehen", "sich-beeilen"],
+      "exercises": [
+        {
+          "id": "lt2-e1",
+          "type": "TEACH",
+          "title": "sauber and schmutzig",
+          "body": "- **sauber** = clean\n- **schmutzig** = dirty\n\nDon't mix up **sauber** (clean, the adjective) with **putzen** (to clean, the verb): *Ich putze das Bad, dann ist es sauber.*\n\nAfter *sein* there's no ending. Before a noun, the endings from Unit 18 apply: *die schmutzig**en** Tassen*.",
+          "examples": [
+            { "text": "Die Küche ist jetzt sauber.", "translation": "The kitchen is clean now." },
+            { "text": "Das Bad ist sehr schmutzig.", "translation": "The bathroom is very dirty." },
+            { "text": "Die schmutzigen Tassen stehen auf dem Tisch.", "translation": "The dirty cups are on the table." },
+            { "text": "Ich putze das Bad, dann ist es sauber.", "translation": "I'll clean the bathroom, then it'll be clean." }
+          ]
+        },
+        {
+          "id": "lt2-e2",
+          "type": "MULTIPLE_CHOICE",
+          "instruction": "Which word fits? Das Bad ist ___. Kannst du es putzen?",
+          "prompt": "The bathroom is dirty. Can you clean it?",
+          "promptLanguage": "BASE",
+          "options": ["sauber", "schmutzig", "gemütlich"],
+          "optionsLanguage": "TARGET",
+          "answerIndex": 1
+        },
+        {
+          "id": "lt2-e3",
+          "type": "TEACH",
+          "title": "Ich wasche mich: myself",
+          "body": "**waschen** = to wash. It changes **a → ä** like *fahren*: *du **wäschst**, er **wäscht***.\n\nYou can wash something else: *Ich wasche **das Auto**.* Or you can wash yourself. Then the object is *you*, and German says **mich** (me): *Ich wasche **mich**.* = I have a wash.\n\nThis is a **reflexive verb**: the action goes back to the person doing it. English often leaves *myself* out, but German needs the little word every time.",
+          "examples": [
+            { "text": "Ich wasche das Auto.", "translation": "I'm washing the car." },
+            { "text": "Ich wasche mich.", "translation": "I'm having a wash.", "hint": "literally: I wash myself" },
+            { "text": "Du wäschst dich.", "translation": "You're having a wash." },
+            { "text": "Er wäscht sich.", "translation": "He's having a wash." }
+          ]
+        },
+        {
+          "id": "lt2-e4",
+          "type": "TEACH",
+          "title": "mich, dich, sich, uns, euch",
+          "body": "**mich** and **dich** are the **object** forms (the accusative) of *ich* and *du*. You've heard *mich* before: **Freut mich!** literally means *(it) pleases me*. They work for other objects too: *Kennst du **mich**?*\n\nFor **wir** and **ihr**, use *uns* and *euch*, which you know from Unit 16.\n\n**sich** is only for the reflexive. Use it for *er, sie, es*, for *sie* (they) and for *Sie* (you, formal).",
+          "examples": [
+            { "text": "ich wasche mich, du wäschst dich", "translation": "I have a wash, you have a wash" },
+            { "text": "er / sie / es wäscht sich", "translation": "he / she / it has a wash" },
+            { "text": "wir waschen uns, ihr wascht euch", "translation": "we have a wash, you all have a wash" },
+            { "text": "sie / Sie waschen sich", "translation": "they have a wash / you have a wash (formal)" },
+            { "text": "Kennst du mich?", "translation": "Do you know me?", "hint": "mich as a normal object" }
+          ]
+        },
+        {
+          "id": "lt2-e5",
+          "type": "MATCH_PAIRS",
+          "pairs": [
+            { "target": "mich", "base": "myself" },
+            { "target": "dich", "base": "yourself (informal)" },
+            { "target": "sich", "base": "himself, herself" },
+            { "target": "uns", "base": "ourselves" },
+            { "target": "euch", "base": "yourselves (informal)" }
+          ]
+        },
+        {
+          "id": "lt2-e6",
+          "type": "MULTIPLE_CHOICE",
+          "instruction": "Which word fits? Er wäscht ___.",
+          "prompt": "He's having a wash.",
+          "promptLanguage": "BASE",
+          "options": ["mich", "dich", "sich"],
+          "optionsLanguage": "TARGET",
+          "answerIndex": 2
+        },
+        {
+          "id": "lt2-e7",
+          "type": "TEACH",
+          "title": "sich duschen, sich anziehen",
+          "body": "More reflexive verbs for your morning:\n\n- **sich duschen** = to have a shower: *Ich dusche mich.* You'll also hear just *Ich dusche.*\n- **sich anziehen** = to get dressed. It's separable: the *an* goes to the end, and **mich** comes right after the verb: *Ich **ziehe mich** an.*\n\nIn the vocab list, these verbs are written with **sich**. When you use one, change *sich* to match the person.",
+          "examples": [
+            { "text": "Ich dusche mich morgens.", "translation": "I have a shower in the mornings." },
+            { "text": "Ziehst du dich an?", "translation": "Are you getting dressed?" },
+            { "text": "Er zieht sich an.", "translation": "He's getting dressed." },
+            { "text": "Wir ziehen uns warm an.", "translation": "We dress warmly." }
+          ]
+        },
+        {
+          "id": "lt2-e8",
+          "type": "CLOZE",
+          "before": "Du ziehst",
+          "after": "warm an.",
+          "accepted": ["dich"],
+          "translation": "You dress warmly.",
+          "hint": "du → …"
+        },
+        {
+          "id": "lt2-e9",
+          "type": "TEACH",
+          "title": "Myself or someone else?",
+          "body": "Many verbs work both ways. With **mich, dich, sich**, you do it to yourself. With another object, you do it to someone or something else:\n\n- *Ich wasche **mich**.* = I have a wash.\n- *Ich wasche **das Auto**.* = I wash the car.\n- *Ich ziehe **mich** an.* = I get dressed.\n- *Ich ziehe **das Kind** an.* = I dress the child.\n\nFor teeth, German uses **mir** and names the body part: **Ich putze mir die Zähne.** = I brush my teeth. Learn it as a chunk for now.",
+          "examples": [
+            { "text": "Ich ziehe mich an.", "translation": "I'm getting dressed." },
+            { "text": "Die Mutter zieht das Kind an.", "translation": "The mother is dressing the child." },
+            { "text": "Ich putze mir die Zähne.", "translation": "I'm brushing my teeth.", "hint": "a chunk: mir, not mich" }
+          ]
+        },
+        {
+          "id": "lt2-e10",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "Ich ziehe das Kind an.",
+          "promptLanguage": "TARGET",
+          "options": ["I'm getting dressed.", "I'm dressing the child.", "The child is getting dressed."],
+          "optionsLanguage": "BASE",
+          "answerIndex": 1
+        },
+        {
+          "id": "lt2-e11",
+          "type": "TEACH",
+          "title": "sich beeilen: to hurry",
+          "body": "**sich beeilen** = to hurry. Say both e's: *be-EYE-len*.\n\nWith a modal verb, the pronoun comes right after the modal, and *beeilen* waits at the end: *Ich **muss mich** beeilen.*\n\nIn the imperative, the pronoun comes right after the verb: **Beeil dich!** = Hurry up! (to a friend). Politely: **Beeilen Sie sich!**",
+          "examples": [
+            { "text": "Ich muss mich beeilen.", "translation": "I have to hurry." },
+            { "text": "Beeil dich! Der Bus kommt.", "translation": "Hurry up! The bus is coming." },
+            { "text": "Wir müssen uns beeilen.", "translation": "We have to hurry." },
+            { "text": "Beeilen Sie sich, bitte!", "translation": "Please hurry!" }
+          ]
+        },
+        {
+          "id": "lt2-e12",
+          "type": "WORD_ORDER",
+          "translation": "I have to hurry.",
+          "answer": "Ich muss mich beeilen.",
+          "distractors": ["mir", "dich"]
+        },
+        {
+          "id": "lt2-e13",
+          "type": "TRANSLATE",
+          "source": "Hurry up! The bus is coming. (to a friend)",
+          "sourceLanguage": "BASE",
+          "accepted": ["Beeil dich! Der Bus kommt.", "Beeile dich! Der Bus kommt.", "Beeil dich, der Bus kommt!", "Beeile dich, der Bus kommt!"]
+        },
+        {
+          "id": "lt2-e14",
+          "type": "TRANSLATE",
+          "source": "Er wäscht sich und zieht sich an.",
+          "sourceLanguage": "TARGET",
+          "accepted": ["He has a wash and gets dressed.", "He's having a wash and getting dressed.", "He washes and gets dressed.", "He washes himself and gets dressed.", "He gets washed and gets dressed.", "He gets washed and dressed.", "He is having a wash and getting dressed.", "He's washing and getting dressed.", "He washes and dresses."]
+        },
+        {
+          "id": "lt2-e15",
+          "type": "LISTEN_TYPE",
+          "text": "Ich dusche mich und dann ziehe ich mich an.",
+          "translation": "I have a shower and then I get dressed."
+        },
+        {
+          "id": "lt2-e16",
+          "type": "SHADOW",
+          "text": "Beeil dich! Wir müssen uns beeilen.",
+          "translation": "Hurry up! We have to hurry.",
+          "hint": "beeilen: be-EYE-len, with a tiny break between be and eilen. dich: soft ch, like a whispered 'hee'."
+        }
+      ]
+    },
+    {
+      "id": "lt3-feelings",
+      "title": "Pleased, annoyed, interested",
+      "kind": "LEARN",
+      "introduces": ["sich-freuen", "sich-freuen-auf", "sich-aergern", "sich-interessieren", "sich-setzen", "sich-streiten"],
+      "exercises": [
+        {
+          "id": "lt3-e1",
+          "type": "TEACH",
+          "title": "sich freuen: to be pleased",
+          "body": "**sich freuen** = to be pleased, to be happy about something. *Ich freue **mich**!* = I'm so pleased! It's the same verb as in **Freut mich!** (Nice to meet you).\n\nWith **auf**, it means **to look forward to**: *Ich freue mich **auf** das Wochenende.* After *auf* here, use the **accusative**: *den, die, das*. You'll often hear *aufs* for *auf das*, like *ins* for *in das*.",
+          "examples": [
+            { "text": "Ich freue mich sehr!", "translation": "I'm really pleased!" },
+            { "text": "Wir freuen uns.", "translation": "We're happy." },
+            { "text": "Ich freue mich auf das Wochenende.", "translation": "I'm looking forward to the weekend." },
+            { "text": "Freust du dich auf den Urlaub?", "translation": "Are you looking forward to the holiday?" }
+          ]
+        },
+        {
+          "id": "lt3-e2",
+          "type": "CLOZE",
+          "before": "Ich freue mich",
+          "after": "das Wochenende.",
+          "accepted": ["auf"],
+          "translation": "I'm looking forward to the weekend.",
+          "hint": "to look forward to = sich freuen …"
+        },
+        {
+          "id": "lt3-e3",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "Wir freuen uns auf den Urlaub.",
+          "promptLanguage": "TARGET",
+          "options": ["We're on holiday.", "We're looking forward to the holiday.", "We're booking the holiday."],
+          "optionsLanguage": "BASE",
+          "answerIndex": 1
+        },
+        {
+          "id": "lt3-e4",
+          "type": "TEACH",
+          "title": "sich ärgern: to get annoyed",
+          "body": "**sich ärgern** = to get annoyed, to be angry. The reason comes after **über** + accusative. Here *über* means *about*: *Ich ärgere mich **über** den Müll.*\n\nWithout *sich*, **ärgern** means to annoy someone else: *Du ärgerst **mich**!* = You're annoying me!",
+          "examples": [
+            { "text": "Ich ärgere mich über meinen Mitbewohner.", "translation": "I'm annoyed with my flatmate." },
+            { "text": "Ärgerst du dich?", "translation": "Are you annoyed?" },
+            { "text": "Er ärgert sich über das Wetter.", "translation": "He's annoyed about the weather." },
+            { "text": "Du ärgerst mich!", "translation": "You're annoying me!" }
+          ]
+        },
+        {
+          "id": "lt3-e5",
+          "type": "MATCH_PAIRS",
+          "pairs": [
+            { "target": "Ich freue mich.", "base": "I'm pleased." },
+            { "target": "Ich freue mich auf …", "base": "I'm looking forward to …" },
+            { "target": "Ich ärgere mich.", "base": "I'm annoyed." },
+            { "target": "Du ärgerst mich.", "base": "You're annoying me." },
+            { "target": "Ärgerst du dich?", "base": "Are you annoyed?" }
+          ]
+        },
+        {
+          "id": "lt3-e6",
+          "type": "TEACH",
+          "title": "sich interessieren für",
+          "body": "**sich interessieren für** = to be interested in. **für** means *for*, and the thing after it is in the accusative: *Ich interessiere mich **für** Musik.*\n\nYou know the adjective from Unit 19: *Das ist interessant.*",
+          "examples": [
+            { "text": "Ich interessiere mich für Musik.", "translation": "I'm interested in music." },
+            { "text": "Interessierst du dich für Fußball?", "translation": "Are you interested in football?" },
+            { "text": "Mein Bruder interessiert sich für Computer.", "translation": "My brother is interested in computers." },
+            { "text": "Wir interessieren uns für die Wohnung.", "translation": "We're interested in the flat." }
+          ]
+        },
+        {
+          "id": "lt3-e7",
+          "type": "CLOZE",
+          "before": "Interessierst du",
+          "after": "für Musik?",
+          "accepted": ["dich"],
+          "translation": "Are you interested in music?",
+          "hint": "du → …"
+        },
+        {
+          "id": "lt3-e8",
+          "type": "MULTIPLE_CHOICE",
+          "instruction": "Which word fits? Mein Bruder interessiert sich ___ Fußball.",
+          "prompt": "My brother is interested in football.",
+          "promptLanguage": "BASE",
+          "options": ["auf", "für", "über"],
+          "optionsLanguage": "TARGET",
+          "answerIndex": 1
+        },
+        {
+          "id": "lt3-e9",
+          "type": "TEACH",
+          "title": "sich setzen, sich streiten",
+          "body": "- **sich setzen** = to sit down. To invite someone, use the imperative: **Setz dich!** (to a friend), **Setzen Sie sich!** (polite).\n- **sich streiten** = to argue, to quarrel. It's often used with *wir*, so the pronoun is **uns**: *Wir streiten uns nie.* To say who with, use **mit** + dative: *Ich streite mich mit meinem Bruder.*\n\nTo two friends: **Streitet euch nicht!** = Don't argue!",
+          "examples": [
+            { "text": "Setz dich, bitte!", "translation": "Please sit down!" },
+            { "text": "Setzen Sie sich, bitte!", "translation": "Please take a seat. (polite)" },
+            { "text": "Wir streiten uns nie.", "translation": "We never argue." },
+            { "text": "Die Kinder streiten sich oft.", "translation": "The children often argue." }
+          ]
+        },
+        {
+          "id": "lt3-e10",
+          "type": "MULTIPLE_CHOICE",
+          "instruction": "Your new flatmate comes into the kitchen. You want her to sit down. What do you say?",
+          "prompt": "Sit down! (to a friend)",
+          "promptLanguage": "BASE",
+          "options": ["Setz dich!", "Setz mich!", "Setzt sich!"],
+          "optionsLanguage": "TARGET",
+          "answerIndex": 0
+        },
+        {
+          "id": "lt3-e11",
+          "type": "CLOZE",
+          "before": "Wir streiten",
+          "after": "nie.",
+          "accepted": ["uns"],
+          "translation": "We never argue.",
+          "hint": "wir → …"
+        },
+        {
+          "id": "lt3-e12",
+          "type": "WORD_ORDER",
+          "translation": "I'm looking forward to the weekend.",
+          "answer": "Ich freue mich auf das Wochenende.",
+          "distractors": ["mir", "für"]
+        },
+        {
+          "id": "lt3-e13",
+          "type": "TRANSLATE",
+          "source": "Are you interested in music? (informal)",
+          "sourceLanguage": "BASE",
+          "accepted": ["Interessierst du dich für Musik?"]
+        },
+        {
+          "id": "lt3-e14",
+          "type": "TRANSLATE",
+          "source": "Ich ärgere mich über meinen Mitbewohner.",
+          "sourceLanguage": "TARGET",
+          "accepted": ["I'm annoyed with my flatmate.", "I am annoyed with my flatmate.", "I'm annoyed at my flatmate.", "I'm annoyed about my flatmate.", "I'm angry with my flatmate.", "I'm angry at my flatmate.", "I am angry with my flatmate.", "I get annoyed with my flatmate.", "I'm annoyed with my roommate.", "I'm angry with my roommate."]
+        },
+        {
+          "id": "lt3-e15",
+          "type": "LISTEN_TYPE",
+          "text": "Wir freuen uns auf den Urlaub.",
+          "translation": "We're looking forward to the holiday."
+        },
+        {
+          "id": "lt3-e16",
+          "type": "SHADOW",
+          "text": "Ich freue mich auf das Wochenende.",
+          "translation": "I'm looking forward to the weekend.",
+          "hint": "freue: FROY-e. eu sounds like the oy in 'boy'."
+        }
+      ]
+    },
+    {
+      "id": "lt4-neighbours",
+      "title": "Neighbours: where does mich go?",
+      "kind": "LEARN",
+      "introduces": ["nachbar", "nachbarin", "ordentlich"],
+      "exercises": [
+        {
+          "id": "lt4-e1",
+          "type": "TEACH",
+          "title": "Nachbarn",
+          "body": "**der Nachbar** = the neighbour (a man). The plural is **die Nachbarn**. A woman is **die Nachbarin**.\n\n**ordentlich** = tidy, neat. It's for people and for rooms. The opposite is *unordentlich* (untidy).",
+          "examples": [
+            { "text": "Unser Nachbar ist sehr nett.", "translation": "Our neighbour is very nice." },
+            { "text": "Die Nachbarin über uns ist laut.", "translation": "The neighbour above us is loud." },
+            { "text": "Die Nachbarn sind sehr freundlich.", "translation": "The neighbours are very friendly." },
+            { "text": "Mein Mitbewohner ist sehr ordentlich.", "translation": "My flatmate is very tidy." }
+          ]
+        },
+        {
+          "id": "lt4-e2",
+          "type": "MATCH_PAIRS",
+          "pairs": [
+            { "target": "der Nachbar", "base": "the neighbour (man)" },
+            { "target": "die Nachbarin", "base": "the neighbour (woman)" },
+            { "target": "die Nachbarn", "base": "the neighbours" },
+            { "target": "ordentlich", "base": "tidy" },
+            { "target": "schmutzig", "base": "dirty" }
+          ]
+        },
+        {
+          "id": "lt4-e3",
+          "type": "TEACH",
+          "title": "Where does the pronoun go?",
+          "body": "The reflexive pronoun goes **right after the verb with the ending**: *Ich **freue mich**.* With a modal verb, that's the modal: *Ich **muss mich** beeilen.*\n\nWhen the sentence starts with something else, like a time, the verb is still second. Then comes the subject, and the pronoun follows straight after it:\n\n- *Morgens **dusche ich mich**.*\n- *Heute **ziehe ich mich** warm an.*",
+          "examples": [
+            { "text": "Morgens dusche ich mich.", "translation": "In the mornings I have a shower." },
+            { "text": "Heute ziehe ich mich warm an.", "translation": "Today I'm dressing warmly." },
+            { "text": "Am Wochenende streiten wir uns nie.", "translation": "At the weekend we never argue." },
+            { "text": "Jetzt muss ich mich beeilen.", "translation": "Now I have to hurry." }
+          ]
+        },
+        {
+          "id": "lt4-e4",
+          "type": "MULTIPLE_CHOICE",
+          "instruction": "Which sentence is right?",
+          "prompt": "In the mornings I have a shower.",
+          "promptLanguage": "BASE",
+          "options": ["Morgens ich dusche mich.", "Morgens dusche ich mich.", "Morgens dusche mich ich."],
+          "optionsLanguage": "TARGET",
+          "answerIndex": 1
+        },
+        {
+          "id": "lt4-e5",
+          "type": "WORD_ORDER",
+          "translation": "Today I'm dressing warmly.",
+          "answer": "Heute ziehe ich mich warm an.",
+          "distractors": ["mir", "anziehe"]
+        },
+        {
+          "id": "lt4-e6",
+          "type": "TEACH",
+          "title": "In the Perfekt: Ich habe mich gefreut",
+          "body": "Reflexive verbs always use **haben** in the Perfekt. The pronoun goes right after *haben*, and the participle goes to the end as usual:\n\n- *Ich **habe mich** sehr **gefreut**.*\n- *Sie **hat sich** über die Nachbarn **geärgert**.*\n- *Wir **haben uns** **gestritten**.* (irregular: streiten → gestritten)\n\nTwo more: **beeilt** has no *ge-*, like *besucht*. And **angezogen**: *Ich habe mich angezogen.*",
+          "examples": [
+            { "text": "Ich habe mich sehr gefreut.", "translation": "I was very pleased." },
+            { "text": "Wir haben uns gestern gestritten.", "translation": "We had an argument yesterday." },
+            { "text": "Hast du dich schon angezogen?", "translation": "Have you got dressed yet?" },
+            { "text": "Er hat sich beeilt.", "translation": "He hurried." }
+          ]
+        },
+        {
+          "id": "lt4-e7",
+          "type": "CLOZE",
+          "before": "Ich habe",
+          "after": "sehr gefreut.",
+          "accepted": ["mich"],
+          "translation": "I was very pleased.",
+          "hint": "ich → …"
+        },
+        {
+          "id": "lt4-e8",
+          "type": "MULTIPLE_CHOICE",
+          "instruction": "Which form fits? Wir ___ uns gestern gestritten.",
+          "prompt": "We had an argument yesterday.",
+          "promptLanguage": "BASE",
+          "options": ["sind", "haben", "hatten"],
+          "optionsLanguage": "TARGET",
+          "answerIndex": 1
+        },
+        {
+          "id": "lt4-e9",
+          "type": "TEACH",
+          "title": "After weil and dass",
+          "body": "After **weil** and **dass**, the verb goes to the end, as you know. But the pronoun **stays near the front**, right after the subject:\n\n- *…, weil ich **mich** beeilen **muss**.*\n- *…, dass er **sich** über die Nachbarn **ärgert**.*",
+          "examples": [
+            { "text": "Ich kann nicht frühstücken, weil ich mich beeilen muss.", "translation": "I can't have breakfast because I have to hurry." },
+            { "text": "Ich glaube, dass er sich über die Nachbarn ärgert.", "translation": "I think that he's annoyed with the neighbours." },
+            { "text": "Ich hoffe, dass du dich auf das Wochenende freust.", "translation": "I hope that you're looking forward to the weekend." },
+            { "text": "Sie sagt, dass sie sich für Musik interessiert.", "translation": "She says that she's interested in music." }
+          ]
+        },
+        {
+          "id": "lt4-e10",
+          "type": "WORD_ORDER",
+          "translation": "I can't have breakfast because I have to hurry.",
+          "answer": "Ich kann nicht frühstücken, weil ich mich beeilen muss.",
+          "distractors": ["mir", "beeile"]
+        },
+        {
+          "id": "lt4-e11",
+          "type": "MULTIPLE_CHOICE",
+          "instruction": "Which sentence is right?",
+          "prompt": "I think that he's annoyed.",
+          "promptLanguage": "BASE",
+          "options": ["Ich glaube, dass er sich ärgert.", "Ich glaube, dass er ärgert sich.", "Ich glaube, dass sich ärgert er."],
+          "optionsLanguage": "TARGET",
+          "answerIndex": 0
+        },
+        {
+          "id": "lt4-e12",
+          "type": "CLOZE",
+          "before": "Ich hoffe, dass du",
+          "after": "auf das Wochenende freust.",
+          "accepted": ["dich"],
+          "translation": "I hope that you're looking forward to the weekend.",
+          "hint": "du → …"
+        },
+        {
+          "id": "lt4-e13",
+          "type": "TRANSLATE",
+          "source": "We had an argument yesterday.",
+          "sourceLanguage": "BASE",
+          "accepted": ["Wir haben uns gestern gestritten.", "Gestern haben wir uns gestritten.", "Wir haben gestern gestritten.", "Gestern haben wir gestritten."]
+        },
+        {
+          "id": "lt4-e14",
+          "type": "TRANSLATE",
+          "source": "Unsere Nachbarin ist sehr ordentlich und freundlich.",
+          "sourceLanguage": "TARGET",
+          "accepted": ["Our neighbour is very tidy and friendly.", "Our neighbor is very tidy and friendly.", "Our neighbour is very neat and friendly.", "Our neighbor is very neat and friendly.", "Our neighbour's very tidy and friendly."]
+        },
+        {
+          "id": "lt4-e15",
+          "type": "LISTEN_TYPE",
+          "text": "Morgens dusche ich mich und ziehe mich an.",
+          "translation": "In the mornings I have a shower and get dressed."
+        },
+        {
+          "id": "lt4-e16",
+          "type": "SHADOW",
+          "text": "Ich habe mich sehr gefreut.",
+          "translation": "I was very pleased.",
+          "hint": "gefreut: ge-FROYT, with the stress on FROYT. mich: soft ch."
+        }
+      ]
+    },
+    {
+      "id": "lt5-new-flatmate",
+      "title": "A new flatmate",
+      "kind": "PRACTICE",
+      "introduces": ["putzplan", "kuehlschrank"],
+      "exercises": [
+        {
+          "id": "lt5-e1",
+          "type": "TEACH",
+          "title": "Der Putzplan",
+          "body": "Many WGs have a **Putzplan** on the kitchen wall: who cleans what, and when.\n\n- **der Putzplan** = the cleaning rota (*putzen* + *der Plan*). Plural: *die Putzpläne*.\n- **der Kühlschrank** = the fridge (*kühl* + *der Schrank*: the cool cupboard)\n\nTwo useful chunks:\n\n- **Wer ist dran?** = Whose turn is it?\n- **Du bist dran.** = It's your turn.",
+          "examples": [
+            { "text": "Hier ist unser Putzplan.", "translation": "Here's our cleaning rota." },
+            { "text": "Wer ist diese Woche dran?", "translation": "Whose turn is it this week?" },
+            { "text": "Diese Woche bist du dran.", "translation": "This week it's your turn." },
+            { "text": "Wir teilen den Kühlschrank.", "translation": "We share the fridge." }
+          ]
+        },
+        {
+          "id": "lt5-e2",
+          "type": "TEACH",
+          "title": "Willkommen in der WG!",
+          "body": "Lukas is moving into a WG. His new flatmate Sophie shows him round. Read along, and tap each line to hear it.",
+          "examples": [
+            { "text": "Hallo Lukas! Willkommen in der WG. Setz dich!", "translation": "Sophie: Hi Lukas! Welcome to the flat. Sit down!" },
+            { "text": "Danke! Ich freue mich sehr. Die Wohnung ist sehr schön.", "translation": "Lukas: Thanks! I'm really pleased. The flat is very nice." },
+            { "text": "Wir sind drei Leute: Ben, du und ich. Wir teilen die Küche und das Bad.", "translation": "Sophie: There are three of us: Ben, you and me. We share the kitchen and the bathroom." },
+            { "text": "Und den Kühlschrank auch?", "translation": "Lukas: And the fridge too?" },
+            { "text": "Ja. Mein Essen ist links, Bens Essen ist rechts. Und das ist unser Putzplan.", "translation": "Sophie: Yes. My food is on the left, Ben's food is on the right. And this is our cleaning rota." },
+            { "text": "Ein Putzplan? Was muss ich machen?", "translation": "Lukas: A cleaning rota? What do I have to do?" },
+            { "text": "Diese Woche bist du dran: Du putzt das Bad. Ben bringt den Müll raus, und ich spüle.", "translation": "Sophie: This week it's your turn: you clean the bathroom. Ben takes out the rubbish, and I wash up." },
+            { "text": "Kein Problem, ich bin sehr ordentlich. Und wann duscht ihr euch morgens? Ich muss um sieben Uhr bei der Arbeit sein.", "translation": "Lukas: No problem, I'm very tidy. And when do you shower in the morning? I have to be at work at seven." },
+            { "text": "Ich dusche mich abends, und Ben schläft lange.", "translation": "Sophie: I shower in the evening, and Ben sleeps late." }
+          ]
+        },
+        {
+          "id": "lt5-e3",
+          "type": "MULTIPLE_CHOICE",
+          "instruction": "From the conversation: what do they share?",
+          "prompt": "Was teilen sie?",
+          "promptLanguage": "TARGET",
+          "options": ["the kitchen, the bathroom and the fridge", "only the kitchen", "the bedrooms and the balcony"],
+          "optionsLanguage": "BASE",
+          "answerIndex": 0
+        },
+        {
+          "id": "lt5-e4",
+          "type": "MULTIPLE_CHOICE",
+          "instruction": "From the conversation: what does Lukas have to do this week?",
+          "prompt": "Was muss Lukas diese Woche machen?",
+          "promptLanguage": "TARGET",
+          "options": ["take out the rubbish", "clean the bathroom", "wash up"],
+          "optionsLanguage": "BASE",
+          "answerIndex": 1
+        },
+        {
+          "id": "lt5-e5",
+          "type": "MULTIPLE_CHOICE",
+          "instruction": "From the conversation: when does Sophie have a shower?",
+          "prompt": "Wann duscht Sophie?",
+          "promptLanguage": "TARGET",
+          "options": ["in the evening", "at seven in the morning", "after Ben"],
+          "optionsLanguage": "BASE",
+          "answerIndex": 0
+        },
+        {
+          "id": "lt5-e6",
+          "type": "TEACH",
+          "title": "Ein kleiner Streit",
+          "body": "A week later, Ben comes into the kitchen, and he isn't happy. Read along, and tap each line to hear it.",
+          "examples": [
+            { "text": "Lukas, die Küche ist so schmutzig! Wer hat gestern gekocht?", "translation": "Ben: Lukas, the kitchen is so dirty! Who cooked yesterday?" },
+            { "text": "Ich. Entschuldigung, ich wollte heute spülen.", "translation": "Lukas: Me. Sorry, I wanted to wash up today." },
+            { "text": "Ich ärgere mich, weil ich immer spülen muss!", "translation": "Ben: I'm annoyed because I always have to wash up!" },
+            { "text": "Immer? Ich habe gestern das Bad geputzt und den Müll rausgebracht!", "translation": "Lukas: Always? Yesterday I cleaned the bathroom and took out the rubbish!" },
+            { "text": "Bitte streitet euch nicht! Wir machen den Haushalt zusammen.", "translation": "Sophie: Please don't argue! We do the housework together." },
+            { "text": "Okay, okay. Entschuldigung, Lukas. Ich war müde, und ich habe mich geärgert.", "translation": "Ben: Okay, okay. Sorry, Lukas. I was tired, and I got annoyed." },
+            { "text": "Kein Problem. Ich spüle jetzt, und dann räume ich die Küche auf.", "translation": "Lukas: No problem. I'll wash up now, and then I'll tidy up the kitchen." },
+            { "text": "Und am Samstag kochen wir zusammen. Ich freue mich schon auf den Abend!", "translation": "Sophie: And on Saturday we'll cook together. I'm already looking forward to the evening!" },
+            { "text": "Gute Idee! Und wer spült dann?", "translation": "Ben: Good idea! And who washes up then?" },
+            { "text": "Du, Ben! Du bist dran!", "translation": "Lukas and Sophie: You, Ben! It's your turn!" }
+          ]
+        },
+        {
+          "id": "lt5-e7",
+          "type": "MULTIPLE_CHOICE",
+          "instruction": "From the conversation: why is Ben annoyed?",
+          "prompt": "Warum ärgert sich Ben?",
+          "promptLanguage": "TARGET",
+          "options": ["The kitchen is dirty.", "Lukas is too loud.", "The fridge is empty."],
+          "optionsLanguage": "BASE",
+          "answerIndex": 0
+        },
+        {
+          "id": "lt5-e8",
+          "type": "MULTIPLE_CHOICE",
+          "instruction": "From the conversation: what did Lukas do yesterday?",
+          "prompt": "Was hat Lukas gestern gemacht?",
+          "promptLanguage": "TARGET",
+          "options": ["He washed up.", "He cleaned the bathroom and took out the rubbish.", "He tidied up the kitchen."],
+          "optionsLanguage": "BASE",
+          "answerIndex": 1
+        },
+        {
+          "id": "lt5-e9",
+          "type": "MATCH_PAIRS",
+          "pairs": [
+            { "target": "der Putzplan", "base": "the cleaning rota" },
+            { "target": "der Kühlschrank", "base": "the fridge" },
+            { "target": "Du bist dran.", "base": "It's your turn." },
+            { "target": "Streitet euch nicht!", "base": "Don't argue! (to friends)" },
+            { "target": "Setz dich!", "base": "Sit down! (to a friend)" }
+          ]
+        },
+        {
+          "id": "lt5-e10",
+          "type": "CLOZE",
+          "before": "Bitte streitet",
+          "after": "nicht!",
+          "accepted": ["euch"],
+          "translation": "Please don't argue! (to two friends)",
+          "hint": "ihr → …"
+        },
+        {
+          "id": "lt5-e11",
+          "type": "CLOZE",
+          "before": "Ich ärgere mich, weil ich immer spülen",
+          "after": "!",
+          "accepted": ["muss"],
+          "translation": "I'm annoyed because I always have to wash up!",
+          "hint": "müssen, at the end"
+        },
+        {
+          "id": "lt5-e12",
+          "type": "WORD_ORDER",
+          "translation": "I'm already looking forward to the evening.",
+          "answer": "Ich freue mich schon auf den Abend.",
+          "distractors": ["für", "dem"]
+        },
+        {
+          "id": "lt5-e13",
+          "type": "TRANSLATE",
+          "source": "We share the kitchen, the bathroom and the fridge.",
+          "sourceLanguage": "BASE",
+          "accepted": ["Wir teilen die Küche, das Bad und den Kühlschrank.", "Wir teilen das Bad, die Küche und den Kühlschrank."]
+        },
+        {
+          "id": "lt5-e14",
+          "type": "TRANSLATE",
+          "source": "Ich war müde, und ich habe mich geärgert.",
+          "sourceLanguage": "TARGET",
+          "accepted": ["I was tired and I got annoyed.", "I was tired, and I got annoyed.", "I was tired and got annoyed.", "I was tired and I was annoyed.", "I was tired and annoyed.", "I was tired and I got angry.", "I was tired and got angry.", "I was tired, and I was annoyed."]
+        },
+        {
+          "id": "lt5-e15",
+          "type": "LISTEN_TYPE",
+          "text": "Diese Woche bist du dran: Du putzt das Bad.",
+          "translation": "This week it's your turn: you clean the bathroom."
+        },
+        {
+          "id": "lt5-e16",
+          "type": "SHADOW",
+          "text": "Bitte streitet euch nicht! Wir machen den Haushalt zusammen.",
+          "translation": "Please don't argue! We do the housework together.",
+          "hint": "streitet: SHTRY-tet. euch: oykh, with a soft ch. Haushalt: HOWS-halt."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,913 @@
+{
+  "id": "22-schule",
+  "level": "A2",
+  "title": "School & learning",
+  "description": "School, university and courses: subjects, exams and German marks, lernen or studieren, and comparing things with schneller als and am schnellsten. Then two students get ready for an exam.",
+  "icon": "🎓",
+  "vocab": [
+    { "id": "schueler", "text": "Schüler", "translations": ["pupil (male)", "pupil", "schoolboy", "student (at school)"], "partOfSpeech": "NOUN", "gender": "m", "plural": "Schüler", "pronunciation": "SHÜ-ler (long ü: ee with rounded lips)", "example": { "text": "In meiner Klasse sind zwanzig Schüler.", "translation": "There are twenty pupils in my class." } },
+    { "id": "schuelerin", "text": "Schülerin", "translations": ["pupil (female)", "pupil", "schoolgirl", "student (at school)"], "partOfSpeech": "NOUN", "gender": "f", "plural": "Schülerinnen", "pronunciation": "SHÜ-le-rin (long ü)", "example": { "text": "Meine Tochter ist Schülerin.", "translation": "My daughter is a pupil." } },
+    { "id": "klasse", "text": "Klasse", "translations": ["class (at school)", "class", "form"], "partOfSpeech": "NOUN", "gender": "f", "plural": "Klassen", "pronunciation": "KLAS-se", "example": { "text": "Meine Klasse ist sehr nett.", "translation": "My class is very nice." } },
+    { "id": "fach", "text": "Fach", "translations": ["subject (at school)", "subject"], "partOfSpeech": "NOUN", "gender": "n", "plural": "Fächer", "pronunciation": "fakh (short a, back-of-throat ch)", "example": { "text": "Mein Lieblingsfach ist Musik.", "translation": "My favourite subject is music." } },
+    { "id": "mathe", "text": "Mathe", "translations": ["maths", "math", "mathematics"], "partOfSpeech": "NOUN", "gender": "f", "pronunciation": "MA-te (th sounds like t)", "example": { "text": "Mathe finde ich langweilig.", "translation": "I find maths boring." } },
+    { "id": "note", "text": "Note", "translations": ["mark (grade at school)", "mark", "grade"], "partOfSpeech": "NOUN", "gender": "f", "plural": "Noten", "pronunciation": "NOH-te (long o)", "example": { "text": "Welche Note hast du?", "translation": "What mark did you get?" } },
+    { "id": "pruefung", "text": "Prüfung", "translations": ["exam", "examination", "test"], "partOfSpeech": "NOUN", "gender": "f", "plural": "Prüfungen", "pronunciation": "PRÜ-foong (long ü)", "example": { "text": "Am Freitag haben wir eine Prüfung.", "translation": "We have an exam on Friday." } },
+    { "id": "hausaufgabe", "text": "Hausaufgabe", "translations": ["homework", "homework task", "assignment"], "partOfSpeech": "NOUN", "gender": "f", "plural": "Hausaufgaben", "pronunciation": "HOWS-owf-gah-be (ow as in cow)", "example": { "text": "Hast du deine Hausaufgaben gemacht?", "translation": "Have you done your homework?" } },
+    { "id": "leicht", "text": "leicht", "translations": ["easy", "light (not heavy)"], "partOfSpeech": "ADJECTIVE", "pronunciation": "lykht (soft ch)", "example": { "text": "Die Prüfung war leicht.", "translation": "The exam was easy." } },
+    { "id": "schwer", "text": "schwer", "translations": ["difficult", "hard", "heavy"], "partOfSpeech": "ADJECTIVE", "pronunciation": "shvair", "example": { "text": "Mathe ist schwer.", "translation": "Maths is difficult." } },
+    { "id": "schnell", "text": "schnell", "translations": ["fast", "quick", "quickly"], "partOfSpeech": "ADJECTIVE", "pronunciation": "shnel", "example": { "text": "Sie spricht sehr schnell.", "translation": "She speaks very fast." } },
+    { "id": "langsam", "text": "langsam", "translations": ["slow", "slowly"], "partOfSpeech": "ADJECTIVE", "pronunciation": "LANG-zahm (ng as in 'sing')", "example": { "text": "Der Bus ist sehr langsam.", "translation": "The bus is very slow." } },
+    { "id": "als-than", "text": "als", "translations": ["than"], "partOfSpeech": "CONJUNCTION", "pronunciation": "als", "example": { "text": "Mathe ist schwerer als Deutsch.", "translation": "Maths is harder than German." } },
+    { "id": "frage", "text": "Frage", "translations": ["question"], "partOfSpeech": "NOUN", "gender": "f", "plural": "Fragen", "pronunciation": "FRAH-ge (long a)", "example": { "text": "Ich habe eine Frage.", "translation": "I have a question." } },
+    { "id": "antwort", "text": "Antwort", "translations": ["answer", "reply"], "partOfSpeech": "NOUN", "gender": "f", "plural": "Antworten", "pronunciation": "ANT-vort", "example": { "text": "Ich weiß die Antwort nicht.", "translation": "I don't know the answer." } },
+    { "id": "fragen", "text": "fragen", "translations": ["to ask"], "partOfSpeech": "VERB", "pronunciation": "FRAH-gen (long a)", "example": { "text": "Frag die Lehrerin!", "translation": "Ask the teacher!" } },
+    { "id": "antworten", "text": "antworten", "translations": ["to answer", "to reply"], "partOfSpeech": "VERB", "pronunciation": "ANT-vor-ten", "example": { "text": "Warum antwortest du mir nicht?", "translation": "Why aren't you answering me?" } },
+    { "id": "universitaet", "text": "Universität", "translations": ["university"], "partOfSpeech": "NOUN", "gender": "f", "plural": "Universitäten", "pronunciation": "oo-ni-ver-zi-TAYT", "example": { "text": "Die Universität ist sehr alt.", "translation": "The university is very old." } },
+    { "id": "student", "text": "Student", "translations": ["student (male, at university)", "student"], "partOfSpeech": "NOUN", "gender": "m", "plural": "Studenten", "pronunciation": "shtoo-DENT", "example": { "text": "Er ist Student in Berlin.", "translation": "He's a student in Berlin." } },
+    { "id": "studentin", "text": "Studentin", "translations": ["student (female, at university)", "student"], "partOfSpeech": "NOUN", "gender": "f", "plural": "Studentinnen", "pronunciation": "shtoo-DEN-tin", "example": { "text": "Meine Schwester ist Studentin.", "translation": "My sister is a student." } },
+    { "id": "studieren", "text": "studieren", "translations": ["to study (at university)", "to study", "to be a student"], "partOfSpeech": "VERB", "pronunciation": "shtoo-DEE-ren", "example": { "text": "Was studierst du?", "translation": "What are you studying?" } },
+    { "id": "kurs", "text": "Kurs", "translations": ["course", "class (a course)"], "partOfSpeech": "NOUN", "gender": "m", "plural": "Kurse", "pronunciation": "koors (short oo)", "example": { "text": "Ich mache einen Deutschkurs.", "translation": "I'm doing a German course." } },
+    { "id": "woerterbuch", "text": "Wörterbuch", "translations": ["dictionary"], "partOfSpeech": "NOUN", "gender": "n", "plural": "Wörterbücher", "pronunciation": "VÖR-ter-bookh (back-of-throat ch)", "example": { "text": "Hast du ein Wörterbuch?", "translation": "Do you have a dictionary?" } },
+    { "id": "viel", "text": "viel", "translations": ["a lot", "much", "lots of"], "partOfSpeech": "ADVERB", "pronunciation": "feel", "example": { "text": "Ich habe heute viel Zeit.", "translation": "I have a lot of time today." } },
+    { "id": "mehr", "text": "mehr", "translations": ["more"], "partOfSpeech": "ADVERB", "pronunciation": "mair", "example": { "text": "Ich brauche mehr Zeit.", "translation": "I need more time." } },
+    { "id": "besser", "text": "besser", "translations": ["better"], "partOfSpeech": "ADJECTIVE", "pronunciation": "BES-ser", "example": { "text": "Heute geht es mir besser.", "translation": "I'm feeling better today." } },
+    { "id": "am-besten", "text": "am besten", "translations": ["best", "the best"], "partOfSpeech": "PHRASE", "pronunciation": "am BES-ten", "example": { "text": "Lena spricht am besten Deutsch.", "translation": "Lena speaks German best." } },
+    { "id": "am-meisten", "text": "am meisten", "translations": ["the most", "most"], "partOfSpeech": "PHRASE", "pronunciation": "am MY-sten", "example": { "text": "Wer arbeitet am meisten?", "translation": "Who works the most?" } },
+    { "id": "verstehen", "text": "verstehen", "translations": ["to understand"], "partOfSpeech": "VERB", "pronunciation": "fer-SHTAY-en", "example": { "text": "Ich verstehe das nicht.", "translation": "I don't understand that." } },
+    { "id": "erklaeren", "text": "erklären", "translations": ["to explain"], "partOfSpeech": "VERB", "pronunciation": "er-KLAIR-en", "example": { "text": "Kannst du mir das erklären?", "translation": "Can you explain that to me?" } }
+  ],
+  "grammarNotes": [
+    {
+      "id": "schule-grades",
+      "title": "Marks from 1 to 6: 1 is the best",
+      "body": "German schools give **Noten** (marks) from **1 to 6**. Watch out: **1 is the best** and 6 is the worst. A 5 or a 6 is a fail.\n\nThe marks are used as nouns, and they're all *die*: **eine Eins, eine Zwei, eine Drei** … *Ich habe eine Eins in Mathe!* is great news.\n\nA few more school habits:\n\n- Subjects take **no article**: *Wir haben heute **Mathe**.* To say *in* a subject: *in Mathe, in Englisch*.\n- **Hausaufgaben** is usually plural: *Hausaufgaben machen* = to do homework.\n- **Lieblings-** in front of a noun means *favourite*: *mein Lieblingsfach* = my favourite subject.",
+      "table": [
+        ["Mark", "Name", "Meaning"],
+        ["1", "sehr gut", "very good"],
+        ["2", "gut", "good"],
+        ["3", "befriedigend", "satisfactory"],
+        ["4", "ausreichend", "a pass"],
+        ["5", "mangelhaft", "poor (a fail)"],
+        ["6", "ungenügend", "very poor (a fail)"]
+      ]
+    },
+    {
+      "id": "schule-lernen-studieren",
+      "title": "lernen or studieren? Schüler or Student?",
+      "body": "English *study* and *student* cover both school and university. German splits them:\n\n- **studieren** = to study a subject **at university**: *Ich studiere Medizin.* Like *telefonieren*, it's an *-ieren* verb, so there's no *ge-* in the Perfekt: *Ich habe in Wien **studiert**.*\n- **lernen** = to learn, and also to study *for* something: *Ich lerne Deutsch. Ich lerne für die Prüfung.*\n- A **Student** or **Studentin** is at university. At school, children are **Schüler** and **Schülerin**.\n\nSo in a language course, it's always **lernen**. *Ich studiere Deutsch* means German is your university subject!\n\nYou study *at* a university with **an** + dative, the two-way preposition from Unit 17: **an der Uni**. *die Uni* is the everyday short form of *die Universität*.",
+      "table": [
+        ["", "School", "University"],
+        ["place", "die Schule", "die Uni"],
+        ["where", "in der Schule", "an der Uni"],
+        ["person", "Schüler, Schülerin", "Student, Studentin"],
+        ["verb", "lernen", "studieren"]
+      ]
+    },
+    {
+      "id": "schule-comparative",
+      "title": "Comparing: schneller als",
+      "body": "To compare two things, add **-er** to the adjective. This form is called the **comparative**. German always adds *-er*, even to long words where English says *more*: *interessant → interessanter* (more interesting).\n\n**als** = than: *Der Zug ist schneller **als** der Bus.* After *als*, use the subject form: *als ich, als du, als er*. (In Unit 16, *als* meant *as* a job. After a comparative, it means *than*.)\n\nIn this unit, comparatives come after *sein* or after a verb, and then they **never** take an ending: *Können Sie bitte **langsamer** sprechen?* Before a noun (*the faster train*) they need endings, and that comes later.\n\nAdjectives ending in **-er** or **-el** drop that *e*: *teuer → teurer, dunkel → dunkler*.\n\nYou'll also hear **so … wie** (as … as): *so schnell wie ich* = as fast as me. That's for Unit 25.",
+      "table": [
+        ["Adjective", "Comparative", "Example"],
+        ["schnell", "schneller", "schneller als der Bus"],
+        ["leicht", "leichter", "leichter als Mathe"],
+        ["schwer", "schwerer", "schwerer als Deutsch"],
+        ["langsam", "langsamer", "Bitte langsamer!"],
+        ["interessant", "interessanter", "interessanter als der Film"]
+      ]
+    },
+    {
+      "id": "schule-umlaut",
+      "title": "älter, größer: short words add an umlaut",
+      "body": "Many short adjectives with **a, o** or **u** add an **umlaut** in the comparative: *alt → **ä**lter*. The umlaut stays in the superlative too: *am **ä**ltesten*.\n\nLearn the common ones below. Adjectives with *e* or *i* never change (*schnell → schneller, klein → kleiner*), and neither do longer ones: *langsam → langsamer*.\n\nFor people, **größer** means *taller* and **kleiner** means *shorter*, just as *groß* means *tall*.",
+      "table": [
+        ["Adjective", "Comparative", "English"],
+        ["alt", "älter", "older"],
+        ["jung", "jünger", "younger"],
+        ["groß", "größer", "bigger, taller"],
+        ["kurz", "kürzer", "shorter"],
+        ["lang", "länger", "longer"],
+        ["warm", "wärmer", "warmer"],
+        ["kalt", "kälter", "colder"]
+      ]
+    },
+    {
+      "id": "schule-superlative",
+      "title": "am schnellsten, am besten: the superlative",
+      "body": "To pick out the top one from a group, use **am** + adjective + **-sten**: *Mathe ist **am schwersten**.* = Maths is the hardest. This is the **superlative**. There's no *als* here.\n\n- After **-t, -d, -s, -z** or **-ß**, add an *e*: **-esten**. *alt → am ältesten, kurz → am kürzesten, leicht → am leichtesten*. One exception: **groß → am größten**.\n- An umlaut from the comparative stays: *jung → jünger → am jüngsten*.\n- Three very common words are **irregular**, like English *good, better, best*: **gut, viel** and **gern**. You've known *gern, lieber, am liebsten* since Unit 9!\n\n*am besten* can also mean *it's best to*: *Am besten lernen wir zusammen.* = It's best if we study together.\n\n**mehr** never takes an ending, even before a noun: *mehr Zeit, mehr Hausaufgaben*.",
+      "table": [
+        ["Adjective", "Comparative", "Superlative"],
+        ["schnell", "schneller", "am schnellsten"],
+        ["schwer", "schwerer", "am schwersten"],
+        ["alt", "älter", "am ältesten"],
+        ["jung", "jünger", "am jüngsten"],
+        ["groß", "größer", "am größten"],
+        ["gut", "besser", "am besten"],
+        ["viel", "mehr", "am meisten"],
+        ["gern", "lieber", "am liebsten"]
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "sc1-schule",
+      "title": "At school",
+      "kind": "LEARN",
+      "introduces": ["schueler", "schuelerin", "klasse", "fach", "mathe", "pruefung", "hausaufgabe", "note"],
+      "exercises": [
+        {
+          "id": "sc1-e1",
+          "type": "TEACH",
+          "title": "Schüler und Schülerin",
+          "body": "You know **die Schule** (school) from Unit 6 and **der Lehrer** from Unit 16. The children who learn there are:\n\n- **der Schüler** = the pupil, the schoolboy\n- **die Schülerin** = the pupil, the schoolgirl\n\nThe plurals work like *Lehrer, Lehrerinnen*: *die Schüler, die Schülerinnen*.\n\n**die Klasse** = the class, the group of pupils who learn together. You'll also hear *Klasse!* on its own: it means *Great!*",
+          "examples": [
+            { "text": "Meine Tochter ist Schülerin.", "translation": "My daughter is a pupil." },
+            { "text": "In meiner Klasse sind zwanzig Schüler.", "translation": "There are twenty pupils in my class." },
+            { "text": "Mein Sohn geht in die Schule.", "translation": "My son goes to school.", "hint": "Wohin? in + accusative, as in Unit 17" },
+            { "text": "Klasse!", "translation": "Great!" }
+          ]
+        },
+        {
+          "id": "sc1-e2",
+          "type": "MATCH_PAIRS",
+          "pairs": [
+            { "target": "der Schüler", "base": "the pupil (male)" },
+            { "target": "die Schülerin", "base": "the pupil (female)" },
+            { "target": "die Klasse", "base": "the class" },
+            { "target": "die Schule", "base": "the school" },
+            { "target": "der Lehrer", "base": "the teacher (male)" }
+          ]
+        },
+        {
+          "id": "sc1-e3",
+          "type": "CLOZE",
+          "before": "Meine Tochter ist",
+          "after": ".",
+          "accepted": ["Schülerin"],
+          "translation": "My daughter is a pupil.",
+          "hint": "the pupil (a girl), with no article, like a job"
+        },
+        {
+          "id": "sc1-e4",
+          "type": "TEACH",
+          "title": "Fächer: school subjects",
+          "body": "**das Fach** = the subject. The plural has an umlaut: **die Fächer**.\n\nYou already know lots of subjects: *Deutsch, Englisch, Musik, Sport*. And the one everyone talks about: **Mathe** (maths).\n\nSubjects take **no article**: *Heute haben wir Mathe.* To say *in* a subject: *in Mathe, in Englisch*.\n\n**Lieblings-** in front of a noun means *favourite*: *mein **Lieblings**fach* = my favourite subject.",
+          "examples": [
+            { "text": "Welches Fach hast du am liebsten?", "translation": "Which subject do you like best?", "hint": "am liebsten, from Unit 9" },
+            { "text": "Mein Lieblingsfach ist Musik.", "translation": "My favourite subject is music." },
+            { "text": "Heute haben wir Mathe und Englisch.", "translation": "Today we have maths and English." },
+            { "text": "Mathe finde ich langweilig.", "translation": "I find maths boring." }
+          ]
+        },
+        {
+          "id": "sc1-e5",
+          "type": "MULTIPLE_CHOICE",
+          "instruction": "Which is right?",
+          "prompt": "We have maths today.",
+          "promptLanguage": "BASE",
+          "options": ["Wir haben heute die Mathe.", "Wir haben heute Mathe.", "Wir haben heute eine Mathe."],
+          "optionsLanguage": "TARGET",
+          "answerIndex": 1
+        },
+        {
+          "id": "sc1-e6",
+          "type": "CLOZE",
+          "before": "Welches",
+          "after": "hast du am liebsten?",
+          "accepted": ["Fach"],
+          "translation": "Which subject do you like best?",
+          "hint": "the subject"
+        },
+        {
+          "id": "sc1-e7",
+          "type": "TEACH",
+          "title": "Hausaufgaben und Prüfungen",
+          "body": "- **die Hausaufgabe** = homework (literally *house task*). Germans usually use the plural: **die Hausaufgaben**. *Hausaufgaben machen* = to do homework.\n- **die Prüfung** = the exam. For a short test in class, you'll also hear **der Test**.\n\n**für** = for. It takes the accusative, but *die* doesn't change: ***für die** Prüfung lernen* = to study for the exam. Yes, German says *lernen* here!",
+          "examples": [
+            { "text": "Hast du deine Hausaufgaben gemacht?", "translation": "Have you done your homework?" },
+            { "text": "Ich muss noch Hausaufgaben machen.", "translation": "I still have to do my homework." },
+            { "text": "Am Freitag haben wir eine Prüfung in Mathe.", "translation": "On Friday we have a maths exam." },
+            { "text": "Ich lerne für die Prüfung.", "translation": "I'm studying for the exam." }
+          ]
+        },
+        {
+          "id": "sc1-e8",
+          "type": "MATCH_PAIRS",
+          "pairs": [
+            { "target": "das Fach", "base": "the subject" },
+            { "target": "die Hausaufgaben", "base": "the homework" },
+            { "target": "die Prüfung", "base": "the exam" },
+            { "target": "Mathe", "base": "maths" },
+            { "target": "das Lieblingsfach", "base": "the favourite subject" }
+          ]
+        },
+        {
+          "id": "sc1-e9",
+          "type": "WORD_ORDER",
+          "translation": "Have you done your homework?",
+          "answer": "Hast du deine Hausaufgaben gemacht?",
+          "distractors": ["machen", "dein"]
+        },
+        {
+          "id": "sc1-e10",
+          "type": "TEACH",
+          "title": "Noten: 1 is the best!",
+          "body": "**die Note** = the mark, the grade. German schools give marks from **1 to 6**, and **1 is the best**:\n\n- **1** sehr gut (very good)\n- **2** gut (good)\n- **3** befriedigend (satisfactory)\n- **4** ausreichend (a pass)\n- **5** mangelhaft (poor, a fail)\n- **6** ungenügend (very poor)\n\nThe marks are nouns, and they're all *die*: **eine Eins, eine Zwei, eine Drei** … *Ich habe eine Eins!* is great news. *Eine Fünf* is not.",
+          "examples": [
+            { "text": "Ich habe eine Eins in Mathe!", "translation": "I got a one in maths! (the top mark)" },
+            { "text": "Welche Note hast du?", "translation": "What mark did you get?" },
+            { "text": "Eine Zwei ist gut.", "translation": "A two is good." },
+            { "text": "Er hat eine Fünf in Englisch.", "translation": "He got a five in English. (a fail)" }
+          ]
+        },
+        {
+          "id": "sc1-e11",
+          "type": "MULTIPLE_CHOICE",
+          "instruction": "At a German school, which is the best mark?",
+          "prompt": "the best mark",
+          "promptLanguage": "BASE",
+          "options": ["eine Sechs", "eine Drei", "eine Eins"],
+          "optionsLanguage": "TARGET",
+          "answerIndex": 2
+        },
+        {
+          "id": "sc1-e12",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "Tom hat eine Fünf in Mathe.",
+          "promptLanguage": "TARGET",
+          "options": ["Tom got a very good mark in maths.", "Tom got a bad mark in maths.", "Tom has maths five times a week."],
+          "optionsLanguage": "BASE",
+          "answerIndex": 1
+        },
+        {
+          "id": "sc1-e13",
+          "type": "TRANSLATE",
+          "source": "Which subject do you like best? (informal)",
+          "sourceLanguage": "BASE",
+          "accepted": ["Welches Fach hast du am liebsten?", "Was ist dein Lieblingsfach?", "Welches ist dein Lieblingsfach?"]
+        },
+        {
+          "id": "sc1-e14",
+          "type": "TRANSLATE",
+          "source": "Am Freitag haben wir eine Prüfung in Mathe.",
+          "sourceLanguage": "TARGET",
+          "accepted": ["On Friday we have a maths exam.", "On Friday we have an exam in maths.", "We have a maths exam on Friday.", "We have an exam in maths on Friday.", "On Friday we've got a maths exam.", "We've got a maths exam on Friday.", "On Friday we have a math exam.", "We have a math exam on Friday.", "On Friday we have a maths test.", "We have a maths test on Friday.", "On Friday, we have a maths exam.", "On Friday we have an exam in math."]
+        },
+        {
+          "id": "sc1-e15",
+          "type": "LISTEN_TYPE",
+          "text": "Ich habe eine Eins in Mathe.",
+          "translation": "I got a one in maths."
+        },
+        {
+          "id": "sc1-e16",
+          "type": "SHADOW",
+          "text": "Mein Lieblingsfach ist Mathe. Ich habe eine Eins!",
+          "translation": "My favourite subject is maths. I got a one!",
+          "hint": "Mathe: MA-te, the th is just a t. Lieblingsfach: LEEP-lings-fakh."
+        }
+      ]
+    },
+    {
+      "id": "sc2-als",
+      "title": "Harder than German: -er and als",
+      "kind": "LEARN",
+      "introduces": ["leicht", "schwer", "schnell", "langsam", "als-than", "frage", "antwort", "fragen", "antworten"],
+      "exercises": [
+        {
+          "id": "sc2-e1",
+          "type": "TEACH",
+          "title": "leicht or schwer?",
+          "body": "Four new adjectives, in pairs:\n\n- **leicht** = easy (and also *light*, not heavy)\n- **schwer** = difficult, hard (and also *heavy*)\n- **schnell** = fast, quick\n- **langsam** = slow\n\nAs always after *sein*, they have no ending. They can also say *how* you do something, with no change at all: *Sie spricht schnell.* = She speaks fast.",
+          "examples": [
+            { "text": "Die Prüfung war leicht.", "translation": "The exam was easy." },
+            { "text": "Mathe ist schwer.", "translation": "Maths is difficult." },
+            { "text": "Der Koffer ist sehr schwer.", "translation": "The suitcase is very heavy." },
+            { "text": "Sie spricht sehr schnell.", "translation": "She speaks very fast." },
+            { "text": "Der Bus ist langsam.", "translation": "The bus is slow." }
+          ]
+        },
+        {
+          "id": "sc2-e2",
+          "type": "MATCH_PAIRS",
+          "pairs": [
+            { "target": "leicht", "base": "easy" },
+            { "target": "schwer", "base": "difficult" },
+            { "target": "schnell", "base": "fast" },
+            { "target": "langsam", "base": "slow" },
+            { "target": "Der Koffer ist schwer.", "base": "The suitcase is heavy." }
+          ]
+        },
+        {
+          "id": "sc2-e3",
+          "type": "TEACH",
+          "title": "schneller: faster",
+          "body": "To compare two things, add **-er** to the adjective. English does the same: *fast → faster*.\n\n- schnell → **schneller** (faster)\n- leicht → **leichter** (easier)\n- schwer → **schwerer** (harder)\n- klein → **kleiner** (smaller)\n\nThis form is called the **comparative**. English sometimes says *more* instead (*more interesting*), but German always just adds **-er**: *interessant → interessanter*.",
+          "examples": [
+            { "text": "Der Zug ist schneller.", "translation": "The train is faster." },
+            { "text": "Deutsch ist leichter.", "translation": "German is easier." },
+            { "text": "Die Prüfung war schwerer.", "translation": "The exam was harder." },
+            { "text": "Das Buch ist interessanter.", "translation": "The book is more interesting." }
+          ]
+        },
+        {
+          "id": "sc2-e4",
+          "type": "MULTIPLE_CHOICE",
+          "instruction": "Which form fits? Das Auto ist ___.",
+          "prompt": "The car is faster.",
+          "promptLanguage": "BASE",
+          "options": ["mehr schnell", "schnell", "schneller"],
+          "optionsLanguage": "TARGET",
+          "answerIndex": 2
+        },
+        {
+          "id": "sc2-e5",
+          "type": "TEACH",
+          "title": "als: than",
+          "body": "To say *than*, use **als**: *Der Zug ist schneller **als** der Bus.*\n\nYou know *als* from Unit 16: *Ich arbeite als Kellner* (as a waiter). After a comparative, it means **than**.\n\nAfter *als*, use the subject form: **als ich, als du, als er**. English often says *than me*, but German always says *als ich*.",
+          "examples": [
+            { "text": "Der Zug ist schneller als der Bus.", "translation": "The train is faster than the bus." },
+            { "text": "Mathe ist schwerer als Deutsch.", "translation": "Maths is harder than German." },
+            { "text": "Englisch ist leichter als Deutsch.", "translation": "English is easier than German." },
+            { "text": "Er ist schneller als ich.", "translation": "He's faster than me." }
+          ]
+        },
+        {
+          "id": "sc2-e6",
+          "type": "CLOZE",
+          "before": "Mathe ist schwerer",
+          "after": "Deutsch.",
+          "accepted": ["als"],
+          "translation": "Maths is harder than German.",
+          "hint": "than"
+        },
+        {
+          "id": "sc2-e7",
+          "type": "WORD_ORDER",
+          "translation": "The train is faster than the bus.",
+          "answer": "Der Zug ist schneller als der Bus.",
+          "distractors": ["schnell", "dem"]
+        },
+        {
+          "id": "sc2-e8",
+          "type": "TEACH",
+          "title": "Langsamer, bitte!",
+          "body": "The comparative also says *how* you do something, again with no ending. This one will save you in class:\n\n- **Können Sie bitte langsamer sprechen?** = Could you speak more slowly, please?\n\nAfter *sein*, or after a verb like *sprechen*, a comparative never takes an ending. (Before a noun it does, but that comes later.)",
+          "examples": [
+            { "text": "Können Sie bitte langsamer sprechen?", "translation": "Could you speak more slowly, please?" },
+            { "text": "Kannst du bitte langsamer sprechen?", "translation": "Can you speak more slowly, please? (informal)" },
+            { "text": "Sie lernt schneller als ich.", "translation": "She learns faster than me." },
+            { "text": "Mein Bruder fährt schneller als ich.", "translation": "My brother drives faster than me." }
+          ]
+        },
+        {
+          "id": "sc2-e9",
+          "type": "MULTIPLE_CHOICE",
+          "instruction": "Your teacher speaks very fast. What do you say?",
+          "prompt": "Could you speak more slowly, please?",
+          "promptLanguage": "BASE",
+          "options": ["Können Sie bitte langsam als sprechen?", "Können Sie bitte langsamer sprechen?", "Können Sie bitte mehr langsam sprechen?"],
+          "optionsLanguage": "TARGET",
+          "answerIndex": 1
+        },
+        {
+          "id": "sc2-e10",
+          "type": "TEACH",
+          "title": "Fragen und Antworten",
+          "body": "- **die Frage** = the question. *Ich habe eine Frage.* = I have a question.\n- **die Antwort** = the answer.\n- **fragen** = to ask. The person you ask is the **object**: *Ich frage **den** Lehrer.*\n- **antworten** = to answer. The person you answer takes the **dative**, like *helfen*: *Er antwortet **mir** nicht.*\n\n*antworten* adds an **-e-** before some endings, like *arbeiten*: *du antwort**e**st, er antwort**e**t*.",
+          "examples": [
+            { "text": "Ich habe eine Frage.", "translation": "I have a question." },
+            { "text": "Frag die Lehrerin!", "translation": "Ask the teacher!" },
+            { "text": "Die Antwort ist leichter als die Frage.", "translation": "The answer is easier than the question." },
+            { "text": "Warum antwortest du mir nicht?", "translation": "Why aren't you answering me?" }
+          ]
+        },
+        {
+          "id": "sc2-e11",
+          "type": "MATCH_PAIRS",
+          "pairs": [
+            { "target": "die Frage", "base": "the question" },
+            { "target": "die Antwort", "base": "the answer" },
+            { "target": "fragen", "base": "to ask" },
+            { "target": "antworten", "base": "to answer" },
+            { "target": "als", "base": "than" }
+          ]
+        },
+        {
+          "id": "sc2-e12",
+          "type": "CLOZE",
+          "before": "Ich",
+          "after": "die Lehrerin, weil ich die Antwort nicht weiß.",
+          "accepted": ["frage"],
+          "translation": "I'm asking the teacher because I don't know the answer.",
+          "hint": "fragen → ich …"
+        },
+        {
+          "id": "sc2-e13",
+          "type": "TRANSLATE",
+          "source": "Maths is harder than German.",
+          "sourceLanguage": "BASE",
+          "accepted": ["Mathe ist schwerer als Deutsch.", "Mathematik ist schwerer als Deutsch.", "Mathe ist schwieriger als Deutsch."]
+        },
+        {
+          "id": "sc2-e14",
+          "type": "TRANSLATE",
+          "source": "Er ist schneller als ich.",
+          "sourceLanguage": "TARGET",
+          "accepted": ["He's faster than me.", "He is faster than me.", "He's faster than I am.", "He is faster than I am.", "He's quicker than me.", "He is quicker than me.", "He's quicker than I am.", "He is quicker than I am.", "He is faster than I.", "He's faster than I."]
+        },
+        {
+          "id": "sc2-e15",
+          "type": "LISTEN_TYPE",
+          "text": "Können Sie bitte langsamer sprechen?",
+          "translation": "Could you speak more slowly, please?"
+        },
+        {
+          "id": "sc2-e16",
+          "type": "SHADOW",
+          "text": "Mathe ist schwerer als Deutsch.",
+          "translation": "Maths is harder than German.",
+          "hint": "schwerer: SHVAIR-er. Don't swallow the -er: it's what makes the comparison."
+        }
+      ]
+    },
+    {
+      "id": "sc3-uni",
+      "title": "At university: older and bigger",
+      "kind": "LEARN",
+      "introduces": ["universitaet", "student", "studentin", "studieren", "kurs", "woerterbuch"],
+      "exercises": [
+        {
+          "id": "sc3-e1",
+          "type": "TEACH",
+          "title": "an der Uni",
+          "body": "**die Universität** = the university. Everyone says **die Uni** for short.\n\nYou study *at* a university with **an** + dative, the two-way preposition from Unit 17: **an der Uni**.\n\n- **der Student** / **die Studentin** = the student, but only at university. At school, it's *Schüler* and *Schülerin*.\n\nPlurals: *die Studenten, die Studentinnen*.",
+          "examples": [
+            { "text": "Meine Schwester ist Studentin.", "translation": "My sister is a student." },
+            { "text": "Er ist Student an der Uni in Wien.", "translation": "He's a student at the university in Vienna." },
+            { "text": "Die Universität ist sehr alt.", "translation": "The university is very old." },
+            { "text": "Die Studenten sind sehr nett.", "translation": "The students are very nice." }
+          ]
+        },
+        {
+          "id": "sc3-e2",
+          "type": "MATCH_PAIRS",
+          "pairs": [
+            { "target": "die Universität", "base": "the university" },
+            { "target": "der Student", "base": "the student (male)" },
+            { "target": "die Studentin", "base": "the student (female)" },
+            { "target": "der Schüler", "base": "the pupil (male)" },
+            { "target": "die Schülerin", "base": "the pupil (female)" }
+          ]
+        },
+        {
+          "id": "sc3-e3",
+          "type": "MULTIPLE_CHOICE",
+          "instruction": "Which word fits? Mein Sohn ist zehn. Er ist ___.",
+          "prompt": "My son is ten. He's a pupil.",
+          "promptLanguage": "BASE",
+          "options": ["Student", "Schüler", "Studentin"],
+          "optionsLanguage": "TARGET",
+          "answerIndex": 1
+        },
+        {
+          "id": "sc3-e4",
+          "type": "TEACH",
+          "title": "studieren or lernen?",
+          "body": "Both can mean *to study*, but they're not the same:\n\n- **studieren** = to study a subject **at university**, or to be a university student: *Ich studiere Medizin.*\n- **lernen** = to learn, and to study *for* something: *Ich lerne Deutsch. Ich lerne für die Prüfung.*\n\nSo in a German course, it's always **lernen**. *Ich studiere Deutsch* means German is your university subject!\n\nLike *telefonieren*, **studieren** has **no ge-** in the Perfekt: *Ich habe in Berlin **studiert**.*",
+          "examples": [
+            { "text": "Ich studiere Medizin in Wien.", "translation": "I study medicine in Vienna." },
+            { "text": "Was studierst du?", "translation": "What are you studying?" },
+            { "text": "Heute Abend lerne ich für die Prüfung.", "translation": "Tonight I'm studying for the exam." },
+            { "text": "Er hat in Berlin studiert.", "translation": "He studied in Berlin." }
+          ]
+        },
+        {
+          "id": "sc3-e5",
+          "type": "MULTIPLE_CHOICE",
+          "instruction": "Which verb fits? Ich ___ heute Abend für die Prüfung.",
+          "prompt": "I'm studying for the exam tonight.",
+          "promptLanguage": "BASE",
+          "options": ["studiere", "lerne"],
+          "optionsLanguage": "TARGET",
+          "answerIndex": 1
+        },
+        {
+          "id": "sc3-e6",
+          "type": "CLOZE",
+          "before": "Meine Schwester",
+          "after": "Musik an der Uni in Hamburg.",
+          "accepted": ["studiert"],
+          "translation": "My sister studies music at the university in Hamburg.",
+          "hint": "studieren → sie …"
+        },
+        {
+          "id": "sc3-e7",
+          "type": "TEACH",
+          "title": "der Kurs and das Wörterbuch",
+          "body": "- **der Kurs** = the course, the class. *Ich mache einen Deutschkurs.* = I'm doing a German course.\n- **das Wörterbuch** = the dictionary. It's *Wörter* (words) + *Buch* (book): a book of words! Plural: *die Wörterbücher*.\n\n**das Wort** = the word, plural *die Wörter*.",
+          "examples": [
+            { "text": "Ich mache einen Deutschkurs.", "translation": "I'm doing a German course." },
+            { "text": "Der Kurs fängt um neun Uhr an.", "translation": "The course starts at nine o'clock." },
+            { "text": "Hast du ein Wörterbuch?", "translation": "Do you have a dictionary?" }
+          ]
+        },
+        {
+          "id": "sc3-e8",
+          "type": "TEACH",
+          "title": "älter, größer: add an umlaut",
+          "body": "Many short adjectives with **a, o** or **u** add an **umlaut** in the comparative:\n\n- alt → **älter** (older)\n- jung → **jünger** (younger)\n- groß → **größer** (bigger, taller)\n- kurz → **kürzer** (shorter)\n- lang → **länger** (longer)\n\nAlso *warm → wärmer, kalt → kälter*. Adjectives with *e* or *i* never do this (*schnell → schneller*), and neither do longer ones: *langsam → langsamer*.",
+          "examples": [
+            { "text": "Mein Bruder ist älter als ich.", "translation": "My brother is older than me." },
+            { "text": "Meine Schwester ist jünger als ich.", "translation": "My sister is younger than me." },
+            { "text": "Die Uni in Wien ist größer als die Uni in Graz.", "translation": "The university in Vienna is bigger than the one in Graz." },
+            { "text": "Im Sommer sind die Tage länger.", "translation": "In summer the days are longer." }
+          ]
+        },
+        {
+          "id": "sc3-e9",
+          "type": "CLOZE",
+          "before": "Mein Bruder ist zwanzig. Ich bin achtzehn. Er ist",
+          "after": "als ich.",
+          "accepted": ["älter"],
+          "translation": "My brother is twenty. I'm eighteen. He's older than me.",
+          "hint": "alt + -er, with an umlaut"
+        },
+        {
+          "id": "sc3-e10",
+          "type": "MULTIPLE_CHOICE",
+          "instruction": "Which form fits? Der Deutschkurs ist ___ als der Englischkurs.",
+          "prompt": "The German course is longer than the English course.",
+          "promptLanguage": "BASE",
+          "options": ["langer", "länger", "mehr lang"],
+          "optionsLanguage": "TARGET",
+          "answerIndex": 1
+        },
+        {
+          "id": "sc3-e11",
+          "type": "MATCH_PAIRS",
+          "pairs": [
+            { "target": "älter", "base": "older" },
+            { "target": "jünger", "base": "younger" },
+            { "target": "größer", "base": "bigger" },
+            { "target": "kürzer", "base": "shorter" },
+            { "target": "länger", "base": "longer" }
+          ]
+        },
+        {
+          "id": "sc3-e12",
+          "type": "WORD_ORDER",
+          "translation": "My sister is younger than me.",
+          "answer": "Meine Schwester ist jünger als ich.",
+          "distractors": ["junger", "mich"]
+        },
+        {
+          "id": "sc3-e13",
+          "type": "TRANSLATE",
+          "source": "I'm doing a German course.",
+          "sourceLanguage": "BASE",
+          "accepted": ["Ich mache einen Deutschkurs.", "Ich mache gerade einen Deutschkurs.", "Ich mache einen Kurs in Deutsch."]
+        },
+        {
+          "id": "sc3-e14",
+          "type": "TRANSLATE",
+          "source": "Er studiert an der Uni in Berlin.",
+          "sourceLanguage": "TARGET",
+          "accepted": ["He studies at the university in Berlin.", "He's studying at the university in Berlin.", "He is studying at the university in Berlin.", "He studies at university in Berlin.", "He's studying at university in Berlin.", "He is studying at university in Berlin.", "He studies at the uni in Berlin.", "He's a student at the university in Berlin.", "He is a student at the university in Berlin.", "He goes to university in Berlin."]
+        },
+        {
+          "id": "sc3-e15",
+          "type": "LISTEN_TYPE",
+          "text": "Meine Schwester ist älter als ich.",
+          "translation": "My sister is older than me."
+        },
+        {
+          "id": "sc3-e16",
+          "type": "SHADOW",
+          "text": "Was studierst du? Ich studiere Mathe an der Uni.",
+          "translation": "What are you studying? I'm studying maths at university.",
+          "hint": "studieren: shtoo-DEE-ren. An st at the start of a word sounds like sht."
+        }
+      ]
+    },
+    {
+      "id": "sc4-am-besten",
+      "title": "The best: am …-sten",
+      "kind": "LEARN",
+      "introduces": ["viel", "mehr", "besser", "am-besten", "am-meisten"],
+      "exercises": [
+        {
+          "id": "sc4-e1",
+          "type": "TEACH",
+          "title": "am schnellsten: the fastest",
+          "body": "To say something is **the most** of all, use **am** + adjective + **-sten**. This is the **superlative**:\n\n- schnell → schneller → **am schnellsten** (the fastest)\n- klein → kleiner → **am kleinsten** (the smallest)\n- schwer → schwerer → **am schwersten** (the hardest)\n\nYou know this pattern already: *gern → lieber → **am liebsten*** from Unit 9!",
+          "examples": [
+            { "text": "Der Zug ist am schnellsten.", "translation": "The train is the fastest." },
+            { "text": "Mathe ist am schwersten.", "translation": "Maths is the hardest." },
+            { "text": "Wer ist am schnellsten?", "translation": "Who's the fastest?" },
+            { "text": "Am liebsten lese ich.", "translation": "Most of all I like reading." }
+          ]
+        },
+        {
+          "id": "sc4-e2",
+          "type": "CLOZE",
+          "before": "Tom ist schnell, Lena ist schneller, aber Paul ist am",
+          "after": ".",
+          "accepted": ["schnellsten"],
+          "translation": "Tom is fast, Lena is faster, but Paul is the fastest.",
+          "hint": "schnell, the superlative"
+        },
+        {
+          "id": "sc4-e3",
+          "type": "TEACH",
+          "title": "am ältesten: -esten",
+          "body": "When the adjective ends in **-t, -d, -s, -z** or **-ß**, add an extra **e** so you can say it: **-esten**.\n\n- alt → **am ältesten** (the oldest)\n- kurz → **am kürzesten** (the shortest)\n- leicht → **am leichtesten** (the easiest)\n- heiß → **am heißesten** (the hottest)\n\nThe umlaut from the comparative stays: *jung → jünger → **am jüngsten***.\n\nOne exception: **groß → am größten**, with no extra *e*.",
+          "examples": [
+            { "text": "Mein Opa ist am ältesten.", "translation": "My grandpa is the oldest." },
+            { "text": "Wer ist am jüngsten in deiner Familie?", "translation": "Who's the youngest in your family?" },
+            { "text": "Welche Frage ist am leichtesten?", "translation": "Which question is the easiest?" },
+            { "text": "Im Sommer ist es am heißesten.", "translation": "It's hottest in summer." }
+          ]
+        },
+        {
+          "id": "sc4-e4",
+          "type": "MULTIPLE_CHOICE",
+          "instruction": "Which form fits? Mein Opa ist am ___.",
+          "prompt": "My grandpa is the oldest.",
+          "promptLanguage": "BASE",
+          "options": ["altsten", "ältesten", "älter"],
+          "optionsLanguage": "TARGET",
+          "answerIndex": 1
+        },
+        {
+          "id": "sc4-e5",
+          "type": "TEACH",
+          "title": "gut, besser, am besten",
+          "body": "A few very common words are **irregular**, just like English *good, better, best*:\n\n- **gut** → **besser** → **am besten**\n- **viel** → **mehr** → **am meisten**\n- **gern** → **lieber** → **am liebsten**\n\n**viel** = a lot, much. Before a plural noun it's *viele*, as in *viele Leute*.\n\n**mehr** = more. It never takes an ending, even before a noun: *mehr Zeit, mehr Hausaufgaben*.",
+          "examples": [
+            { "text": "Heute geht es mir besser.", "translation": "I'm feeling better today." },
+            { "text": "Lena spricht am besten Deutsch.", "translation": "Lena speaks German best." },
+            { "text": "Tom arbeitet viel, aber Anna arbeitet mehr.", "translation": "Tom works a lot, but Anna works more." },
+            { "text": "Ich habe heute mehr Zeit als gestern.", "translation": "I have more time today than yesterday." }
+          ]
+        },
+        {
+          "id": "sc4-e6",
+          "type": "MATCH_PAIRS",
+          "pairs": [
+            { "target": "besser", "base": "better" },
+            { "target": "am besten", "base": "best" },
+            { "target": "viel", "base": "a lot" },
+            { "target": "mehr", "base": "more" },
+            { "target": "am meisten", "base": "the most" }
+          ]
+        },
+        {
+          "id": "sc4-e7",
+          "type": "CLOZE",
+          "before": "Mathe finde ich gut, aber Englisch finde ich",
+          "after": ".",
+          "accepted": ["besser"],
+          "translation": "I think maths is good, but I think English is better.",
+          "hint": "gut, the comparative"
+        },
+        {
+          "id": "sc4-e8",
+          "type": "MULTIPLE_CHOICE",
+          "instruction": "Which word fits? Dieses Jahr haben wir ___ Hausaufgaben als letztes Jahr.",
+          "prompt": "This year we have more homework than last year.",
+          "promptLanguage": "BASE",
+          "options": ["mehr", "vieler", "meisten"],
+          "optionsLanguage": "TARGET",
+          "answerIndex": 0
+        },
+        {
+          "id": "sc4-e9",
+          "type": "TEACH",
+          "title": "Two or the top one?",
+          "body": "Put it all together:\n\n- The **comparative** compares **two**: *-er* + **als**.\n- The **superlative** picks the **top one** from a group: **am … -sten**, with no *als*.\n\nIn this unit, both come after *sein* or after a verb, and they have no ending. Before a noun (*the fastest car*) they need endings, which come later.\n\n*am besten* can also mean *it's best to*: ***Am besten** lernen wir zusammen.* = It's best if we study together.",
+          "examples": [
+            { "text": "Anna ist schnell.", "translation": "Anna is fast." },
+            { "text": "Ben ist schneller als Anna.", "translation": "Ben is faster than Anna." },
+            { "text": "Clara ist am schnellsten.", "translation": "Clara is the fastest." },
+            { "text": "Am besten lernen wir zusammen.", "translation": "It's best if we study together." }
+          ]
+        },
+        {
+          "id": "sc4-e10",
+          "type": "WORD_ORDER",
+          "translation": "Who speaks German best?",
+          "answer": "Wer spricht am besten Deutsch?",
+          "alternatives": ["Wer spricht Deutsch am besten?"],
+          "distractors": ["besser", "gut"]
+        },
+        {
+          "id": "sc4-e11",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "Paul ist am ältesten.",
+          "promptLanguage": "TARGET",
+          "options": ["Paul is older.", "Paul is the oldest.", "Paul is very old."],
+          "optionsLanguage": "BASE",
+          "answerIndex": 1
+        },
+        {
+          "id": "sc4-e12",
+          "type": "CLOZE",
+          "before": "Tom lernt viel, Lena lernt mehr, aber Anna lernt am",
+          "after": ".",
+          "accepted": ["meisten"],
+          "translation": "Tom studies a lot, Lena studies more, but Anna studies the most.",
+          "hint": "viel → mehr → am …"
+        },
+        {
+          "id": "sc4-e13",
+          "type": "TRANSLATE",
+          "source": "Which subject is the hardest?",
+          "sourceLanguage": "BASE",
+          "accepted": ["Welches Fach ist am schwersten?", "Welches Fach ist am schwierigsten?"]
+        },
+        {
+          "id": "sc4-e14",
+          "type": "TRANSLATE",
+          "source": "Ich habe heute mehr Zeit als gestern.",
+          "sourceLanguage": "TARGET",
+          "accepted": ["I have more time today than yesterday.", "Today I have more time than yesterday.", "I've got more time today than yesterday.", "Today I've got more time than yesterday.", "I have more time today than I did yesterday.", "I have more time today than I had yesterday.", "I've got more time today than I had yesterday."]
+        },
+        {
+          "id": "sc4-e15",
+          "type": "LISTEN_TYPE",
+          "text": "Welches Fach ist am leichtesten?",
+          "translation": "Which subject is the easiest?"
+        },
+        {
+          "id": "sc4-e16",
+          "type": "SHADOW",
+          "text": "Gut, besser, am besten. Viel, mehr, am meisten.",
+          "translation": "Good, better, best. A lot, more, the most.",
+          "hint": "meisten: MY-sten, ei sounds like English 'my'. mehr: a long e, like 'mair'."
+        }
+      ]
+    },
+    {
+      "id": "sc5-pruefung",
+      "title": "Before the exam",
+      "kind": "PRACTICE",
+      "introduces": ["verstehen", "erklaeren"],
+      "exercises": [
+        {
+          "id": "sc5-e1",
+          "type": "TEACH",
+          "title": "Can you explain that?",
+          "body": "Two verbs you'll need in every class:\n\n- **verstehen** = to understand. You've known *Ich verstehe das nicht* since Unit 0. Perfekt: *Ich habe das nicht **verstanden**.*\n- **erklären** = to explain. Like *be-* and *ver-* verbs, it has no *ge-*: *Sie hat es gut **erklärt**.*\n\nThe person you explain something *to* takes the dative: *Kannst du **mir** das erklären?*\n\n**noch einmal** (once more) is handy here: *Können Sie das bitte noch einmal erklären?*",
+          "examples": [
+            { "text": "Ich verstehe das nicht.", "translation": "I don't understand that." },
+            { "text": "Können Sie das bitte noch einmal erklären?", "translation": "Could you explain that again, please?" },
+            { "text": "Kannst du mir das erklären?", "translation": "Can you explain that to me?" },
+            { "text": "Ich habe die Frage nicht verstanden.", "translation": "I didn't understand the question." }
+          ]
+        },
+        {
+          "id": "sc5-e2",
+          "type": "TEACH",
+          "title": "Vor der Prüfung",
+          "body": "Sofia and Tom are in the same German course at the university. The exam is on Friday. Read along, and tap each line to hear it.",
+          "examples": [
+            { "text": "Hallo Sofia! Wie findest du den Deutschkurs?", "translation": "Tom: Hi Sofia! What do you think of the German course?" },
+            { "text": "Super! Aber er ist schwerer als mein Kurs letztes Jahr. Wir haben viel mehr Hausaufgaben.", "translation": "Sofia: Great! But it's harder than my course last year. We have a lot more homework." },
+            { "text": "Ja! Und was studierst du hier an der Uni?", "translation": "Tom: Yes! And what are you studying here at the university?" },
+            { "text": "Ich studiere Musik. Und du?", "translation": "Sofia: I'm studying music. And you?" },
+            { "text": "Mathe. Mathe ist leichter als Deutsch, finde ich!", "translation": "Tom: Maths. I think maths is easier than German!" },
+            { "text": "Echt? Ich finde Mathe am schwersten! In der Schule hatte ich in Mathe immer eine Vier.", "translation": "Sofia: Really? I think maths is the hardest! At school I always got a four in maths." },
+            { "text": "Am Freitag ist die Prüfung. Lernst du schon?", "translation": "Tom: The exam is on Friday. Are you studying yet?" },
+            { "text": "Ja, aber ich verstehe die Hausaufgabe nicht. Fragen wir Frau Becker!", "translation": "Sofia: Yes, but I don't understand the homework. Let's ask Ms Becker!", "hint": "Fragen wir … = let's ask …, like Gehen wir … in Unit 9" },
+            { "text": "Frau Becker, ich habe eine Frage. Können Sie das bitte noch einmal erklären?", "translation": "Sofia: Ms Becker, I have a question. Could you explain that again, please?" },
+            { "text": "Gern! Also: Tom spricht gut Deutsch, Sofia spricht besser, aber ich spreche am besten!", "translation": "Ms Becker: Of course! So: Tom speaks German well, Sofia speaks better, but I speak it best!" },
+            { "text": "Entschuldigung, Sie sprechen ein bisschen schnell. Können Sie bitte langsamer sprechen?", "translation": "Sofia: Sorry, you're speaking a bit fast. Could you speak more slowly, please?" },
+            { "text": "Kein Problem. Gut … besser … am besten.", "translation": "Ms Becker: No problem. Good … better … best." },
+            { "text": "Ah, jetzt verstehe ich es! Danke!", "translation": "Sofia: Ah, now I understand! Thanks!" },
+            { "text": "Gern. Und vor der Prüfung lernen Sie am besten zusammen.", "translation": "Ms Becker: You're welcome. And before the exam, it's best to study together." },
+            { "text": "Gute Idee! Wollen wir am Donnerstag zusammen lernen?", "translation": "Tom: Good idea! Shall we study together on Thursday?" },
+            { "text": "Ja, gern! Bei mir?", "translation": "Sofia: Yes, I'd love to! At my place?" }
+          ]
+        },
+        {
+          "id": "sc5-e3",
+          "type": "MULTIPLE_CHOICE",
+          "instruction": "From the conversation: what does Sofia study at the university?",
+          "prompt": "Was studiert Sofia?",
+          "promptLanguage": "TARGET",
+          "options": ["maths", "music", "German"],
+          "optionsLanguage": "BASE",
+          "answerIndex": 1
+        },
+        {
+          "id": "sc5-e4",
+          "type": "MULTIPLE_CHOICE",
+          "instruction": "From the conversation: why is this course harder for Sofia?",
+          "prompt": "Warum ist der Kurs schwerer?",
+          "promptLanguage": "TARGET",
+          "options": ["The teacher speaks fast.", "There's a lot more homework.", "The exam is on Friday."],
+          "optionsLanguage": "BASE",
+          "answerIndex": 1
+        },
+        {
+          "id": "sc5-e5",
+          "type": "MULTIPLE_CHOICE",
+          "instruction": "From the conversation: what does Frau Becker say about the exam?",
+          "prompt": "Vor der Prüfung lernen Sie am besten zusammen.",
+          "promptLanguage": "TARGET",
+          "options": ["The exam is easy.", "It's best to study together.", "The exam is on Thursday."],
+          "optionsLanguage": "BASE",
+          "answerIndex": 1
+        },
+        {
+          "id": "sc5-e6",
+          "type": "MATCH_PAIRS",
+          "pairs": [
+            { "target": "verstehen", "base": "to understand" },
+            { "target": "erklären", "base": "to explain" },
+            { "target": "die Prüfung", "base": "the exam" },
+            { "target": "die Frage", "base": "the question" },
+            { "target": "noch einmal", "base": "once more" }
+          ]
+        },
+        {
+          "id": "sc5-e7",
+          "type": "CLOZE",
+          "before": "Können Sie das bitte noch einmal",
+          "after": "?",
+          "accepted": ["erklären"],
+          "translation": "Could you explain that again, please?",
+          "hint": "to explain"
+        },
+        {
+          "id": "sc5-e8",
+          "type": "CLOZE",
+          "before": "Ich finde Mathe am",
+          "after": "!",
+          "accepted": ["schwersten"],
+          "translation": "I think maths is the hardest!",
+          "hint": "schwer, the superlative"
+        },
+        {
+          "id": "sc5-e9",
+          "type": "MULTIPLE_CHOICE",
+          "instruction": "You don't understand your teacher. What do you say?",
+          "prompt": "I don't understand that. Could you speak more slowly, please?",
+          "promptLanguage": "BASE",
+          "options": ["Ich verstehe das nicht. Können Sie bitte schneller sprechen?", "Ich erkläre das nicht. Können Sie bitte langsamer sprechen?", "Ich verstehe das nicht. Können Sie bitte langsamer sprechen?"],
+          "optionsLanguage": "TARGET",
+          "answerIndex": 2
+        },
+        {
+          "id": "sc5-e10",
+          "type": "WORD_ORDER",
+          "translation": "The course is harder than my course last year.",
+          "answer": "Der Kurs ist schwerer als mein Kurs letztes Jahr.",
+          "distractors": ["schwer", "am"]
+        },
+        {
+          "id": "sc5-e11",
+          "type": "WORD_ORDER",
+          "translation": "Can you explain that to me? (informal)",
+          "answer": "Kannst du mir das erklären?",
+          "distractors": ["mich", "erklärst"]
+        },
+        {
+          "id": "sc5-e12",
+          "type": "LISTEN_CHOOSE",
+          "instruction": "Which do you hear?",
+          "options": ["Mathe ist leichter als Deutsch.", "Mathe ist am leichtesten."],
+          "answerIndex": 0
+        },
+        {
+          "id": "sc5-e13",
+          "type": "TRANSLATE",
+          "source": "I didn't understand the question.",
+          "sourceLanguage": "BASE",
+          "accepted": ["Ich habe die Frage nicht verstanden.", "Die Frage habe ich nicht verstanden."]
+        },
+        {
+          "id": "sc5-e14",
+          "type": "TRANSLATE",
+          "source": "Vor der Prüfung lernen Sie am besten zusammen.",
+          "sourceLanguage": "TARGET",
+          "accepted": ["Before the exam, it's best to study together.", "Before the exam it's best to study together.", "Before the exam, it's best if you study together.", "Before the exam it's best if you study together.", "It's best to study together before the exam.", "It's best if you study together before the exam.", "Before the exam, it is best to study together.", "Before the exam it is best to study together.", "It is best to study together before the exam.", "Before the exam, the best thing is to study together.", "The best thing is to study together before the exam.", "Before the exam, you'd better study together."]
+        },
+        {
+          "id": "sc5-e15",
+          "type": "LISTEN_TYPE",
+          "text": "Ich habe eine Frage. Können Sie das bitte erklären?",
+          "translation": "I have a question. Could you explain that, please?"
+        },
+        {
+          "id": "sc5-e16",
+          "type": "SHADOW",
+          "text": "Können Sie das bitte noch einmal erklären? Ich verstehe das nicht.",
+          "translation": "Could you explain that again, please? I don't understand it.",
+          "hint": "erklären: er-KLAIR-en, verstehen: fer-SHTAY-en. Both have the stress on the second syllable."
+        }
+      ]
+    }
+  ]
+}

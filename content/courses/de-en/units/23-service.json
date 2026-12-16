@@ -1,0 +1,908 @@
+{
+  "id": "23-service",
+  "level": "A2",
+  "title": "Customer service",
+  "description": "Shopping problems: say what's broken or wrong, exchange and return things, order online and call a hotline. Learn adjective endings after ein, kein and mein. Then sort out broken headphones and a jumper in the wrong size.",
+  "icon": "🛎️",
+  "vocab": [
+    { "id": "kaputt", "text": "kaputt", "translations": ["broken (not working)", "broken", "bust"], "partOfSpeech": "ADJECTIVE", "pronunciation": "ka-POOT (short oo)", "example": { "text": "Mein Handy ist kaputt.", "translation": "My phone is broken." } },
+    { "id": "funktionieren", "text": "funktionieren", "translations": ["to work (function)", "to work", "to function"], "partOfSpeech": "VERB", "pronunciation": "foonk-tsyo-NEE-ren", "example": { "text": "Der Laptop funktioniert nicht.", "translation": "The laptop doesn't work." } },
+    { "id": "defekt", "text": "defekt", "translations": ["faulty", "defective", "broken"], "partOfSpeech": "ADJECTIVE", "pronunciation": "de-FEKT", "example": { "text": "Der Kopfhörer ist defekt.", "translation": "The headphones are faulty." } },
+    { "id": "problem", "text": "Problem", "translations": ["problem"], "partOfSpeech": "NOUN", "gender": "n", "plural": "Probleme", "pronunciation": "pro-BLAYM", "example": { "text": "Ich habe ein Problem mit dem Laptop.", "translation": "I have a problem with the laptop." } },
+    { "id": "falsch", "text": "falsch", "translations": ["wrong", "incorrect", "false"], "partOfSpeech": "ADJECTIVE", "pronunciation": "falsh", "example": { "text": "Die Größe ist falsch.", "translation": "The size is wrong." } },
+    { "id": "richtig", "text": "richtig", "translations": ["right (correct)", "correct", "right"], "partOfSpeech": "ADJECTIVE", "pronunciation": "RIKH-tikh (soft ch)", "example": { "text": "Ist das die richtige Größe?", "translation": "Is that the right size?" } },
+    { "id": "laptop", "text": "Laptop", "translations": ["laptop"], "partOfSpeech": "NOUN", "gender": "m", "plural": "Laptops", "pronunciation": "LEP-top (said the English way)", "example": { "text": "Ich habe einen neuen Laptop.", "translation": "I've got a new laptop." } },
+    { "id": "kopfhoerer", "text": "Kopfhörer", "translations": ["headphones"], "partOfSpeech": "NOUN", "gender": "m", "plural": "Kopfhörer", "pronunciation": "KOPF-hö-rer (long ö)", "example": { "text": "Mein neuer Kopfhörer ist kaputt.", "translation": "My new headphones are broken." } },
+    { "id": "umtauschen", "text": "umtauschen", "translations": ["to exchange (in a shop)", "to exchange", "to swap"], "partOfSpeech": "VERB", "pronunciation": "OOM-tow-shen (ow as in cow)", "example": { "text": "Ich möchte den Pullover umtauschen.", "translation": "I'd like to exchange the jumper." } },
+    { "id": "zurueckgeben", "text": "zurückgeben", "translations": ["to give back", "to return (something)"], "partOfSpeech": "VERB", "pronunciation": "tsoo-RÜK-gay-ben (short ü)", "example": { "text": "Kann ich die Jacke zurückgeben?", "translation": "Can I return the jacket?" } },
+    { "id": "quittung", "text": "Quittung", "translations": ["receipt"], "partOfSpeech": "NOUN", "gender": "f", "plural": "Quittungen", "pronunciation": "KVIT-toong (qu sounds like kv)", "example": { "text": "Haben Sie die Quittung?", "translation": "Do you have the receipt?" } },
+    { "id": "garantie", "text": "Garantie", "translations": ["guarantee (warranty)", "guarantee", "warranty"], "partOfSpeech": "NOUN", "gender": "f", "plural": "Garantien", "pronunciation": "ga-ran-TEE", "example": { "text": "Der Laptop hat zwei Jahre Garantie.", "translation": "The laptop has a two-year guarantee." } },
+    { "id": "kunde", "text": "Kunde", "translations": ["customer (male)", "customer", "client"], "partOfSpeech": "NOUN", "gender": "m", "plural": "Kunden", "pronunciation": "KOON-de (short oo)", "example": { "text": "Der Kunde hat ein Problem.", "translation": "The customer has a problem." } },
+    { "id": "kundin", "text": "Kundin", "translations": ["customer (female)", "customer", "client"], "partOfSpeech": "NOUN", "gender": "f", "plural": "Kundinnen", "pronunciation": "KOON-din (short oo)", "example": { "text": "Die Kundin möchte die Jacke umtauschen.", "translation": "The customer would like to exchange the jacket." } },
+    { "id": "ich-haette-gern", "text": "Ich hätte gern …", "translations": ["I'd like … (polite)", "I would like …"], "partOfSpeech": "PHRASE", "pronunciation": "ikh HET-te gern (short ä, like the e in 'bed')", "example": { "text": "Ich hätte gern eine Quittung.", "translation": "I'd like a receipt, please." } },
+    { "id": "bestellen", "text": "bestellen", "translations": ["to order", "to order (online or in a restaurant)"], "partOfSpeech": "VERB", "pronunciation": "be-SHTEL-len", "example": { "text": "Ich habe online einen Laptop bestellt.", "translation": "I ordered a laptop online." } },
+    { "id": "bestellung", "text": "Bestellung", "translations": ["order (purchase)", "order"], "partOfSpeech": "NOUN", "gender": "f", "plural": "Bestellungen", "pronunciation": "be-SHTEL-loong", "example": { "text": "Wann kommt meine Bestellung?", "translation": "When is my order coming?" } },
+    { "id": "liefern", "text": "liefern", "translations": ["to deliver"], "partOfSpeech": "VERB", "pronunciation": "LEE-fern", "example": { "text": "Wir liefern am Freitag.", "translation": "We deliver on Friday." } },
+    { "id": "paket", "text": "Paket", "translations": ["parcel", "package"], "partOfSpeech": "NOUN", "gender": "n", "plural": "Pakete", "pronunciation": "pa-KAYT", "example": { "text": "Das Paket ist da!", "translation": "The parcel is here!" } },
+    { "id": "ersatz", "text": "Ersatz", "translations": ["replacement", "substitute"], "partOfSpeech": "NOUN", "gender": "m", "pronunciation": "er-ZATS", "example": { "text": "Ich hätte gern Ersatz.", "translation": "I'd like a replacement." } },
+    { "id": "kundenservice", "text": "Kundenservice", "translations": ["customer service"], "partOfSpeech": "NOUN", "gender": "m", "pronunciation": "KOON-den-sur-vis (Service as in English)", "example": { "text": "Ich rufe den Kundenservice an.", "translation": "I'm calling customer service." } },
+    { "id": "hotline", "text": "Hotline", "translations": ["helpline (hotline)", "hotline", "helpline"], "partOfSpeech": "NOUN", "gender": "f", "plural": "Hotlines", "pronunciation": "HOT-line (as in English)", "example": { "text": "Bei der Hotline muss ich immer lange warten.", "translation": "I always have to wait a long time on the helpline." } },
+    { "id": "beschwerde", "text": "Beschwerde", "translations": ["complaint"], "partOfSpeech": "NOUN", "gender": "f", "plural": "Beschwerden", "pronunciation": "be-SHVAIR-de (long ai)", "example": { "text": "Ich habe eine Beschwerde.", "translation": "I have a complaint." } },
+    { "id": "sich-beschweren", "text": "sich beschweren", "translations": ["to complain"], "partOfSpeech": "VERB", "pronunciation": "zikh be-SHVAY-ren", "example": { "text": "Ich möchte mich beschweren.", "translation": "I'd like to complain." } },
+    { "id": "warten", "text": "warten", "translations": ["to wait"], "partOfSpeech": "VERB", "pronunciation": "VAR-ten", "example": { "text": "Ich warte auf das Paket.", "translation": "I'm waiting for the parcel." } },
+    { "id": "einen-moment", "text": "Einen Moment, bitte!", "translations": ["Just a moment, please!", "One moment, please!"], "partOfSpeech": "PHRASE", "pronunciation": "EYE-nen mo-MENT, BIT-te", "example": { "text": "Einen Moment, bitte. Wie ist Ihr Name?", "translation": "Just a moment, please. What's your name?" } },
+    { "id": "kasse", "text": "Kasse", "translations": ["till (checkout)", "till", "checkout"], "partOfSpeech": "NOUN", "gender": "f", "plural": "Kassen", "pronunciation": "KAS-se", "example": { "text": "Bitte gehen Sie zur Kasse.", "translation": "Please go to the till." } },
+    { "id": "geraet", "text": "Gerät", "translations": ["device (appliance)", "device", "appliance"], "partOfSpeech": "NOUN", "gender": "n", "plural": "Geräte", "pronunciation": "ge-RAYT (long ä)", "example": { "text": "Das Gerät funktioniert nicht.", "translation": "The device doesn't work." } }
+  ],
+  "grammarNotes": [
+    {
+      "id": "service-problems",
+      "title": "When something's wrong: kaputt, funktioniert nicht, falsch",
+      "body": "Three ways to say something is wrong:\n\n- **kaputt** (broken), or the more formal **defekt** (faulty), after *sein*: *Das Handy ist kaputt.*\n- **funktionieren** (to work) for machines: *Der Laptop funktioniert nicht.* Use *arbeiten* for people.\n- **falsch** (wrong) for the wrong size, colour or thing: *Die Größe ist falsch.* The opposite is **richtig** (right, correct). Don't mix it up with *rechts*, the direction.\n\nTo say what the problem is with, use **mit** + dative: *Ich habe ein Problem **mit dem** Laptop.*\n\n*funktionieren* is an *-ieren* verb like *telefonieren*, so the Perfekt has no *ge-*: *Es hat nie funktioniert.*",
+      "table": [
+        ["You want to say…", "German"],
+        ["It's broken.", "Es ist kaputt."],
+        ["The device is faulty.", "Das Gerät ist defekt."],
+        ["It doesn't work.", "Es funktioniert nicht."],
+        ["The size is wrong.", "Die Größe ist falsch."],
+        ["I have a problem with …", "Ich habe ein Problem mit …"],
+        ["That's right!", "Das ist richtig!"]
+      ]
+    },
+    {
+      "id": "service-ein-subject",
+      "title": "ein neuer Laptop: the adjective shows the gender",
+      "body": "In Unit 18, an adjective after *der, die, das* ended in **-e**: *der neue Laptop*. The article already shows the gender, so the adjective doesn't have to.\n\nBut **ein** looks the same for *der* and *das* words, so it can't show the gender. Then the adjective does the job instead, by borrowing the last letter of *der* or *das*:\n\n- de**r** Laptop → ein neu**er** Laptop\n- da**s** Handy → ein neu**es** Handy\n- di**e** Jacke → eine neu**e** Jacke\n\n*eine* already shows that it's a *die* word, so the adjective just takes **-e**, as in Unit 18.",
+      "table": [
+        ["Word", "After der, die, das", "After ein, eine"],
+        ["der Laptop", "der neue Laptop", "ein neuer Laptop"],
+        ["das Handy", "das neue Handy", "ein neues Handy"],
+        ["die Jacke", "die neue Jacke", "eine neue Jacke"]
+      ]
+    },
+    {
+      "id": "service-ein-table",
+      "title": "The whole table: after ein, kein and mein",
+      "body": "Here are all the endings after **ein** and **kein**. **mein, dein, sein, ihr** and **Ihr** work exactly the same way.\n\nCompare it with the Unit 18 table after *der, die, das*. It's the same except in **three places**, written in capitals below. In each one, *ein* has no ending of its own, so the adjective shows the gender:\n\n- *der* word as the subject: **-er** (*ein neuer Laptop*)\n- *das* word as the subject: **-es** (*ein neues Handy*)\n- *das* word as the object: **-es** (*Ich kaufe ein neues Handy.*)\n\nEverything else is just like Unit 18: **-e** after *eine*, and **-en** after *einen*, in the whole dative (*mit einem neuen …*) and in the plural (*keine neuen …*). *ein* has no plural, so use *keine* or *meine*.",
+      "table": [
+        ["", "subject", "object", "dative: mit …"],
+        ["der (Laptop)", "ein neuER", "einen neuen", "einem neuen"],
+        ["die (Jacke)", "eine neue", "eine neue", "einer neuen"],
+        ["das (Handy)", "ein neuES", "ein neuES", "einem neuen"],
+        ["plural", "keine neuen", "keine neuen", "keinen neuen"]
+      ]
+    },
+    {
+      "id": "service-returns",
+      "title": "umtauschen and zurückgeben",
+      "body": "Both verbs are **separable**, like *anprobieren* and *einkaufen*:\n\n- **umtauschen** = to exchange something for something else\n- **zurückgeben** = to give back, to return (and get your money back)\n\nThe prefix goes to the end: *Ich tausche den Pullover **um**.* After a modal verb, the verb stays in one piece at the end: *Ich möchte den Pullover **umtauschen**.* In the Perfekt, *ge* goes after the prefix: *umgetauscht, zurückgegeben*.\n\n**geben** (to give) changes **e → i** in the *du* and *er / sie / es* forms, like *helfen*. You know it from *es gibt*.",
+      "table": [
+        ["", "umtauschen", "zurückgeben"],
+        ["ich", "tausche … um", "gebe … zurück"],
+        ["du", "tauschst … um", "gibst … zurück"],
+        ["er / sie / es", "tauscht … um", "gibt … zurück"],
+        ["with möchte", "… umtauschen", "… zurückgeben"],
+        ["Perfekt", "hat … umgetauscht", "hat … zurückgegeben"]
+      ]
+    },
+    {
+      "id": "service-polite",
+      "title": "Complaining politely",
+      "body": "Use **Sie** with shops and hotlines, and these phrases:\n\n- **Ich hätte gern …** = I'd like … It's a special, very polite form of *haben*. You'll learn how it works at B1; for now, use it as a fixed phrase with a noun: *Ich hätte gern Ersatz.*\n- **Ich möchte …** with a verb at the end: *Ich möchte den Pullover umtauschen.*\n- **sich beschweren** (to complain) is reflexive, like the verbs in Unit 21: *Ich möchte **mich** beschweren.*\n- **warten auf** + accusative = to wait for. Learn it as a chunk: *Ich warte auf das Paket.*\n\n**bestellen** (to order) starts with *be-*, so the Perfekt has no *ge-*: *Ich habe einen Laptop bestellt.*",
+      "table": [
+        ["You want to…", "Say"],
+        ["say what's wrong", "Ich habe ein Problem mit …"],
+        ["ask for help", "Können Sie mir helfen?"],
+        ["swap something", "Ich möchte … umtauschen."],
+        ["get a replacement", "Ich hätte gern Ersatz."],
+        ["get a refund", "Ich hätte gern mein Geld zurück."],
+        ["complain", "Ich möchte mich beschweren."],
+        ["ask someone to wait", "Einen Moment, bitte!"]
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "cs1-broken",
+      "title": "It doesn't work",
+      "kind": "LEARN",
+      "introduces": ["kaputt", "funktionieren", "defekt", "laptop", "kopfhoerer", "problem", "falsch", "richtig"],
+      "exercises": [
+        {
+          "id": "cs1-e1",
+          "type": "TEACH",
+          "title": "kaputt: broken",
+          "body": "Things break, and German has an easy word for it: **kaputt** = broken. It sounds a lot like English *kaput*.\n\n- *Das Handy ist **kaputt**.* = The phone is broken.\n- **funktionieren** = to work, for machines. *Das Handy **funktioniert** nicht.* = The phone doesn't work.\n\nUse *arbeiten* for people working, *funktionieren* for things. **defekt** (faulty) means the same as *kaputt*, but it's more formal: you'll hear it from shops and hotlines.",
+          "examples": [
+            { "text": "Das Handy ist kaputt.", "translation": "The phone is broken." },
+            { "text": "Das Handy funktioniert nicht.", "translation": "The phone doesn't work." },
+            { "text": "Die Lampe ist defekt.", "translation": "The lamp is faulty." },
+            { "text": "Mein Fahrrad ist kaputt.", "translation": "My bike is broken." }
+          ]
+        },
+        {
+          "id": "cs1-e2",
+          "type": "TEACH",
+          "title": "Laptop and Kopfhörer",
+          "body": "Two things that often break:\n\n- **der Laptop** = the laptop. Plural: *die Laptops*.\n- **der Kopfhörer** = the headphones (literally *head-listener*).\n\nGerman often counts one pair of headphones as **one** thing, like *die Hose*: *Der Kopfhörer **ist** neu.* You'll also hear the plural *die Kopfhörer*, just like English *headphones*.\n\nA *der* thing is **er** (it): *Der Laptop ist neu, aber **er** funktioniert nicht.*",
+          "examples": [
+            { "text": "Der Laptop ist neu, aber er funktioniert nicht.", "translation": "The laptop is new, but it doesn't work." },
+            { "text": "Der Kopfhörer ist kaputt.", "translation": "The headphones are broken." },
+            { "text": "Mein Kopfhörer funktioniert nicht.", "translation": "My headphones don't work." }
+          ]
+        },
+        {
+          "id": "cs1-e3",
+          "type": "MATCH_PAIRS",
+          "pairs": [
+            { "target": "kaputt", "base": "broken" },
+            { "target": "funktionieren", "base": "to work (machines)" },
+            { "target": "defekt", "base": "faulty" },
+            { "target": "der Laptop", "base": "the laptop" },
+            { "target": "der Kopfhörer", "base": "the headphones" }
+          ]
+        },
+        {
+          "id": "cs1-e4",
+          "type": "CLOZE",
+          "before": "Der Laptop",
+          "after": "nicht.",
+          "accepted": ["funktioniert"],
+          "translation": "The laptop doesn't work.",
+          "hint": "funktionieren → er …"
+        },
+        {
+          "id": "cs1-e5",
+          "type": "TEACH",
+          "title": "Problem, falsch, richtig",
+          "body": "- **das Problem** = the problem. You know *Kein Problem!* from Unit 8.\n- **falsch** = wrong\n- **richtig** = right, correct\n\nCareful: **rechts** is right as a direction. **richtig** is right as in correct: *Das ist richtig!*\n\nTo say what the problem is with, use **mit** + dative: *Ich habe ein Problem **mit dem** Laptop.*",
+          "examples": [
+            { "text": "Ich habe ein Problem mit dem Laptop.", "translation": "I have a problem with the laptop." },
+            { "text": "Die Größe ist falsch.", "translation": "The size is wrong." },
+            { "text": "Ist das richtig?", "translation": "Is that right?" },
+            { "text": "Das ist nicht die richtige Farbe.", "translation": "That's not the right colour.", "hint": "after die: -e, as in Unit 18" }
+          ]
+        },
+        {
+          "id": "cs1-e6",
+          "type": "MULTIPLE_CHOICE",
+          "instruction": "Which word fits? Die Größe ist ___. Der Pullover ist zu klein.",
+          "prompt": "The size is wrong. The jumper is too small.",
+          "promptLanguage": "BASE",
+          "options": ["rechts", "falsch", "richtig"],
+          "optionsLanguage": "TARGET",
+          "answerIndex": 1
+        },
+        {
+          "id": "cs1-e7",
+          "type": "CLOZE",
+          "before": "Ich habe ein",
+          "after": "mit dem Handy.",
+          "accepted": ["Problem"],
+          "translation": "I have a problem with the phone.",
+          "hint": "das …, looks just like English"
+        },
+        {
+          "id": "cs1-e8",
+          "type": "TEACH",
+          "title": "ein neuer Laptop: the adjective shows the gender",
+          "body": "In Unit 18, adjectives after *der, die, das* ended in **-e**: *der neue Laptop*. There, *der* already shows that it's a *der* word.\n\nBut **ein** is the same for *der* and *das* words, so it can't show the gender. Then the adjective does it instead, by borrowing the last letter of *der* or *das*:\n\n- de**r** Laptop → ein neu**er** Laptop\n- da**s** Handy → ein neu**es** Handy\n- di**e** Jacke → eine neu**e** Jacke\n\nThis is the subject form (nominative). *eine* already shows it's a *die* word, so the adjective just takes **-e**, as in Unit 18.",
+          "examples": [
+            { "text": "Das ist ein neuer Laptop.", "translation": "That's a new laptop." },
+            { "text": "Das ist ein neues Handy.", "translation": "That's a new phone." },
+            { "text": "Das ist eine neue Jacke.", "translation": "That's a new jacket." },
+            { "text": "Der neue Laptop ist kaputt.", "translation": "The new laptop is broken.", "hint": "after der: -e, as in Unit 18" }
+          ]
+        },
+        {
+          "id": "cs1-e9",
+          "type": "MULTIPLE_CHOICE",
+          "instruction": "Which form fits? Das ist ein ___ Laptop.",
+          "prompt": "That's a cheap laptop.",
+          "promptLanguage": "BASE",
+          "options": ["billige", "billiger", "billiges"],
+          "optionsLanguage": "TARGET",
+          "answerIndex": 1
+        },
+        {
+          "id": "cs1-e10",
+          "type": "CLOZE",
+          "before": "Das ist ein",
+          "after": "Handy.",
+          "accepted": ["neues"],
+          "translation": "That's a new phone.",
+          "hint": "neu, after ein (das Handy)"
+        },
+        {
+          "id": "cs1-e11",
+          "type": "MULTIPLE_CHOICE",
+          "instruction": "Which is right?",
+          "prompt": "a red jacket",
+          "promptLanguage": "BASE",
+          "options": ["ein roter Jacke", "eine rote Jacke", "eine roter Jacke"],
+          "optionsLanguage": "TARGET",
+          "answerIndex": 1
+        },
+        {
+          "id": "cs1-e12",
+          "type": "WORD_ORDER",
+          "translation": "Is that a new laptop?",
+          "answer": "Ist das ein neuer Laptop?",
+          "distractors": ["neue", "neues"]
+        },
+        {
+          "id": "cs1-e13",
+          "type": "TRANSLATE",
+          "source": "That's a new phone.",
+          "sourceLanguage": "BASE",
+          "accepted": ["Das ist ein neues Handy."]
+        },
+        {
+          "id": "cs1-e14",
+          "type": "TRANSLATE",
+          "source": "Ich habe ein Problem mit dem Kopfhörer.",
+          "sourceLanguage": "TARGET",
+          "accepted": ["I have a problem with the headphones.", "I've got a problem with the headphones.", "I have got a problem with the headphones.", "I'm having a problem with the headphones.", "I have a problem with my headphones.", "I've got a problem with my headphones.", "I have a problem with the headphone.", "I have a problem with the pair of headphones."]
+        },
+        {
+          "id": "cs1-e15",
+          "type": "LISTEN_TYPE",
+          "text": "Der Laptop funktioniert nicht.",
+          "translation": "The laptop doesn't work."
+        },
+        {
+          "id": "cs1-e16",
+          "type": "SHADOW",
+          "text": "Ich habe ein Problem. Der Laptop funktioniert nicht.",
+          "translation": "I have a problem. The laptop doesn't work.",
+          "hint": "Problem: pro-BLAYM. funktioniert: foonk-tsyo-NEERT, with the stress on NEERT."
+        }
+      ]
+    },
+    {
+      "id": "cs2-exchange",
+      "title": "I'd like to exchange it",
+      "kind": "LEARN",
+      "introduces": ["umtauschen", "zurueckgeben", "quittung", "garantie", "kunde", "kundin", "ich-haette-gern"],
+      "exercises": [
+        {
+          "id": "cs2-e1",
+          "type": "TEACH",
+          "title": "umtauschen and zurückgeben",
+          "body": "Two separable verbs for the shop:\n\n- **umtauschen** = to exchange (swap it for something else)\n- **zurückgeben** = to give back, to return (and get your money back)\n\nLike *anprobieren*, the prefix jumps to the end: *Ich tausche den Pullover **um**.* After *möchten* or *können*, the verb stays in one piece at the end: *Ich möchte den Pullover **umtauschen**.*\n\n**geben** (to give) changes **e → i** like *helfen*: *du gibst, er gibt*. You know it from *es gibt*!",
+          "examples": [
+            { "text": "Ich möchte den Pullover umtauschen.", "translation": "I'd like to exchange the jumper." },
+            { "text": "Kann ich die Jacke zurückgeben?", "translation": "Can I return the jacket?" },
+            { "text": "Er gibt den Laptop zurück.", "translation": "He's returning the laptop." },
+            { "text": "Ich tausche die Schuhe um.", "translation": "I'm exchanging the shoes." }
+          ]
+        },
+        {
+          "id": "cs2-e2",
+          "type": "CLOZE",
+          "before": "Ich möchte die Hose",
+          "after": ".",
+          "accepted": ["umtauschen"],
+          "translation": "I'd like to exchange the trousers.",
+          "hint": "to exchange: in one piece after möchte"
+        },
+        {
+          "id": "cs2-e3",
+          "type": "MULTIPLE_CHOICE",
+          "instruction": "Which is right?",
+          "prompt": "She's returning the jacket.",
+          "promptLanguage": "BASE",
+          "options": ["Sie zurückgibt die Jacke.", "Sie gibt die Jacke zurück.", "Sie gebt die Jacke zurück."],
+          "optionsLanguage": "TARGET",
+          "answerIndex": 1
+        },
+        {
+          "id": "cs2-e4",
+          "type": "TEACH",
+          "title": "Quittung and Garantie",
+          "body": "To exchange something, you usually need one of these:\n\n- **die Quittung** = the receipt. *Qu* sounds like **kv**: KVIT-toong.\n- **die Garantie** = the guarantee, the warranty. Stress the end: ga-ran-TEE.\n\nIn a shop you'll often hear **Haben Sie die Quittung?**\n\nIn the Perfekt, *ge* goes after the prefix, as in *eingekauft*: *Ich habe den Pullover **umgetauscht**. Ich habe die Jacke **zurückgegeben**.*",
+          "examples": [
+            { "text": "Haben Sie die Quittung?", "translation": "Do you have the receipt?" },
+            { "text": "Ja, hier ist die Quittung.", "translation": "Yes, here's the receipt." },
+            { "text": "Der Laptop hat zwei Jahre Garantie.", "translation": "The laptop has a two-year guarantee." },
+            { "text": "Ich habe die Jacke gestern zurückgegeben.", "translation": "I returned the jacket yesterday." }
+          ]
+        },
+        {
+          "id": "cs2-e5",
+          "type": "MATCH_PAIRS",
+          "pairs": [
+            { "target": "umtauschen", "base": "to exchange" },
+            { "target": "zurückgeben", "base": "to give back" },
+            { "target": "die Quittung", "base": "the receipt" },
+            { "target": "die Garantie", "base": "the warranty" },
+            { "target": "die Größe", "base": "the size" }
+          ]
+        },
+        {
+          "id": "cs2-e6",
+          "type": "TEACH",
+          "title": "Kunde and Kundin",
+          "body": "- **der Kunde** = the customer (a man)\n- **die Kundin** = the customer (a woman)\n\nThe plurals are *die Kunden* and *die Kundinnen*. *Kunde* is like *Kollege*: it ends in *-e*, and the plural adds **-n**.\n\nYou'll find **der Kundenservice** (customer service) later in this unit: it's just *Kunden* + *Service*.",
+          "examples": [
+            { "text": "Der Kunde hat ein Problem.", "translation": "The customer has a problem." },
+            { "text": "Die Kundin möchte die Jacke umtauschen.", "translation": "The customer would like to exchange the jacket." },
+            { "text": "Heute sind viele Kunden im Geschäft.", "translation": "There are lots of customers in the shop today." }
+          ]
+        },
+        {
+          "id": "cs2-e7",
+          "type": "TEACH",
+          "title": "Ich hätte gern …",
+          "body": "In a shop or on the phone, **Ich hätte gern …** is the most polite way to say *I'd like …*. It's a special form of *haben*. You'll learn how it works at B1; for now, learn it as a fixed phrase and put a noun after it.\n\n*Ich möchte …* means the same. Use *möchte* when there's a verb at the end: *Ich möchte den Pullover **umtauschen**.*",
+          "examples": [
+            { "text": "Ich hätte gern eine Quittung.", "translation": "I'd like a receipt, please." },
+            { "text": "Ich hätte gern mein Geld zurück.", "translation": "I'd like my money back." },
+            { "text": "Ich hätte gern einen Kaffee.", "translation": "I'd like a coffee." }
+          ]
+        },
+        {
+          "id": "cs2-e8",
+          "type": "TEACH",
+          "title": "einen neuen Pullover: the object",
+          "body": "Step two: the **object** (accusative), for example after *haben, möchten, kaufen, suchen*.\n\n- *der* words: **ein → einen**, and the adjective ends in **-en**, just like after *den*: *Ich möchte **einen** neu**en** Pullover.*\n- *das* words don't change: still **ein** neu**es**: *Ich hätte gern **ein** neu**es** Handy.*\n- *die* words don't change: **eine** neu**e**: *Ich suche **eine** neu**e** Jacke.*\n\nEasy check: after **einen**, it's always **-en**.",
+          "examples": [
+            { "text": "Ich möchte einen neuen Pullover.", "translation": "I'd like a new jumper." },
+            { "text": "Ich hätte gern ein neues Handy.", "translation": "I'd like a new phone." },
+            { "text": "Sie sucht eine neue Jacke.", "translation": "She's looking for a new jacket." },
+            { "text": "Er kauft einen billigen Laptop.", "translation": "He's buying a cheap laptop." }
+          ]
+        },
+        {
+          "id": "cs2-e9",
+          "type": "CLOZE",
+          "before": "Ich möchte einen",
+          "after": "Laptop.",
+          "accepted": ["neuen"],
+          "translation": "I'd like a new laptop.",
+          "hint": "neu, after einen"
+        },
+        {
+          "id": "cs2-e10",
+          "type": "MULTIPLE_CHOICE",
+          "instruction": "Which form fits? Ich hätte gern ein ___ Handy.",
+          "prompt": "I'd like a new phone.",
+          "promptLanguage": "BASE",
+          "options": ["neuen", "neues", "neuer"],
+          "optionsLanguage": "TARGET",
+          "answerIndex": 1
+        },
+        {
+          "id": "cs2-e11",
+          "type": "MULTIPLE_CHOICE",
+          "instruction": "Which form fits? Ich suche eine ___ Jacke.",
+          "prompt": "I'm looking for a black jacket.",
+          "promptLanguage": "BASE",
+          "options": ["schwarze", "schwarzen", "schwarzes"],
+          "optionsLanguage": "TARGET",
+          "answerIndex": 0
+        },
+        {
+          "id": "cs2-e12",
+          "type": "WORD_ORDER",
+          "translation": "I'd like to exchange the jumper.",
+          "answer": "Ich möchte den Pullover umtauschen.",
+          "distractors": ["tausche", "einen"]
+        },
+        {
+          "id": "cs2-e13",
+          "type": "TRANSLATE",
+          "source": "I'd like a receipt, please.",
+          "sourceLanguage": "BASE",
+          "accepted": ["Ich hätte gern eine Quittung.", "Ich hätte gern eine Quittung, bitte.", "Ich hätte gerne eine Quittung.", "Ich hätte gerne eine Quittung, bitte.", "Ich hätte bitte gern eine Quittung.", "Ich hätte bitte eine Quittung.", "Ich möchte eine Quittung.", "Ich möchte eine Quittung, bitte.", "Ich möchte bitte eine Quittung.", "Eine Quittung, bitte."]
+        },
+        {
+          "id": "cs2-e14",
+          "type": "TRANSLATE",
+          "source": "Die Kundin möchte einen neuen Kopfhörer.",
+          "sourceLanguage": "TARGET",
+          "accepted": ["The customer would like new headphones.", "The customer wants new headphones.", "The customer would like a new pair of headphones.", "The customer wants a new pair of headphones.", "The customer would like some new headphones.", "The customer wants some new headphones.", "The customer would like a new headphone.", "The customer'd like new headphones."]
+        },
+        {
+          "id": "cs2-e15",
+          "type": "LISTEN_TYPE",
+          "text": "Haben Sie die Quittung?",
+          "translation": "Do you have the receipt?"
+        },
+        {
+          "id": "cs2-e16",
+          "type": "SHADOW",
+          "text": "Ich möchte den Pullover umtauschen. Hier ist die Quittung.",
+          "translation": "I'd like to exchange the jumper. Here's the receipt.",
+          "hint": "umtauschen: OOM-tow-shen, stress on OOM. Quittung: KVIT-toong."
+        }
+      ]
+    },
+    {
+      "id": "cs3-online",
+      "title": "Ordered online",
+      "kind": "LEARN",
+      "introduces": ["bestellen", "bestellung", "liefern", "paket", "ersatz"],
+      "exercises": [
+        {
+          "id": "cs3-e1",
+          "type": "TEACH",
+          "title": "bestellen: to order",
+          "body": "- **bestellen** = to order (online, or food in a restaurant)\n- **die Bestellung** = the order\n- **liefern** = to deliver\n- **das Paket** = the parcel\n\n*bestellen* starts with *be-*, so the Perfekt has no *ge-*: *Ich habe einen Laptop **bestellt**.* *liefern* is regular: *Sie haben das Paket **geliefert**.*",
+          "examples": [
+            { "text": "Ich habe online einen Laptop bestellt.", "translation": "I ordered a laptop online." },
+            { "text": "Wann liefern Sie die Bestellung?", "translation": "When will you deliver the order?" },
+            { "text": "Das Paket ist da!", "translation": "The parcel is here!" },
+            { "text": "Im Restaurant bestelle ich einen Salat.", "translation": "In the restaurant I order a salad." }
+          ]
+        },
+        {
+          "id": "cs3-e2",
+          "type": "MATCH_PAIRS",
+          "pairs": [
+            { "target": "bestellen", "base": "to order" },
+            { "target": "die Bestellung", "base": "the order" },
+            { "target": "liefern", "base": "to deliver" },
+            { "target": "das Paket", "base": "the parcel" },
+            { "target": "die Quittung", "base": "the receipt" }
+          ]
+        },
+        {
+          "id": "cs3-e3",
+          "type": "CLOZE",
+          "before": "Ich habe gestern einen Kopfhörer",
+          "after": ".",
+          "accepted": ["bestellt"],
+          "translation": "I ordered headphones yesterday.",
+          "hint": "bestellen, Perfekt (no ge-)"
+        },
+        {
+          "id": "cs3-e4",
+          "type": "MULTIPLE_CHOICE",
+          "instruction": "Which form fits? Sie haben das Paket heute ___.",
+          "prompt": "They delivered the parcel today.",
+          "promptLanguage": "BASE",
+          "options": ["geliefert", "geliefern", "liefert"],
+          "optionsLanguage": "TARGET",
+          "answerIndex": 0
+        },
+        {
+          "id": "cs3-e5",
+          "type": "TEACH",
+          "title": "mit einem neuen Laptop: the dative",
+          "body": "Step three: the **dative**, after *mit, zu, in* and *bei*. Here *ein* becomes **einem** (*der* and *das* words) or **einer** (*die* words).\n\nThe article already shows everything, so the adjective is easy: it's always **-en**, exactly like *mit dem neuen …* in Unit 18.\n\n- *mit **einem** neu**en** Laptop* (der)\n- *mit **einem** neu**en** Handy* (das)\n- *mit **einer** neu**en** Jacke* (die)",
+          "examples": [
+            { "text": "Ich habe ein Problem mit einem neuen Laptop.", "translation": "I have a problem with a new laptop." },
+            { "text": "Der Laptop kommt in einem großen Paket.", "translation": "The laptop comes in a big parcel." },
+            { "text": "Sie arbeitet bei einer kleinen Firma.", "translation": "She works for a small company." },
+            { "text": "Ich fahre mit einem alten Fahrrad.", "translation": "I ride an old bike." }
+          ]
+        },
+        {
+          "id": "cs3-e6",
+          "type": "CLOZE",
+          "before": "Ich habe ein Problem mit einem",
+          "after": "Handy.",
+          "accepted": ["neuen"],
+          "translation": "I have a problem with a new phone.",
+          "hint": "neu, after einem"
+        },
+        {
+          "id": "cs3-e7",
+          "type": "MULTIPLE_CHOICE",
+          "instruction": "Which form fits? Sie arbeitet bei einer ___ Firma.",
+          "prompt": "She works for a small company.",
+          "promptLanguage": "BASE",
+          "options": ["kleine", "kleinen", "kleiner"],
+          "optionsLanguage": "TARGET",
+          "answerIndex": 1
+        },
+        {
+          "id": "cs3-e8",
+          "type": "TEACH",
+          "title": "keine neuen Schuhe: the plural",
+          "body": "*ein* has no plural: *ein Paket, zwei Pakete*. But **keine** has one, and after *keine* the adjective always ends in **-en**, like *die netten Leute* in Unit 18:\n\n- *Ich habe **keine** neu**en** Schuhe.*\n- *Wir haben **keine** billig**en** Laptops.*\n\nWith no word in front at all, the ending is different: *Wir haben neu**e** Laptops.* Learn that one as a chunk for now, like *kurze Haare*.",
+          "examples": [
+            { "text": "Ich habe keine neuen Schuhe.", "translation": "I don't have any new shoes." },
+            { "text": "Wir haben leider keine billigen Laptops.", "translation": "Unfortunately we don't have any cheap laptops." },
+            { "text": "Die Pakete sind noch nicht da.", "translation": "The parcels aren't here yet." }
+          ]
+        },
+        {
+          "id": "cs3-e9",
+          "type": "CLOZE",
+          "before": "Wir haben leider keine",
+          "after": "Kopfhörer.",
+          "accepted": ["billigen"],
+          "translation": "Unfortunately we don't have any cheap headphones.",
+          "hint": "billig, after keine (plural)"
+        },
+        {
+          "id": "cs3-e10",
+          "type": "TEACH",
+          "title": "Ersatz: a replacement",
+          "body": "**der Ersatz** = the replacement. If something you ordered is broken, ask for one:\n\n- *Ich hätte gern Ersatz.* = I'd like a replacement.\n- *Wir liefern Ersatz.* = We'll deliver a replacement.\n\nIt usually has no article, like *Geld*.",
+          "examples": [
+            { "text": "Der Kopfhörer ist kaputt. Ich hätte gern Ersatz.", "translation": "The headphones are broken. I'd like a replacement." },
+            { "text": "Wir liefern morgen Ersatz.", "translation": "We'll deliver a replacement tomorrow." },
+            { "text": "Wann kommt meine Bestellung?", "translation": "When is my order coming?" }
+          ]
+        },
+        {
+          "id": "cs3-e11",
+          "type": "MATCH_PAIRS",
+          "pairs": [
+            { "target": "ein neuer Laptop", "base": "a new laptop (subject)" },
+            { "target": "einen neuen Laptop", "base": "a new laptop (object)" },
+            { "target": "mit einem neuen Laptop", "base": "with a new laptop" },
+            { "target": "mit einer neuen Jacke", "base": "with a new jacket" },
+            { "target": "keine neuen Schuhe", "base": "no new shoes" }
+          ]
+        },
+        {
+          "id": "cs3-e12",
+          "type": "WORD_ORDER",
+          "translation": "I ordered a new laptop online.",
+          "answer": "Ich habe online einen neuen Laptop bestellt.",
+          "alternatives": ["Ich habe einen neuen Laptop online bestellt."],
+          "distractors": ["neuer", "bestellen"]
+        },
+        {
+          "id": "cs3-e13",
+          "type": "TRANSLATE",
+          "source": "When will you deliver the order? (formal)",
+          "sourceLanguage": "BASE",
+          "accepted": ["Wann liefern Sie die Bestellung?"]
+        },
+        {
+          "id": "cs3-e14",
+          "type": "TRANSLATE",
+          "source": "Ich habe ein Problem mit einer neuen Bestellung.",
+          "sourceLanguage": "TARGET",
+          "accepted": ["I have a problem with a new order.", "I've got a problem with a new order.", "I have got a problem with a new order.", "I'm having a problem with a new order."]
+        },
+        {
+          "id": "cs3-e15",
+          "type": "LISTEN_TYPE",
+          "text": "Wann kommt das Paket?",
+          "translation": "When is the parcel coming?"
+        },
+        {
+          "id": "cs3-e16",
+          "type": "SHADOW",
+          "text": "Ich habe online einen neuen Laptop bestellt.",
+          "translation": "I ordered a new laptop online.",
+          "hint": "bestellt: be-SHTELT, with no ge-. Laptop is said the English way."
+        }
+      ]
+    },
+    {
+      "id": "cs4-hotline",
+      "title": "Calling the hotline",
+      "kind": "LEARN",
+      "introduces": ["kundenservice", "hotline", "warten", "einen-moment", "beschwerde", "sich-beschweren"],
+      "exercises": [
+        {
+          "id": "cs4-e1",
+          "type": "TEACH",
+          "title": "Kundenservice and Hotline",
+          "body": "- **der Kundenservice** = customer service: *Kunden* + *Service*\n- **die Hotline** = the helpline\n\nOn the phone, the person usually says the company or department and their name first: *Kundenservice, mein Name ist Weber.* Then you'll hear **Wie kann ich Ihnen helfen?** (How can I help you?)\n\nAnswer with **Ich habe ein Problem mit …** + dative.",
+          "examples": [
+            { "text": "Ich rufe den Kundenservice an.", "translation": "I'm calling customer service." },
+            { "text": "Kundenservice, mein Name ist Weber. Wie kann ich Ihnen helfen?", "translation": "Customer service, my name is Weber. How can I help you?" },
+            { "text": "Guten Tag, ich habe ein Problem mit meinem Laptop.", "translation": "Hello, I have a problem with my laptop." }
+          ]
+        },
+        {
+          "id": "cs4-e2",
+          "type": "TEACH",
+          "title": "Einen Moment, bitte!",
+          "body": "On a hotline you'll do a lot of waiting:\n\n- **Einen Moment, bitte!** = Just a moment, please! *Moment* is a *der* word, so it's *einen*, like *einen Kaffee*.\n- **warten** = to wait. Like *arbeiten*, it adds an *e* before some endings: *du wart**e**st, er wart**e**t*.\n- **warten auf** + accusative = to wait for. Learn it as a chunk: *Ich warte **auf den** Bus.*",
+          "examples": [
+            { "text": "Einen Moment, bitte!", "translation": "Just a moment, please!" },
+            { "text": "Ich warte schon zwanzig Minuten.", "translation": "I've already been waiting for twenty minutes." },
+            { "text": "Ich warte auf das Paket.", "translation": "I'm waiting for the parcel." },
+            { "text": "Wartest du auf den Bus?", "translation": "Are you waiting for the bus?" }
+          ]
+        },
+        {
+          "id": "cs4-e3",
+          "type": "CLOZE",
+          "before": "Ich",
+          "after": "schon zwanzig Minuten.",
+          "accepted": ["warte"],
+          "translation": "I've already been waiting for twenty minutes.",
+          "hint": "warten → ich …"
+        },
+        {
+          "id": "cs4-e4",
+          "type": "MULTIPLE_CHOICE",
+          "instruction": "Which form fits? Er ___ auf das Paket.",
+          "prompt": "He's waiting for the parcel.",
+          "promptLanguage": "BASE",
+          "options": ["warte", "wartet", "warten"],
+          "optionsLanguage": "TARGET",
+          "answerIndex": 1
+        },
+        {
+          "id": "cs4-e5",
+          "type": "TEACH",
+          "title": "Beschwerde and sich beschweren",
+          "body": "- **die Beschwerde** = the complaint\n- **sich beschweren** = to complain\n\n*sich beschweren* is a reflexive verb, like the ones in Unit 21: *ich beschwere **mich**, du beschwerst **dich**, er beschwert **sich***. With *möchten*, the verb goes to the end: *Ich möchte **mich** beschweren.*\n\nTo say what about, use **über** + accusative. Learn it as a chunk: *Er beschwert sich über das Essen.*",
+          "examples": [
+            { "text": "Ich möchte mich beschweren.", "translation": "I'd like to complain." },
+            { "text": "Ich habe eine Beschwerde.", "translation": "I have a complaint." },
+            { "text": "Der Kunde beschwert sich über das Essen.", "translation": "The customer is complaining about the food." },
+            { "text": "Warum beschwerst du dich?", "translation": "Why are you complaining?" }
+          ]
+        },
+        {
+          "id": "cs4-e6",
+          "type": "MULTIPLE_CHOICE",
+          "instruction": "Which is right?",
+          "prompt": "I'd like to complain.",
+          "promptLanguage": "BASE",
+          "options": ["Ich möchte mich beschweren.", "Ich möchte beschweren.", "Ich möchte sich beschweren."],
+          "optionsLanguage": "TARGET",
+          "answerIndex": 0
+        },
+        {
+          "id": "cs4-e7",
+          "type": "MATCH_PAIRS",
+          "pairs": [
+            { "target": "der Kundenservice", "base": "customer service" },
+            { "target": "die Hotline", "base": "the helpline" },
+            { "target": "die Beschwerde", "base": "the complaint" },
+            { "target": "sich beschweren", "base": "to complain" },
+            { "target": "warten", "base": "to wait" }
+          ]
+        },
+        {
+          "id": "cs4-e8",
+          "type": "TEACH",
+          "title": "mein neuer Laptop: kein and mein work like ein",
+          "body": "Step four, and it's good news: **kein** and **mein, dein, sein, ihr, Ihr** have the same endings as *ein*. So the adjective after them works the same way:\n\n- *Mein neu**er** Laptop ist kaputt.* (der, subject)\n- *Dein alt**es** Handy funktioniert noch.* (das)\n- *Das ist kein gut**er** Service.* (der)\n- *Ich habe mein**en** alt**en** Laptop zurückgegeben.* (der, object)\n\nAnd unlike *ein*, they have a plural. In the plural it's always **-en**: *mein**e** neu**en** Kopfhörer*.",
+          "examples": [
+            { "text": "Mein neuer Laptop ist kaputt.", "translation": "My new laptop is broken." },
+            { "text": "Dein altes Handy funktioniert noch.", "translation": "Your old phone still works.", "hint": "noch = still" },
+            { "text": "Das ist kein guter Service.", "translation": "That's not good service." },
+            { "text": "Meine neuen Kopfhörer funktionieren nicht.", "translation": "My new headphones don't work." }
+          ]
+        },
+        {
+          "id": "cs4-e9",
+          "type": "CLOZE",
+          "before": "Mein",
+          "after": "Laptop funktioniert nicht.",
+          "accepted": ["neuer"],
+          "translation": "My new laptop doesn't work.",
+          "hint": "neu, after mein (der Laptop, subject)"
+        },
+        {
+          "id": "cs4-e10",
+          "type": "MULTIPLE_CHOICE",
+          "instruction": "Which form fits? Ich habe ein Problem mit meinem ___ Handy.",
+          "prompt": "I have a problem with my new phone.",
+          "promptLanguage": "BASE",
+          "options": ["neues", "neuen", "neuem"],
+          "optionsLanguage": "TARGET",
+          "answerIndex": 1
+        },
+        {
+          "id": "cs4-e11",
+          "type": "CLOZE",
+          "before": "Das ist kein",
+          "after": "Problem.",
+          "accepted": ["großes"],
+          "translation": "That's not a big problem.",
+          "hint": "groß, after kein (das Problem)"
+        },
+        {
+          "id": "cs4-e12",
+          "type": "WORD_ORDER",
+          "translation": "My new headphones are broken.",
+          "answer": "Mein neuer Kopfhörer ist kaputt.",
+          "distractors": ["neue", "neues"]
+        },
+        {
+          "id": "cs4-e13",
+          "type": "TRANSLATE",
+          "source": "I have a problem with my laptop.",
+          "sourceLanguage": "BASE",
+          "accepted": ["Ich habe ein Problem mit meinem Laptop."]
+        },
+        {
+          "id": "cs4-e14",
+          "type": "TRANSLATE",
+          "source": "Einen Moment, bitte! Ich helfe Ihnen gern.",
+          "sourceLanguage": "TARGET",
+          "accepted": ["Just a moment, please! I'm happy to help you.", "One moment, please! I'm happy to help you.", "Just a moment please! I'm happy to help you.", "One moment please! I'm happy to help you.", "Just a moment, please. I'm happy to help you.", "One moment, please. I'm happy to help you.", "Just a moment, please! I'll gladly help you.", "One moment, please! I'll gladly help you.", "Just a moment, please! I'd be happy to help you.", "One moment, please! I'd be happy to help you.", "Just a moment, please! I'm glad to help you.", "One moment, please! I'm glad to help you.", "Just a moment, please! I'll be happy to help you.", "One moment, please! I'll be happy to help you."]
+        },
+        {
+          "id": "cs4-e15",
+          "type": "LISTEN_TYPE",
+          "text": "Ich möchte mich beschweren.",
+          "translation": "I'd like to complain."
+        },
+        {
+          "id": "cs4-e16",
+          "type": "SHADOW",
+          "text": "Guten Tag, ich habe ein Problem mit meinem neuen Laptop.",
+          "translation": "Hello, I have a problem with my new laptop.",
+          "hint": "meinem neuen: two endings in a row, -em then -en. Say both clearly."
+        }
+      ]
+    },
+    {
+      "id": "cs5-complaint",
+      "title": "Sorting it out",
+      "kind": "PRACTICE",
+      "introduces": ["geraet", "kasse"],
+      "exercises": [
+        {
+          "id": "cs5-e1",
+          "type": "TEACH",
+          "title": "Gerät, Kasse and two phrases",
+          "body": "Two more words, and two phrases you'll hear on the phone:\n\n- **das Gerät** = the device. Hotlines use it for anything with a plug: a laptop, a phone, headphones.\n- **die Kasse** = the till, the checkout. **zur Kasse** = to the till.\n- **Das tut mir leid.** = I'm sorry (about that). Like *wehtun*, it uses *tut* and *mir*.\n- **Auf Wiederhören!** = Goodbye! on the phone. *Wiedersehen* is for seeing, *Wiederhören* for hearing.",
+          "examples": [
+            { "text": "Das Gerät ist defekt.", "translation": "The device is faulty." },
+            { "text": "Bitte gehen Sie zur Kasse.", "translation": "Please go to the till." },
+            { "text": "Oh, das tut mir leid.", "translation": "Oh, I'm sorry about that." },
+            { "text": "Danke! Auf Wiederhören!", "translation": "Thanks! Goodbye! (on the phone)" }
+          ]
+        },
+        {
+          "id": "cs5-e2",
+          "type": "TEACH",
+          "title": "Am Telefon",
+          "body": "Tom ordered headphones online. After a week they stopped working, so he calls the hotline. Read along, and tap each line to hear it.",
+          "examples": [
+            { "text": "Kundenservice, mein Name ist Weber. Wie kann ich Ihnen helfen?", "translation": "Ms Weber: Customer service, my name is Weber. How can I help you?" },
+            { "text": "Guten Tag, hier ist Tom Fischer. Ich habe ein Problem mit meinem neuen Kopfhörer. Er funktioniert nicht.", "translation": "Tom: Hello, this is Tom Fischer. I have a problem with my new headphones. They don't work." },
+            { "text": "Oh, das tut mir leid. Wann haben Sie den Kopfhörer bestellt?", "translation": "Ms Weber: Oh, I'm sorry about that. When did you order the headphones?" },
+            { "text": "Letzte Woche. Das Paket ist am Montag gekommen, und jetzt ist das Gerät schon kaputt!", "translation": "Tom: Last week. The parcel came on Monday, and now the device is already broken!" },
+            { "text": "Einen Moment, bitte … Ja, hier ist Ihre Bestellung. Der Kopfhörer hat zwei Jahre Garantie.", "translation": "Ms Weber: Just a moment, please … Yes, here's your order. The headphones have a two-year guarantee." },
+            { "text": "Gut! Ich hätte gern Ersatz, bitte.", "translation": "Tom: Good! I'd like a replacement, please." },
+            { "text": "Kein Problem. Wir liefern am Freitag einen neuen Kopfhörer. Bitte geben Sie dann den alten Kopfhörer zurück.", "translation": "Ms Weber: No problem. We'll deliver new headphones on Friday. Please give back the old headphones then." },
+            { "text": "Brauche ich die Quittung?", "translation": "Tom: Do I need the receipt?" },
+            { "text": "Nein, Sie brauchen keine Quittung. Ich habe Ihre Bestellung hier.", "translation": "Ms Weber: No, you don't need a receipt. I have your order here." },
+            { "text": "Super, danke! Auf Wiederhören!", "translation": "Tom: Great, thanks! Goodbye!" },
+            { "text": "Auf Wiederhören!", "translation": "Ms Weber: Goodbye!" }
+          ]
+        },
+        {
+          "id": "cs5-e3",
+          "type": "MULTIPLE_CHOICE",
+          "instruction": "From the phone call: what's wrong with Tom's headphones?",
+          "prompt": "Was ist das Problem?",
+          "promptLanguage": "TARGET",
+          "options": ["They don't work.", "They're the wrong colour.", "The parcel never came."],
+          "optionsLanguage": "BASE",
+          "answerIndex": 0
+        },
+        {
+          "id": "cs5-e4",
+          "type": "MULTIPLE_CHOICE",
+          "instruction": "From the phone call: when will the new headphones come?",
+          "prompt": "Wann liefern sie den neuen Kopfhörer?",
+          "promptLanguage": "TARGET",
+          "options": ["on Monday", "on Friday", "next week"],
+          "optionsLanguage": "BASE",
+          "answerIndex": 1
+        },
+        {
+          "id": "cs5-e5",
+          "type": "TEACH",
+          "title": "Im Geschäft",
+          "body": "Lena bought a jumper yesterday, but it's too small. She takes it back to the shop. Read along, and tap each line to hear it.",
+          "examples": [
+            { "text": "Guten Tag! Kann ich Ihnen helfen?", "translation": "Shop assistant: Hello! Can I help you?" },
+            { "text": "Ja, bitte. Ich habe gestern diesen Pullover gekauft, aber die Größe ist falsch. Er ist zu klein.", "translation": "Lena: Yes, please. I bought this jumper yesterday, but the size is wrong. It's too small." },
+            { "text": "Haben Sie die Quittung?", "translation": "Shop assistant: Do you have the receipt?" },
+            { "text": "Ja, hier ist sie.", "translation": "Lena: Yes, here it is." },
+            { "text": "Möchten Sie den Pullover umtauschen oder zurückgeben?", "translation": "Shop assistant: Would you like to exchange the jumper or return it?" },
+            { "text": "Umtauschen, bitte. Haben Sie den Pullover auch in Größe L?", "translation": "Lena: Exchange it, please. Do you have the jumper in size L too?" },
+            { "text": "Einen Moment … In Rot leider nicht, aber hier ist ein blauer Pullover in Größe L.", "translation": "Shop assistant: Just a moment … Not in red, unfortunately, but here's a blue jumper in size L." },
+            { "text": "Blau ist auch schön. Ich nehme den blauen Pullover!", "translation": "Lena: Blue is nice too. I'll take the blue jumper!" },
+            { "text": "Gut. Dann gehen Sie bitte zur Kasse.", "translation": "Shop assistant: Good. Then please go to the till." },
+            { "text": "Danke! Sie sind sehr nett.", "translation": "Lena: Thank you! You're very kind." }
+          ]
+        },
+        {
+          "id": "cs5-e6",
+          "type": "MULTIPLE_CHOICE",
+          "instruction": "From the shop: why does Lena bring the jumper back?",
+          "prompt": "Warum möchte Lena den Pullover umtauschen?",
+          "promptLanguage": "TARGET",
+          "options": ["It's broken.", "It's too small.", "She doesn't like the colour."],
+          "optionsLanguage": "BASE",
+          "answerIndex": 1
+        },
+        {
+          "id": "cs5-e7",
+          "type": "MULTIPLE_CHOICE",
+          "instruction": "From the shop: what does Lena get in the end?",
+          "prompt": "Welchen Pullover nimmt Lena?",
+          "promptLanguage": "TARGET",
+          "options": ["a red jumper in size L", "a blue jumper in size L", "nothing: she gets her money back"],
+          "optionsLanguage": "BASE",
+          "answerIndex": 1
+        },
+        {
+          "id": "cs5-e8",
+          "type": "MATCH_PAIRS",
+          "pairs": [
+            { "target": "das Gerät", "base": "the device" },
+            { "target": "die Kasse", "base": "the till" },
+            { "target": "Das tut mir leid.", "base": "I'm sorry about that." },
+            { "target": "Auf Wiederhören!", "base": "Goodbye! (on the phone)" },
+            { "target": "Ich hätte gern Ersatz.", "base": "I'd like a replacement." }
+          ]
+        },
+        {
+          "id": "cs5-e9",
+          "type": "CLOZE",
+          "before": "Hier ist ein",
+          "after": "Pullover in Größe L.",
+          "accepted": ["blauer"],
+          "translation": "Here's a blue jumper in size L.",
+          "hint": "blau, after ein (der Pullover, subject)"
+        },
+        {
+          "id": "cs5-e10",
+          "type": "CLOZE",
+          "before": "Wir liefern am Freitag einen",
+          "after": "Kopfhörer.",
+          "accepted": ["neuen"],
+          "translation": "We'll deliver new headphones on Friday.",
+          "hint": "neu, after einen"
+        },
+        {
+          "id": "cs5-e11",
+          "type": "MULTIPLE_CHOICE",
+          "instruction": "The shop assistant asks you this. What's the best answer?",
+          "prompt": "Haben Sie die Quittung?",
+          "promptLanguage": "TARGET",
+          "options": ["Ja, hier ist die Quittung.", "Ja, ich habe ein Problem.", "Nein, die Größe ist richtig."],
+          "optionsLanguage": "TARGET",
+          "answerIndex": 0
+        },
+        {
+          "id": "cs5-e12",
+          "type": "WORD_ORDER",
+          "translation": "I bought this jumper yesterday, but the size is wrong.",
+          "answer": "Ich habe gestern diesen Pullover gekauft, aber die Größe ist falsch.",
+          "alternatives": ["Ich habe diesen Pullover gestern gekauft, aber die Größe ist falsch."],
+          "distractors": ["richtig", "dieser"]
+        },
+        {
+          "id": "cs5-e13",
+          "type": "TRANSLATE",
+          "source": "My new laptop doesn't work. I'd like a replacement.",
+          "sourceLanguage": "BASE",
+          "accepted": ["Mein neuer Laptop funktioniert nicht. Ich hätte gern Ersatz.", "Mein neuer Laptop funktioniert nicht. Ich hätte gerne Ersatz.", "Mein neuer Laptop funktioniert nicht. Ich hätte gern einen Ersatz.", "Mein neuer Laptop funktioniert nicht. Ich hätte gerne einen Ersatz.", "Mein neuer Laptop funktioniert nicht. Ich möchte Ersatz.", "Mein neuer Laptop funktioniert nicht. Ich möchte einen Ersatz.", "Mein neuer Laptop funktioniert nicht, ich hätte gern Ersatz.", "Mein neuer Laptop funktioniert nicht. Ich hätte gern Ersatz, bitte."]
+        },
+        {
+          "id": "cs5-e14",
+          "type": "TRANSLATE",
+          "source": "Der Kopfhörer hat zwei Jahre Garantie.",
+          "sourceLanguage": "TARGET",
+          "accepted": ["The headphones have a two-year guarantee.", "The headphones have a two-year warranty.", "The headphones have a two year guarantee.", "The headphones have a two year warranty.", "The headphones have a 2-year guarantee.", "The headphones have a 2-year warranty.", "The headphones have two years' guarantee.", "The headphones have two years' warranty.", "The headphones have two years of guarantee.", "The headphones have two years of warranty.", "The headphones have a guarantee of two years.", "The headphones have a warranty of two years.", "The headphones come with a two-year guarantee.", "The headphones come with a two-year warranty.", "The headphones are under guarantee for two years.", "The headphones are under warranty for two years."]
+        },
+        {
+          "id": "cs5-e15",
+          "type": "LISTEN_TYPE",
+          "text": "Ich habe ein Problem mit meinem neuen Kopfhörer.",
+          "translation": "I have a problem with my new headphones."
+        },
+        {
+          "id": "cs5-e16",
+          "type": "SHADOW",
+          "text": "Ich habe gestern diesen Pullover gekauft, aber er ist zu klein.",
+          "translation": "I bought this jumper yesterday, but it's too small.",
+          "hint": "Pause briefly at the comma. gekauft: ge-KOWFT, ow as in cow."
+        }
+      ]
+    }
+  ]
+}

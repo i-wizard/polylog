@@ -1,0 +1,917 @@
+{
+  "id": "24-arzt",
+  "level": "A2",
+  "title": "At the doctor's II",
+  "description": "More body parts, saying how you feel with mir (Mir tut der Kopf weh, Mir ist übel), and how long something has been going on with seit. Then a full doctor's appointment, from reception to telling a friend.",
+  "icon": "🏥",
+  "vocab": [
+    { "id": "gesicht", "text": "Gesicht", "translations": ["face"], "partOfSpeech": "NOUN", "gender": "n", "plural": "Gesichter", "pronunciation": "ge-ZIKHT (soft ch)", "example": { "text": "Dein Gesicht ist rot. Hast du Fieber?", "translation": "Your face is red. Do you have a temperature?" } },
+    { "id": "ohr", "text": "Ohr", "translations": ["ear"], "partOfSpeech": "NOUN", "gender": "n", "plural": "Ohren", "pronunciation": "ohr (long o)", "example": { "text": "Meine Ohren tun weh.", "translation": "My ears hurt." } },
+    { "id": "nase", "text": "Nase", "translations": ["nose"], "partOfSpeech": "NOUN", "gender": "f", "plural": "Nasen", "pronunciation": "NAH-ze", "example": { "text": "Meine Nase ist kalt.", "translation": "My nose is cold." } },
+    { "id": "mund", "text": "Mund", "translations": ["mouth"], "partOfSpeech": "NOUN", "gender": "m", "plural": "Münder", "pronunciation": "moont (short oo; d sounds like t)", "example": { "text": "Mein Mund ist sehr trocken.", "translation": "My mouth is very dry." } },
+    { "id": "schulter", "text": "Schulter", "translations": ["shoulder"], "partOfSpeech": "NOUN", "gender": "f", "plural": "Schultern", "pronunciation": "SHOOL-ter (short oo)", "example": { "text": "Meine Schulter tut weh.", "translation": "My shoulder hurts." } },
+    { "id": "brust", "text": "Brust", "translations": ["chest", "breast"], "partOfSpeech": "NOUN", "gender": "f", "plural": "Brüste", "pronunciation": "broost (short oo)", "example": { "text": "Ich habe Schmerzen in der Brust.", "translation": "I have pains in my chest." } },
+    { "id": "knie", "text": "Knie", "translations": ["knee"], "partOfSpeech": "NOUN", "gender": "n", "plural": "Knie", "pronunciation": "k-NEE (say the k!)", "example": { "text": "Mein Knie tut weh, wenn ich wandere.", "translation": "My knee hurts when I go hiking." } },
+    { "id": "finger", "text": "Finger", "translations": ["finger"], "partOfSpeech": "NOUN", "gender": "m", "plural": "Finger", "pronunciation": "FING-er (ng as in 'singer', no hard g)", "example": { "text": "Ich habe zehn Finger.", "translation": "I have ten fingers." } },
+    { "id": "haut", "text": "Haut", "translations": ["skin"], "partOfSpeech": "NOUN", "gender": "f", "plural": "Häute", "pronunciation": "howt", "example": { "text": "Meine Haut ist sehr trocken.", "translation": "My skin is very dry." } },
+    { "id": "herz", "text": "Herz", "translations": ["heart"], "partOfSpeech": "NOUN", "gender": "n", "plural": "Herzen", "pronunciation": "hairts", "example": { "text": "Ihr Herz ist gesund.", "translation": "Your heart is healthy." } },
+    { "id": "schwindlig", "text": "schwindlig", "translations": ["dizzy"], "partOfSpeech": "ADJECTIVE", "pronunciation": "SHVIND-likh (soft ch)", "example": { "text": "Mir ist schwindlig.", "translation": "I feel dizzy." } },
+    { "id": "uebel", "text": "übel", "translations": ["nauseous (feeling sick)", "sick (feeling like throwing up)", "queasy"], "partOfSpeech": "ADJECTIVE", "pronunciation": "Ü-bel (long ü: ee with rounded lips)", "example": { "text": "Mir ist übel.", "translation": "I feel sick." } },
+    { "id": "verletzt", "text": "verletzt", "translations": ["injured", "hurt (injured)"], "partOfSpeech": "ADJECTIVE", "pronunciation": "fer-LETST", "example": { "text": "Er ist am Knie verletzt.", "translation": "He's injured his knee." } },
+    { "id": "gebrochen", "text": "gebrochen", "translations": ["broken (bone)", "fractured"], "partOfSpeech": "ADJECTIVE", "pronunciation": "ge-BRO-khen (back-of-throat ch)", "example": { "text": "Mein Arm ist gebrochen.", "translation": "My arm is broken." } },
+    { "id": "seit", "text": "seit", "translations": ["since (time)", "for (up to now)", "since", "for"], "partOfSpeech": "PREPOSITION", "pronunciation": "zite (the s sounds like z)", "example": { "text": "Ich habe seit drei Tagen Fieber.", "translation": "I've had a temperature for three days." } },
+    { "id": "seit-wann", "text": "Seit wann?", "translations": ["Since when?", "How long (up to now)?"], "partOfSpeech": "PHRASE", "pronunciation": "zite VAN", "example": { "text": "Seit wann haben Sie die Schmerzen?", "translation": "How long have you had the pain?" } },
+    { "id": "grippe", "text": "Grippe", "translations": ["flu", "influenza"], "partOfSpeech": "NOUN", "gender": "f", "plural": "Grippen", "pronunciation": "GRIP-pe", "example": { "text": "Ich habe seit einer Woche Grippe.", "translation": "I've had flu for a week." } },
+    { "id": "niesen", "text": "niesen", "translations": ["to sneeze"], "partOfSpeech": "VERB", "pronunciation": "NEE-zen", "example": { "text": "Warum niest du so oft?", "translation": "Why are you sneezing so often?" } },
+    { "id": "gesundheit", "text": "Gesundheit!", "translations": ["Bless you!", "Bless you! (after a sneeze)"], "partOfSpeech": "PHRASE", "pronunciation": "ge-ZOONT-hite", "example": { "text": "Hatschi! – Gesundheit! – Danke!", "translation": "Atchoo! – Bless you! – Thanks!" } },
+    { "id": "wartezimmer", "text": "Wartezimmer", "translations": ["waiting room"], "partOfSpeech": "NOUN", "gender": "n", "plural": "Wartezimmer", "pronunciation": "VAR-te-tsim-mer", "example": { "text": "Bitte warten Sie im Wartezimmer.", "translation": "Please wait in the waiting room." } },
+    { "id": "versichertenkarte", "text": "Versichertenkarte", "translations": ["health insurance card", "insurance card"], "partOfSpeech": "NOUN", "gender": "f", "plural": "Versichertenkarten", "pronunciation": "fer-ZIKH-er-ten-kar-te (soft ch)", "example": { "text": "Hier ist meine Versichertenkarte.", "translation": "Here's my health insurance card." } },
+    { "id": "dabeihaben", "text": "dabeihaben", "translations": ["to have on you", "to have with you"], "partOfSpeech": "VERB", "pronunciation": "da-BY-hah-ben", "example": { "text": "Haben Sie Ihre Versichertenkarte dabei?", "translation": "Do you have your health insurance card with you?" } },
+    { "id": "allergie", "text": "Allergie", "translations": ["allergy"], "partOfSpeech": "NOUN", "gender": "f", "plural": "Allergien", "pronunciation": "a-lair-GEE (hard g, stress at the end)", "example": { "text": "Haben Sie Allergien?", "translation": "Do you have any allergies?" } },
+    { "id": "allergisch", "text": "allergisch", "translations": ["allergic"], "partOfSpeech": "ADJECTIVE", "pronunciation": "a-LAIR-gish", "example": { "text": "Ich bin allergisch gegen Penicillin.", "translation": "I'm allergic to penicillin." } },
+    { "id": "untersuchen", "text": "untersuchen", "translations": ["to examine"], "partOfSpeech": "VERB", "pronunciation": "oon-ter-ZOO-khen (back-of-throat ch)", "example": { "text": "Die Ärztin untersucht mein Knie.", "translation": "The doctor is examining my knee." } },
+    { "id": "untersuchung", "text": "Untersuchung", "translations": ["examination (medical)", "check-up", "examination"], "partOfSpeech": "NOUN", "gender": "f", "plural": "Untersuchungen", "pronunciation": "oon-ter-ZOO-khoong", "example": { "text": "Die Untersuchung dauert nicht lange.", "translation": "The examination doesn't take long." } },
+    { "id": "atmen", "text": "atmen", "translations": ["to breathe"], "partOfSpeech": "VERB", "pronunciation": "AHT-men (long a)", "example": { "text": "Ich kann nicht gut atmen.", "translation": "I can't breathe properly." } },
+    { "id": "tief", "text": "tief", "translations": ["deep", "deeply"], "partOfSpeech": "ADJECTIVE", "pronunciation": "teef", "example": { "text": "Atmen Sie bitte tief ein!", "translation": "Please breathe in deeply!" } },
+    { "id": "hausarzt", "text": "Hausarzt", "translations": ["GP (family doctor)", "family doctor", "GP"], "partOfSpeech": "NOUN", "gender": "m", "plural": "Hausärzte", "pronunciation": "HOWS-artst", "example": { "text": "Mein Hausarzt ist sehr nett.", "translation": "My GP is very nice." } },
+    { "id": "nehmen-sie-platz", "text": "Nehmen Sie bitte Platz.", "translations": ["Please take a seat.", "Please sit down."], "partOfSpeech": "PHRASE", "pronunciation": "NAY-men zee BIT-te plats", "example": { "text": "Nehmen Sie bitte im Wartezimmer Platz.", "translation": "Please take a seat in the waiting room." } }
+  ],
+  "grammarNotes": [
+    {
+      "id": "arzt-body",
+      "title": "More body parts and their plurals",
+      "body": "Four of the new body parts are **das** words: *das Gesicht, das Ohr, das Knie, das Herz*. **die Nase, die Schulter, die Brust** and **die Haut** are *die* words.\n\nIn the plural the article is always **die**:\n\n- **Finger** and **Knie** don't change: *ein Finger, zehn Finger*.\n- **Ohr**, **Schulter** and **Herz** add **-en** or **-n**.\n- **Mund** and **Gesicht** add **-er**, and *Mund* takes an umlaut: *die Münder*.\n\nAches work like in Unit 13: body part + **Schmerzen**. With *Ohr* you use the plural: **Ohrenschmerzen** (earache). For the chest, people usually say **Schmerzen in der Brust**.",
+      "table": [
+        ["Singular", "Plural", "English"],
+        ["das Gesicht", "die Gesichter", "face"],
+        ["das Ohr", "die Ohren", "ear"],
+        ["die Nase", "die Nasen", "nose"],
+        ["der Mund", "die Münder", "mouth"],
+        ["die Schulter", "die Schultern", "shoulder"],
+        ["die Brust", "die Brüste", "chest"],
+        ["das Knie", "die Knie", "knee"],
+        ["der Finger", "die Finger", "finger"],
+        ["die Haut", "die Häute", "skin"],
+        ["das Herz", "die Herzen", "heart"]
+      ]
+    },
+    {
+      "id": "arzt-dative-feelings",
+      "title": "Mir tut … weh, Mir ist übel: the dative for how you feel",
+      "body": "**Mir tut der Kopf weh** means the same as *Mein Kopf tut weh*, and Germans say it all the time. Now you know the dative pronouns from Unit 16, you can see how it works: literally *To me, the head hurts*.\n\n- The person goes in the **dative**: *mir, dir, ihm, ihr, uns, Ihnen*.\n- The body part is still the **subject**, so it takes **der, die, das** (not *mein*: *mir* already says whose it is).\n- More than one thing hurts → **tun**: *Mir tun die Füße weh.*\n\nThe same pattern says how you feel **inside**: dative + **ist** + adjective. *Mir ist schwindlig* (I feel dizzy), *Mir ist übel* (I feel sick), *Mir ist kalt* (I'm cold). Never *Ich bin kalt*!\n\n**verletzt** (injured) and **gebrochen** (broken) are different: they describe you or the body part, so use plain **sein**: *Ich bin verletzt. Mein Arm ist gebrochen.*",
+      "table": [
+        ["German", "English"],
+        ["Mir tut der Kopf weh.", "My head hurts."],
+        ["Mir tun die Füße weh.", "My feet hurt."],
+        ["Tut dir der Rücken weh?", "Does your back hurt?"],
+        ["Ihm tut das Knie weh.", "His knee hurts."],
+        ["Mir ist schwindlig.", "I feel dizzy."],
+        ["Ist Ihnen übel?", "Do you feel sick?"],
+        ["Mir ist kalt.", "I'm cold."],
+        ["Mein Arm ist gebrochen.", "My arm is broken."]
+      ]
+    },
+    {
+      "id": "arzt-seit",
+      "title": "seit: for and since, with the present tense",
+      "body": "English says *I **have had** a temperature **for** three days*. German uses the **present tense** with **seit**, because the fever is still there now:\n\n- *Ich **habe seit** drei Tagen Fieber.*\n- *Ich **wohne seit** einem Jahr in Berlin.*\n\nSo **seit** covers both English *for* (a length of time) and *since* (a starting point): *seit zwei Wochen* = for two weeks, *seit Montag* = since Monday. Don't use *für* here.\n\n**seit** always takes the **dative**, like *mit*: *eine Woche* → *seit **einer** Woche*. In the dative plural the noun adds **-n** if it can, as in Unit 18: *zwei Tage* → *seit zwei Tage**n***.\n\nDays and *gestern* need no article: *seit Montag, seit gestern*. The question is **Seit wann …?** (literally *since when?*), which English usually turns into *How long …?*",
+      "table": [
+        ["Word", "One", "More than one"],
+        ["der Tag", "seit einem Tag", "seit zwei Tagen"],
+        ["die Woche", "seit einer Woche", "seit zwei Wochen"],
+        ["der Monat", "seit einem Monat", "seit drei Monaten"],
+        ["das Jahr", "seit einem Jahr", "seit zwei Jahren"],
+        ["die Stunde", "seit einer Stunde", "seit zwei Stunden"]
+      ]
+    },
+    {
+      "id": "arzt-seit-vor",
+      "title": "seit or vor? Still going, or over",
+      "body": "Both words take the **dative** with exactly the same forms (*seit / vor drei Tagen*), but they mean very different things:\n\n- **seit** = for, since. It **started in the past and is still going**, so use the **present tense**: *Ich habe seit drei Tagen Fieber.*\n- **vor** = ago. It **happened and is over**, so use a past form, the Perfekt or *war / hatte*: *Ich hatte vor drei Tagen Fieber.*\n\nWith a time, **vor** goes **before** the time, where English puts *ago* after it: *vor einer Woche* = a week ago.\n\nTo ask when something started, use plain **Wann?**: *Wann waren Sie krank? Vor einem Monat.*",
+      "table": [
+        ["German", "English"],
+        ["Ich habe seit drei Tagen Fieber.", "I've had a temperature for three days."],
+        ["Ich hatte vor drei Tagen Fieber.", "I had a temperature three days ago."],
+        ["Ich wohne seit einem Jahr hier.", "I've lived here for a year."],
+        ["Ich bin vor einem Jahr nach Berlin gekommen.", "I came to Berlin a year ago."],
+        ["Seit wann sind Sie krank?", "How long have you been ill?"],
+        ["Wann waren Sie beim Arzt?", "When were you at the doctor's?"]
+      ]
+    },
+    {
+      "id": "arzt-practice",
+      "title": "At the practice: phrases you'll hear",
+      "body": "In Germany you take your **Versichertenkarte** (health insurance card) to every appointment, and the first thing you hear is often **Haben Sie Ihre Versichertenkarte dabei?** **dabeihaben** (to have on you) is separable, like *anrufen*.\n\n**beim Arzt** = at the doctor's. It's *bei dem*, shortened like *im* and *zum*. **ins Wartezimmer** (Wohin?) but **im Wartezimmer** (Wo?), the two-way rule from Unit 17.\n\n**untersuchen** (to examine) has no *ge-* in the Perfekt, like *besuchen*: *Die Ärztin hat mich untersucht.* **atmen** adds an *e*, like *arbeiten*: *du atmest, er atmet*.\n\nTo pass on the doctor's advice, use **dass** with **sollen** at the very end: *Die Ärztin sagt, dass ich zu Hause bleiben **soll**.*",
+      "table": [
+        ["German", "English"],
+        ["Haben Sie einen Termin?", "Do you have an appointment?"],
+        ["Haben Sie Ihre Versichertenkarte dabei?", "Do you have your insurance card?"],
+        ["Nehmen Sie bitte Platz.", "Please take a seat."],
+        ["Was fehlt Ihnen?", "What's the matter?"],
+        ["Seit wann haben Sie die Schmerzen?", "How long have you had the pain?"],
+        ["Haben Sie Allergien?", "Do you have any allergies?"],
+        ["Atmen Sie tief ein!", "Breathe in deeply!"],
+        ["Die Ärztin sagt, dass ich … soll.", "The doctor says I should …"]
+      ]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "dc1-body",
+      "title": "Ears, nose and mouth",
+      "kind": "LEARN",
+      "introduces": ["gesicht", "ohr", "nase", "mund", "schulter", "brust", "knie", "finger", "haut", "herz"],
+      "exercises": [
+        {
+          "id": "dc1-e1",
+          "type": "TEACH",
+          "title": "Your face",
+          "body": "In Unit 13 you learned *der Kopf, das Auge* and *der Zahn*. Now the rest of your face. Learn each word with its article:\n\n- **das Gesicht** = the face\n- **das Ohr** = the ear\n- **die Nase** = the nose\n- **der Mund** = the mouth",
+          "examples": [
+            { "text": "das Gesicht", "translation": "the face", "hint": "ge-ZIKHT: soft ch, as in ich" },
+            { "text": "das Ohr", "translation": "the ear", "hint": "a long o" },
+            { "text": "die Nase", "translation": "the nose" },
+            { "text": "der Mund", "translation": "the mouth", "hint": "a short oo, and the d sounds like t" },
+            { "text": "Dein Gesicht ist rot. Hast du Fieber?", "translation": "Your face is red. Do you have a temperature?" }
+          ]
+        },
+        {
+          "id": "dc1-e2",
+          "type": "MATCH_PAIRS",
+          "pairs": [
+            { "target": "das Gesicht", "base": "the face" },
+            { "target": "das Ohr", "base": "the ear" },
+            { "target": "die Nase", "base": "the nose" },
+            { "target": "der Mund", "base": "the mouth" },
+            { "target": "das Auge", "base": "the eye" }
+          ]
+        },
+        {
+          "id": "dc1-e3",
+          "type": "MULTIPLE_CHOICE",
+          "instruction": "der, die or das?",
+          "prompt": "Ohr",
+          "promptLanguage": "TARGET",
+          "options": ["der", "die", "das"],
+          "optionsLanguage": "TARGET",
+          "answerIndex": 2
+        },
+        {
+          "id": "dc1-e4",
+          "type": "TEACH",
+          "title": "Shoulder, chest, knee, finger",
+          "body": "Further down the body:\n\n- **die Schulter** = the shoulder\n- **die Brust** = the chest\n- **das Knie** = the knee. Unlike English, you say the **k**: *k-NEE*.\n- **der Finger** = the finger. The *ng* sounds like *singer*, with no hard *g*.\n\nThey all work with *wehtun*, just like in Unit 13: *Meine Schulter tut weh.*",
+          "examples": [
+            { "text": "die Schulter", "translation": "the shoulder" },
+            { "text": "die Brust", "translation": "the chest" },
+            { "text": "das Knie", "translation": "the knee", "hint": "say the k: k-NEE" },
+            { "text": "der Finger", "translation": "the finger", "hint": "FING-er, like 'singer'" },
+            { "text": "Mein Knie tut weh, wenn ich wandere.", "translation": "My knee hurts when I go hiking." }
+          ]
+        },
+        {
+          "id": "dc1-e5",
+          "type": "MATCH_PAIRS",
+          "pairs": [
+            { "target": "die Schulter", "base": "the shoulder" },
+            { "target": "die Brust", "base": "the chest" },
+            { "target": "das Knie", "base": "the knee" },
+            { "target": "der Finger", "base": "the finger" },
+            { "target": "der Rücken", "base": "the back" }
+          ]
+        },
+        {
+          "id": "dc1-e6",
+          "type": "LISTEN_CHOOSE",
+          "instruction": "Which do you hear?",
+          "options": ["der Mund", "der Mann"],
+          "answerIndex": 0
+        },
+        {
+          "id": "dc1-e7",
+          "type": "TEACH",
+          "title": "Skin and heart",
+          "body": "- **die Haut** = the skin. *au* sounds like the *ow* in *how*.\n- **das Herz** = the heart. The *z* sounds like *ts*: *hairts*.\n\nYou'll hear both at a check-up: *Ihr Herz ist gesund.*",
+          "examples": [
+            { "text": "Meine Haut ist sehr trocken.", "translation": "My skin is very dry." },
+            { "text": "Ihr Herz ist gesund.", "translation": "Your heart is healthy." },
+            { "text": "Ich habe Schmerzen in der Brust.", "translation": "I have pains in my chest." }
+          ]
+        },
+        {
+          "id": "dc1-e8",
+          "type": "CLOZE",
+          "before": "Ihr",
+          "after": "ist gesund, Frau Weber.",
+          "accepted": ["Herz"],
+          "translation": "Your heart is healthy, Ms Weber.",
+          "hint": "the heart"
+        },
+        {
+          "id": "dc1-e9",
+          "type": "TEACH",
+          "title": "Two ears, ten fingers",
+          "body": "In the plural the article is always **die**:\n\n- *das Ohr* → **die Ohren**\n- *die Schulter* → **die Schultern**\n- *der Mund* → **die Münder**\n- *der Finger* → **die Finger** (no change)\n- *das Knie* → **die Knie** (no change)\n\nWhen both ears hurt, use **tun**: *Meine Ohren tun weh.* And just like *Kopfschmerzen*, you can say **Ohrenschmerzen** = earache. It's built from the plural, *Ohren*.",
+          "examples": [
+            { "text": "Ich habe zehn Finger.", "translation": "I have ten fingers." },
+            { "text": "Meine Ohren tun weh.", "translation": "My ears hurt." },
+            { "text": "Ich habe Ohrenschmerzen.", "translation": "I have earache." },
+            { "text": "Meine Knie tun weh.", "translation": "My knees hurt." }
+          ]
+        },
+        {
+          "id": "dc1-e10",
+          "type": "MULTIPLE_CHOICE",
+          "instruction": "What's the plural?",
+          "prompt": "der Mund",
+          "promptLanguage": "TARGET",
+          "options": ["die Munde", "die Münder", "die Mündern"],
+          "optionsLanguage": "TARGET",
+          "answerIndex": 1
+        },
+        {
+          "id": "dc1-e11",
+          "type": "CLOZE",
+          "before": "Ich habe zehn",
+          "after": ".",
+          "accepted": ["Finger"],
+          "translation": "I have ten fingers.",
+          "hint": "plural of Finger (it doesn't change)"
+        },
+        {
+          "id": "dc1-e12",
+          "type": "WORD_ORDER",
+          "translation": "My ears hurt and I have a temperature.",
+          "answer": "Meine Ohren tun weh und ich habe Fieber.",
+          "distractors": ["tut", "Ohr"]
+        },
+        {
+          "id": "dc1-e13",
+          "type": "TRANSLATE",
+          "source": "My shoulder hurts.",
+          "sourceLanguage": "BASE",
+          "accepted": ["Meine Schulter tut weh.", "Mir tut die Schulter weh.", "Ich habe Schulterschmerzen."]
+        },
+        {
+          "id": "dc1-e14",
+          "type": "TRANSLATE",
+          "source": "Das Kind hat Ohrenschmerzen.",
+          "sourceLanguage": "TARGET",
+          "accepted": ["The child has earache.", "The child has an earache.", "The child has ear ache.", "The child has an ear ache.", "The child has ear pain.", "The child's ears hurt.", "The child has a sore ear.", "The child has sore ears."]
+        },
+        {
+          "id": "dc1-e15",
+          "type": "LISTEN_TYPE",
+          "text": "Meine Schulter tut sehr weh.",
+          "translation": "My shoulder really hurts."
+        },
+        {
+          "id": "dc1-e16",
+          "type": "SHADOW",
+          "text": "das Gesicht, das Ohr, die Nase, der Mund",
+          "translation": "the face, the ear, the nose, the mouth",
+          "hint": "Gesicht: ge-ZIKHT, with the soft ch. Mund: a short oo, and the d sounds like t."
+        }
+      ]
+    },
+    {
+      "id": "dc2-mir",
+      "title": "Mir ist übel: how you feel",
+      "kind": "LEARN",
+      "introduces": ["schwindlig", "uebel", "verletzt", "gebrochen"],
+      "exercises": [
+        {
+          "id": "dc2-e1",
+          "type": "TEACH",
+          "title": "Mir tut der Kopf weh",
+          "body": "In Unit 13 you heard **Mir tut der Kopf weh**. Now you know *mir* from Unit 16, you can see how it works. Literally it says *To me, the head hurts*:\n\n- the person who feels the pain goes in the **dative**: **mir**\n- the body part is the **subject**, with **der, die** or **das**. No *mein*: *mir* already says whose head it is.\n\nIt means exactly the same as *Mein Kopf tut weh*, and you'll hear it all the time. More than one thing → **tun**: *Mir **tun** die Füße weh.*",
+          "examples": [
+            { "text": "Mir tut der Kopf weh.", "translation": "My head hurts." },
+            { "text": "Mir tut die Schulter weh.", "translation": "My shoulder hurts." },
+            { "text": "Mir tut das Knie weh.", "translation": "My knee hurts." },
+            { "text": "Mir tun die Füße weh.", "translation": "My feet hurt." }
+          ]
+        },
+        {
+          "id": "dc2-e2",
+          "type": "MULTIPLE_CHOICE",
+          "instruction": "Which word fits? Mir tut ___ Hals weh.",
+          "prompt": "My throat hurts.",
+          "promptLanguage": "BASE",
+          "options": ["der", "den", "dem"],
+          "optionsLanguage": "TARGET",
+          "answerIndex": 0
+        },
+        {
+          "id": "dc2-e3",
+          "type": "TEACH",
+          "title": "Tut dir … weh?",
+          "body": "Swap *mir* for any dative pronoun to talk about someone else:\n\n- *Tut **dir** der Rücken weh?* = Does your back hurt?\n- ***Ihm** tut das Bein weh.* = His leg hurts.\n- ***Ihr** tun die Augen weh.* = Her eyes hurt.\n\nThe doctor uses **Ihnen**: *Wo tut es **Ihnen** weh?* = Where does it hurt?",
+          "examples": [
+            { "text": "Tut dir der Rücken weh?", "translation": "Does your back hurt?" },
+            { "text": "Ihm tut das Bein weh.", "translation": "His leg hurts." },
+            { "text": "Ihr tun die Augen weh.", "translation": "Her eyes hurt." },
+            { "text": "Wo tut es Ihnen weh?", "translation": "Where does it hurt? (formal)" }
+          ]
+        },
+        {
+          "id": "dc2-e4",
+          "type": "CLOZE",
+          "before": "Tut",
+          "after": "der Rücken weh, Frau Weber?",
+          "accepted": ["Ihnen"],
+          "translation": "Does your back hurt, Ms Weber?",
+          "hint": "Sie → dative"
+        },
+        {
+          "id": "dc2-e5",
+          "type": "WORD_ORDER",
+          "translation": "My feet hurt.",
+          "answer": "Mir tun die Füße weh.",
+          "distractors": ["tut", "meine"]
+        },
+        {
+          "id": "dc2-e6",
+          "type": "TEACH",
+          "title": "Mir ist schwindlig",
+          "body": "For how you feel **inside**, German uses the same idea: dative + **ist** + an adjective.\n\n- **Mir ist schwindlig.** = I feel dizzy.\n- **Mir ist übel.** = I feel sick (like I might throw up).\n\nThis is also how to say you're cold or warm: **Mir ist kalt.** *Ich bin kalt* sounds like your body is cold to the touch, so don't say it!",
+          "examples": [
+            { "text": "Mir ist schwindlig.", "translation": "I feel dizzy." },
+            { "text": "Mir ist übel.", "translation": "I feel sick." },
+            { "text": "Ist dir kalt?", "translation": "Are you cold?" },
+            { "text": "Ihm ist übel, weil er zu viel gegessen hat.", "translation": "He feels sick because he ate too much." }
+          ]
+        },
+        {
+          "id": "dc2-e7",
+          "type": "MATCH_PAIRS",
+          "pairs": [
+            { "target": "Mir ist übel.", "base": "I feel sick." },
+            { "target": "Mir ist schwindlig.", "base": "I feel dizzy." },
+            { "target": "Mir ist kalt.", "base": "I'm cold." },
+            { "target": "Mir tut der Kopf weh.", "base": "My head hurts." },
+            { "target": "Ist dir warm?", "base": "Are you warm?" }
+          ]
+        },
+        {
+          "id": "dc2-e8",
+          "type": "MULTIPLE_CHOICE",
+          "instruction": "Which is right?",
+          "prompt": "I'm cold.",
+          "promptLanguage": "BASE",
+          "options": ["Ich bin kalt.", "Mir ist kalt.", "Mich ist kalt."],
+          "optionsLanguage": "TARGET",
+          "answerIndex": 1
+        },
+        {
+          "id": "dc2-e9",
+          "type": "CLOZE",
+          "before": "Mein Bruder kann nicht aufstehen.",
+          "after": "ist schwindlig.",
+          "accepted": ["Ihm"],
+          "translation": "My brother can't get up. He feels dizzy.",
+          "hint": "er → dative"
+        },
+        {
+          "id": "dc2-e10",
+          "type": "TEACH",
+          "title": "verletzt and gebrochen",
+          "body": "- **verletzt** = injured, hurt\n- **gebrochen** = broken (a bone)\n\nThese describe you or a body part, so use plain **sein**, no dative:\n\n- *Ich bin verletzt.* = I'm injured.\n- *Mein Arm ist gebrochen.* = My arm is broken.\n\nTo say where, use **am** (an dem): *Er ist **am** Knie verletzt.* For broken machines, Germans say *kaputt*. **gebrochen** is for bones.",
+          "examples": [
+            { "text": "Ist er verletzt?", "translation": "Is he injured?" },
+            { "text": "Er ist am Knie verletzt.", "translation": "He's injured his knee." },
+            { "text": "Mein Arm ist gebrochen.", "translation": "My arm is broken." },
+            { "text": "Ist der Finger gebrochen?", "translation": "Is the finger broken?" }
+          ]
+        },
+        {
+          "id": "dc2-e11",
+          "type": "MULTIPLE_CHOICE",
+          "prompt": "Mein Bein ist gebrochen.",
+          "promptLanguage": "TARGET",
+          "options": ["My leg is injured.", "My leg is broken.", "My leg hurts."],
+          "optionsLanguage": "BASE",
+          "answerIndex": 1
+        },
+        {
+          "id": "dc2-e12",
+          "type": "CLOZE",
+          "before": "Er hat Fußball gespielt. Jetzt ist er am Knie",
+          "after": ".",
+          "accepted": ["verletzt"],
+          "translation": "He played football. Now he has a knee injury.",
+          "hint": "injured"
+        },
+        {
+          "id": "dc2-e13",
+          "type": "TRANSLATE",
+          "source": "I feel sick.",
+          "sourceLanguage": "BASE",
+          "accepted": ["Mir ist übel.", "Mir ist schlecht."]
+        },
+        {
+          "id": "dc2-e14",
+          "type": "TRANSLATE",
+          "source": "Ihm tut der Rücken weh.",
+          "sourceLanguage": "TARGET",
+          "accepted": ["His back hurts.", "His back is hurting.", "His back aches.", "His back is aching.", "His back is sore.", "He has back pain.", "He's got back pain.", "He has a sore back.", "He's got a sore back."]
+        },
+        {
+          "id": "dc2-e15",
+          "type": "LISTEN_TYPE",
+          "text": "Mir ist schwindlig und mir ist übel.",
+          "translation": "I feel dizzy and I feel sick."
+        },
+        {
+          "id": "dc2-e16",
+          "type": "SHADOW",
+          "text": "Mir tut der Kopf weh und mir ist übel.",
+          "translation": "My head hurts and I feel sick.",
+          "hint": "übel: Ü-bel, a long ü (say ee with rounded lips). mir: a long ee, 'meer'."
+        }
+      ]
+    },
+    {
+      "id": "dc3-seit",
+      "title": "Since when? seit",
+      "kind": "LEARN",
+      "introduces": ["seit", "seit-wann", "grippe", "niesen", "gesundheit"],
+      "exercises": [
+        {
+          "id": "dc3-e1",
+          "type": "TEACH",
+          "title": "seit: for, since",
+          "body": "English says *I **have had** a cough **since** Monday*. German keeps it simple: **seit** + the **present tense**.\n\n- *Ich **habe seit** Montag Husten.*\n\nWhy the present? Because the cough is still there now. **seit** covers both English *since* (a starting point) and *for* (a length of time).\n\nDays and *gestern* need no article: *seit Montag, seit gestern*.",
+          "examples": [
+            { "text": "Ich habe seit Montag Husten.", "translation": "I've had a cough since Monday." },
+            { "text": "Ich habe seit gestern Fieber.", "translation": "I've had a temperature since yesterday." },
+            { "text": "Mir ist seit gestern übel.", "translation": "I've been feeling sick since yesterday." }
+          ]
+        },
+        {
+          "id": "dc3-e2",
+          "type": "MULTIPLE_CHOICE",
+          "instruction": "Which is right?",
+          "prompt": "I've had a cough since Monday.",
+          "promptLanguage": "BASE",
+          "options": ["Ich habe seit Montag Husten.", "Ich habe seit Montag Husten gehabt.", "Ich hatte seit Montag Husten."],
+          "optionsLanguage": "TARGET",
+          "answerIndex": 0
+        },
+        {
+          "id": "dc3-e3",
+          "type": "TEACH",
+          "title": "seit einer Woche: seit + dative",
+          "body": "**seit** always takes the **dative**, just like *mit*:\n\n- *der Tag* → seit **einem** Tag\n- *die Woche* → seit **einer** Woche\n- *das Jahr* → seit **einem** Jahr\n\nFor more than one, remember the dative plural from Unit 18: the noun adds **-n** if it can.\n\n- *zwei Tage* → seit zwei Tage**n**\n- *zwei Jahre* → seit zwei Jahre**n**\n- *zwei Wochen* → seit zwei Wochen (already ends in *-n*)",
+          "examples": [
+            { "text": "Ich habe seit einer Woche Kopfschmerzen.", "translation": "I've had a headache for a week." },
+            { "text": "Er hat seit drei Tagen Fieber.", "translation": "He's had a temperature for three days." },
+            { "text": "Ich lerne seit einem Jahr Deutsch.", "translation": "I've been learning German for a year." },
+            { "text": "Wir wohnen seit zwei Jahren in Berlin.", "translation": "We've been living in Berlin for two years." }
+          ]
+        },
+        {
+          "id": "dc3-e4",
+          "type": "CLOZE",
+          "before": "Ich habe seit",
+          "after": "Woche Kopfschmerzen.",
+          "accepted": ["einer"],
+          "translation": "I've had a headache for a week.",
+          "hint": "seit + eine Woche (dative)"
+        },
+        {
+          "id": "dc3-e5",
+          "type": "CLOZE",
+          "before": "Er hat seit drei",
+          "after": "Fieber.",
+          "accepted": ["Tagen"],
+          "translation": "He's had a temperature for three days.",
+          "hint": "der Tag, plural, after seit (dative plural)"
+        },
+        {
+          "id": "dc3-e6",
+          "type": "TEACH",
+          "title": "Seit wann?",
+          "body": "The doctor's favourite question is **Seit wann …?**, literally *since when?* English usually says *How long …?*\n\n- *Seit wann haben Sie die Schmerzen?* = How long have you had the pain?\n\nThe answer can be just the *seit* part: *Seit gestern. Seit einer Woche.*\n\nIt works outside the doctor's too: *Seit wann lernst du Deutsch?*",
+          "examples": [
+            { "text": "Seit wann haben Sie die Schmerzen?", "translation": "How long have you had the pain?" },
+            { "text": "Seit zwei Tagen.", "translation": "For two days." },
+            { "text": "Seit wann lernst du Deutsch?", "translation": "How long have you been learning German?" },
+            { "text": "Seit einem Jahr.", "translation": "For a year." }
+          ]
+        },
+        {
+          "id": "dc3-e7",
+          "type": "WORD_ORDER",
+          "translation": "How long have you had the pain? (formal)",
+          "answer": "Seit wann haben Sie die Schmerzen?",
+          "distractors": ["Wie", "hatten"]
+        },
+        {
+          "id": "dc3-e8",
+          "type": "TEACH",
+          "title": "seit or vor?",
+          "body": "**vor** with a time means **ago**. It takes the dative too, with the same forms: *vor drei Tagen, vor einer Woche*. Unlike English *ago*, it goes **before** the time.\n\n- **seit**: it started in the past and is **still going** → present tense. *Ich **habe seit** drei Tagen Fieber.*\n- **vor**: it happened and is **over** → Perfekt or *war / hatte*. *Ich **hatte vor** drei Tagen Fieber.*",
+          "examples": [
+            { "text": "Ich habe seit drei Tagen Fieber.", "translation": "I've had a temperature for three days.", "hint": "still ill" },
+            { "text": "Ich hatte vor drei Tagen Fieber.", "translation": "I had a temperature three days ago.", "hint": "it's over" },
+            { "text": "Ich war vor einer Woche beim Arzt.", "translation": "I was at the doctor's a week ago." },
+            { "text": "Ich bin vor einem Jahr nach Berlin gekommen.", "translation": "I came to Berlin a year ago." }
+          ]
+        },
+        {
+          "id": "dc3-e9",
+          "type": "MULTIPLE_CHOICE",
+          "instruction": "seit or vor? Ich war ___ zwei Wochen in Spanien.",
+          "prompt": "I was in Spain two weeks ago.",
+          "promptLanguage": "BASE",
+          "options": ["seit", "vor"],
+          "optionsLanguage": "TARGET",
+          "answerIndex": 1
+        },
+        {
+          "id": "dc3-e10",
+          "type": "CLOZE",
+          "before": "Ich wohne",
+          "after": "zwei Jahren in Berlin.",
+          "accepted": ["seit"],
+          "translation": "I've been living in Berlin for two years.",
+          "hint": "still true now: seit or vor?"
+        },
+        {
+          "id": "dc3-e11",
+          "type": "TEACH",
+          "title": "Grippe, niesen, Gesundheit!",
+          "body": "- **die Grippe** = flu. It's stronger than *eine Erkältung* (a cold). Say *Ich habe Grippe*; *Ich habe eine Grippe* and *die Grippe* are fine too.\n- **niesen** = to sneeze. Careful with *du*: the stem already ends in *s*, so just add *-t*: *du **niest***.\n- **Gesundheit!** = Bless you! (literally *health*). Germans say it when someone sneezes. The answer is **Danke!**",
+          "examples": [
+            { "text": "Ich habe seit einer Woche Grippe.", "translation": "I've had flu for a week." },
+            { "text": "Warum niest du so oft?", "translation": "Why are you sneezing so often?" },
+            { "text": "Hatschi! – Gesundheit! – Danke!", "translation": "Atchoo! – Bless you! – Thanks!" }
+          ]
+        },
+        {
+          "id": "dc3-e12",
+          "type": "MATCH_PAIRS",
+          "pairs": [
+            { "target": "die Grippe", "base": "the flu" },
+            { "target": "niesen", "base": "to sneeze" },
+            { "target": "Gesundheit!", "base": "Bless you!" },
+            { "target": "seit gestern", "base": "since yesterday" },
+            { "target": "vor einer Woche", "base": "a week ago" }
+          ]
+        },
+        {
+          "id": "dc3-e13",
+          "type": "TRANSLATE",
+          "source": "I've had flu for a week.",
+          "sourceLanguage": "BASE",
+          "accepted": ["Ich habe seit einer Woche Grippe.", "Ich habe seit einer Woche die Grippe.", "Ich habe seit einer Woche eine Grippe.", "Seit einer Woche habe ich Grippe.", "Seit einer Woche habe ich die Grippe.", "Seit einer Woche habe ich eine Grippe."]
+        },
+        {
+          "id": "dc3-e14",
+          "type": "TRANSLATE",
+          "source": "Seit wann lernst du Deutsch?",
+          "sourceLanguage": "TARGET",
+          "accepted": ["How long have you been learning German?", "Since when have you been learning German?", "How long have you been studying German?", "How long have you learned German?", "How long have you been learning German for?"]
+        },
+        {
+          "id": "dc3-e15",
+          "type": "LISTEN_TYPE",
+          "text": "Ich habe seit zwei Tagen Fieber.",
+          "translation": "I've had a temperature for two days."
+        },
+        {
+          "id": "dc3-e16",
+          "type": "SHADOW",
+          "text": "Seit wann haben Sie die Schmerzen? Seit einer Woche.",
+          "translation": "How long have you had the pain? For a week.",
+          "hint": "seit: zite, the s sounds like z. Schmerzen: SHMAIR-tsen."
+        }
+      ]
+    },
+    {
+      "id": "dc4-praxis",
+      "title": "In the waiting room",
+      "kind": "LEARN",
+      "introduces": ["wartezimmer", "versichertenkarte", "dabeihaben", "allergie", "allergisch", "untersuchen", "untersuchung", "atmen", "tief"],
+      "exercises": [
+        {
+          "id": "dc4-e1",
+          "type": "TEACH",
+          "title": "At reception",
+          "body": "In Germany you show your **Versichertenkarte** (health insurance card) at every appointment. You'll hear:\n\n- **Haben Sie Ihre Versichertenkarte dabei?** = Do you have your insurance card with you? **dabeihaben** (to have on you) is separable: *dabei* goes to the end.\n- Then you wait in **das Wartezimmer** (the waiting room).\n\n**beim Arzt** = at the doctor's. *beim* is short for *bei dem*, like *im* for *in dem*.",
+          "examples": [
+            { "text": "Haben Sie Ihre Versichertenkarte dabei?", "translation": "Do you have your health insurance card with you?" },
+            { "text": "Ja, hier ist sie.", "translation": "Yes, here it is." },
+            { "text": "Gehen Sie bitte ins Wartezimmer.", "translation": "Please go into the waiting room." },
+            { "text": "Ich bin gerade beim Arzt.", "translation": "I'm at the doctor's right now." }
+          ]
+        },
+        {
+          "id": "dc4-e2",
+          "type": "MATCH_PAIRS",
+          "pairs": [
+            { "target": "das Wartezimmer", "base": "the waiting room" },
+            { "target": "die Versichertenkarte", "base": "the health insurance card" },
+            { "target": "die Praxis", "base": "the doctor's practice" },
+            { "target": "der Termin", "base": "the appointment" },
+            { "target": "beim Arzt", "base": "at the doctor's" }
+          ]
+        },
+        {
+          "id": "dc4-e3",
+          "type": "CLOZE",
+          "before": "Haben Sie Ihre Versichertenkarte",
+          "after": "?",
+          "accepted": ["dabei"],
+          "translation": "Do you have your health insurance card with you?",
+          "hint": "dabeihaben is separable"
+        },
+        {
+          "id": "dc4-e4",
+          "type": "MULTIPLE_CHOICE",
+          "instruction": "Which word fits? Gehen Sie bitte ___ Wartezimmer.",
+          "prompt": "Please go into the waiting room.",
+          "promptLanguage": "BASE",
+          "options": ["im", "ins"],
+          "optionsLanguage": "TARGET",
+          "answerIndex": 1
+        },
+        {
+          "id": "dc4-e5",
+          "type": "TEACH",
+          "title": "Allergien",
+          "body": "A question you'll often get, at reception or from the doctor:\n\n- **Haben Sie Allergien?** = Do you have any allergies?\n- **die Allergie** = allergy. Stress the end: *a-lair-GEE*.\n- **allergisch gegen** = allergic to. Learn it as a chunk: German says *against*, not *to*. A *der* word after *gegen* becomes *den*, like an object.",
+          "examples": [
+            { "text": "Haben Sie Allergien?", "translation": "Do you have any allergies?" },
+            { "text": "Ich bin allergisch gegen Penicillin.", "translation": "I'm allergic to penicillin." },
+            { "text": "Mein Sohn ist allergisch gegen Milch.", "translation": "My son is allergic to milk." },
+            { "text": "Nein, ich habe keine Allergien.", "translation": "No, I don't have any allergies." }
+          ]
+        },
+        {
+          "id": "dc4-e6",
+          "type": "MULTIPLE_CHOICE",
+          "instruction": "Which is right?",
+          "prompt": "I'm allergic to penicillin.",
+          "promptLanguage": "BASE",
+          "options": ["Ich habe allergisch gegen Penicillin.", "Ich bin allergisch gegen Penicillin.", "Ich bin Allergie gegen Penicillin."],
+          "optionsLanguage": "TARGET",
+          "answerIndex": 1
+        },
+        {
+          "id": "dc4-e7",
+          "type": "TEACH",
+          "title": "untersuchen: to examine",
+          "body": "- **untersuchen** = to examine. *Ich untersuche Sie jetzt.* = I'll examine you now.\n- **die Untersuchung** = the examination, the check-up. Words ending in **-ung** are always *die*.\n\nIn the Perfekt, **untersuchen** takes no *ge-*, like *besuchen*: *Die Ärztin **hat** mich **untersucht**.*",
+          "examples": [
+            { "text": "Ich untersuche Sie jetzt.", "translation": "I'll examine you now." },
+            { "text": "Die Ärztin hat mein Knie untersucht.", "translation": "The doctor examined my knee." },
+            { "text": "Die Untersuchung dauert nicht lange.", "translation": "The examination doesn't take long." }
+          ]
+        },
+        {
+          "id": "dc4-e8",
+          "type": "CLOZE",
+          "before": "Der Arzt hat mein Knie",
+          "after": ".",
+          "accepted": ["untersucht"],
+          "translation": "The doctor examined my knee.",
+          "hint": "untersuchen, Perfekt: no ge-"
+        },
+        {
+          "id": "dc4-e9",
+          "type": "TEACH",
+          "title": "Atmen Sie tief ein!",
+          "body": "- **atmen** = to breathe. It adds an *e* before some endings, like *arbeiten*: *du atm**e**st, er atm**e**t*.\n- **tief** = deep, deeply\n\nDuring an examination you'll hear two separable verbs:\n\n- **Atmen Sie tief ein!** = Breathe in deeply! (*einatmen*)\n- **Und wieder aus.** = And breathe out again. (*ausatmen*)",
+          "examples": [
+            { "text": "Ich kann nicht gut atmen.", "translation": "I can't breathe properly." },
+            { "text": "Atmen Sie bitte tief ein!", "translation": "Please breathe in deeply!" },
+            { "text": "Und wieder aus.", "translation": "And out again." },
+            { "text": "Er atmet sehr schnell.", "translation": "He's breathing very fast." }
+          ]
+        },
+        {
+          "id": "dc4-e10",
+          "type": "MATCH_PAIRS",
+          "pairs": [
+            { "target": "atmen", "base": "to breathe" },
+            { "target": "einatmen", "base": "to breathe in" },
+            { "target": "ausatmen", "base": "to breathe out" },
+            { "target": "untersuchen", "base": "to examine" },
+            { "target": "die Untersuchung", "base": "the examination" }
+          ]
+        },
+        {
+          "id": "dc4-e11",
+          "type": "MULTIPLE_CHOICE",
+          "instruction": "Which form fits? Das Kind ___ sehr schnell.",
+          "prompt": "The child is breathing very fast.",
+          "promptLanguage": "BASE",
+          "options": ["atmt", "atmet", "atmest"],
+          "optionsLanguage": "TARGET",
+          "answerIndex": 1
+        },
+        {
+          "id": "dc4-e12",
+          "type": "WORD_ORDER",
+          "translation": "Please breathe in deeply! (formal)",
+          "answer": "Atmen Sie bitte tief ein!",
+          "distractors": ["Atmest", "aus"]
+        },
+        {
+          "id": "dc4-e13",
+          "type": "TRANSLATE",
+          "source": "Do you have your health insurance card with you? (formal)",
+          "sourceLanguage": "BASE",
+          "accepted": ["Haben Sie Ihre Versichertenkarte dabei?", "Haben Sie die Versichertenkarte dabei?", "Haben Sie Ihre Versichertenkarte bei sich?"]
+        },
+        {
+          "id": "dc4-e14",
+          "type": "TRANSLATE",
+          "source": "Die Ärztin hat mich untersucht.",
+          "sourceLanguage": "TARGET",
+          "accepted": ["The doctor examined me.", "The doctor has examined me.", "The doctor checked me.", "The doctor checked me over.", "The doctor has checked me over."]
+        },
+        {
+          "id": "dc4-e15",
+          "type": "LISTEN_TYPE",
+          "text": "Haben Sie Ihre Versichertenkarte dabei?",
+          "translation": "Do you have your health insurance card with you?"
+        },
+        {
+          "id": "dc4-e16",
+          "type": "SHADOW",
+          "text": "Ich bin allergisch gegen Penicillin.",
+          "translation": "I'm allergic to penicillin.",
+          "hint": "allergisch: a-LAIR-gish, stress the second syllable. gegen: GAY-gen, both g's are hard."
+        }
+      ]
+    },
+    {
+      "id": "dc5-termin",
+      "title": "The appointment",
+      "kind": "PRACTICE",
+      "introduces": ["hausarzt", "nehmen-sie-platz"],
+      "exercises": [
+        {
+          "id": "dc5-e1",
+          "type": "TEACH",
+          "title": "Your GP",
+          "body": "- **der Hausarzt** / **die Hausärztin** = the GP, the family doctor (literally *house doctor*). In Germany you usually go to your *Hausarzt* first.\n- **Nehmen Sie bitte Platz.** = Please take a seat. A fixed phrase you'll hear at reception and in the doctor's room.\n\nYou can add where: *Nehmen Sie bitte **im Wartezimmer** Platz.*",
+          "examples": [
+            { "text": "Mein Hausarzt ist sehr nett.", "translation": "My GP is very nice." },
+            { "text": "Ich habe einen Termin bei meiner Hausärztin.", "translation": "I have an appointment with my GP." },
+            { "text": "Nehmen Sie bitte im Wartezimmer Platz.", "translation": "Please take a seat in the waiting room." }
+          ]
+        },
+        {
+          "id": "dc5-e2",
+          "type": "TEACH",
+          "title": "Beim Arzt",
+          "body": "Lena feels terrible and goes to her GP, Dr Wagner. Read along, and tap each line to hear it.",
+          "examples": [
+            { "text": "Guten Morgen! Haben Sie einen Termin?", "translation": "Receptionist: Good morning! Do you have an appointment?" },
+            { "text": "Ja, um neun Uhr. Mein Name ist Lena Fischer.", "translation": "Lena: Yes, at nine o'clock. My name is Lena Fischer." },
+            { "text": "Haben Sie Ihre Versichertenkarte dabei?", "translation": "Receptionist: Do you have your health insurance card with you?" },
+            { "text": "Ja, hier ist sie.", "translation": "Lena: Yes, here it is." },
+            { "text": "Danke. Nehmen Sie bitte im Wartezimmer Platz.", "translation": "Receptionist: Thank you. Please take a seat in the waiting room." },
+            { "text": "Guten Tag, Frau Fischer. Was fehlt Ihnen?", "translation": "Doctor: Hello, Ms Fischer. What's the matter?" },
+            { "text": "Mir ist seit drei Tagen schwindlig, und mir tun die Ohren weh.", "translation": "Lena: I've been feeling dizzy for three days, and my ears hurt." },
+            { "text": "Haben Sie auch Fieber?", "translation": "Doctor: Do you have a temperature too?" },
+            { "text": "Ja, seit gestern. Und ich niese sehr oft.", "translation": "Lena: Yes, since yesterday. And I'm sneezing a lot." },
+            { "text": "Haben Sie Allergien?", "translation": "Doctor: Do you have any allergies?" },
+            { "text": "Ja, ich bin allergisch gegen Penicillin.", "translation": "Lena: Yes, I'm allergic to penicillin." },
+            { "text": "Gut, dass Sie das sagen. Ich untersuche Sie jetzt. Atmen Sie bitte tief ein … und wieder aus.", "translation": "Doctor: It's good that you said so. I'll examine you now. Please breathe in deeply … and out again." },
+            { "text": "Ihr Herz ist gesund, aber Ihr Hals ist sehr rot. Sie haben eine Grippe.", "translation": "Doctor: Your heart is healthy, but your throat is very red. You have flu." },
+            { "text": "Was soll ich machen?", "translation": "Lena: What should I do?" },
+            { "text": "Bleiben Sie eine Woche zu Hause und trinken Sie viel Wasser. Hier ist ein Rezept. Das Medikament hat kein Penicillin.", "translation": "Doctor: Stay at home for a week and drink lots of water. Here's a prescription. The medicine has no penicillin in it." },
+            { "text": "Vielen Dank!", "translation": "Lena: Thank you very much!" },
+            { "text": "Gute Besserung, Frau Fischer!", "translation": "Doctor: Get well soon, Ms Fischer!" }
+          ]
+        },
+        {
+          "id": "dc5-e3",
+          "type": "MULTIPLE_CHOICE",
+          "instruction": "From the visit: how long has Lena been feeling dizzy?",
+          "prompt": "Seit wann ist ihr schwindlig?",
+          "promptLanguage": "TARGET",
+          "options": ["since yesterday", "for three days", "for a week"],
+          "optionsLanguage": "BASE",
+          "answerIndex": 1
+        },
+        {
+          "id": "dc5-e4",
+          "type": "MULTIPLE_CHOICE",
+          "instruction": "From the visit: what is Lena allergic to?",
+          "prompt": "Lena ist allergisch gegen …",
+          "promptLanguage": "TARGET",
+          "options": ["milk", "penicillin", "apples"],
+          "optionsLanguage": "BASE",
+          "answerIndex": 1
+        },
+        {
+          "id": "dc5-e5",
+          "type": "MULTIPLE_CHOICE",
+          "instruction": "From the visit: what should Lena do?",
+          "prompt": "Was soll Lena machen?",
+          "promptLanguage": "TARGET",
+          "options": ["go to hospital", "take penicillin for a week", "stay at home for a week and drink lots of water"],
+          "optionsLanguage": "BASE",
+          "answerIndex": 2
+        },
+        {
+          "id": "dc5-e6",
+          "type": "MATCH_PAIRS",
+          "pairs": [
+            { "target": "Nehmen Sie bitte Platz.", "base": "Please take a seat." },
+            { "target": "Haben Sie einen Termin?", "base": "Do you have an appointment?" },
+            { "target": "Seit wann?", "base": "Since when?" },
+            { "target": "Atmen Sie tief ein!", "base": "Breathe in deeply!" },
+            { "target": "Gesundheit!", "base": "Bless you!" }
+          ]
+        },
+        {
+          "id": "dc5-e7",
+          "type": "CLOZE",
+          "before": "Mir ist seit drei Tagen",
+          "after": ".",
+          "accepted": ["schwindlig"],
+          "translation": "I've been feeling dizzy for three days.",
+          "hint": "dizzy"
+        },
+        {
+          "id": "dc5-e8",
+          "type": "TEACH",
+          "title": "Die Ärztin sagt, dass …",
+          "body": "That evening, Lena's friend Jonas calls. To pass on what the doctor said, use **dass** with **sollen**. Like in Unit 19, the modal verb goes to the **very end**:\n\n- *Bleiben Sie zu Hause!* → *Die Ärztin sagt, dass ich zu Hause bleiben **soll**.*\n\nAnd for reasons, **weil** works the same way: *…, weil ich Grippe **habe**.*",
+          "examples": [
+            { "text": "Hallo Lena! Wie war es beim Arzt?", "translation": "Jonas: Hi Lena! How was it at the doctor's?" },
+            { "text": "Ich habe Grippe. Die Ärztin sagt, dass ich eine Woche zu Hause bleiben soll.", "translation": "Lena: I've got flu. The doctor says I should stay at home for a week." },
+            { "text": "Oh nein! Dann kannst du am Samstag nicht zur Party kommen?", "translation": "Jonas: Oh no! So you can't come to the party on Saturday?" },
+            { "text": "Nein, leider nicht, weil ich so krank bin. Sie sagt auch, dass ich viel Wasser trinken soll.", "translation": "Lena: No, unfortunately not, because I'm so ill. She also says I should drink lots of water." },
+            { "text": "Gute Besserung!", "translation": "Jonas: Get well soon!" }
+          ]
+        },
+        {
+          "id": "dc5-e9",
+          "type": "MULTIPLE_CHOICE",
+          "instruction": "Which is right?",
+          "prompt": "The doctor says I should drink lots of water.",
+          "promptLanguage": "BASE",
+          "options": ["Die Ärztin sagt, dass ich soll viel Wasser trinken.", "Die Ärztin sagt, dass soll ich viel Wasser trinken.", "Die Ärztin sagt, dass ich viel Wasser trinken soll."],
+          "optionsLanguage": "TARGET",
+          "answerIndex": 2
+        },
+        {
+          "id": "dc5-e10",
+          "type": "WORD_ORDER",
+          "translation": "I can't come because I've had flu for a week.",
+          "answer": "Ich kann nicht kommen, weil ich seit einer Woche Grippe habe.",
+          "distractors": ["hatte", "einem"]
+        },
+        {
+          "id": "dc5-e11",
+          "type": "LISTEN_CHOOSE",
+          "instruction": "Still ill, or over? Which do you hear?",
+          "options": ["Ich habe seit drei Tagen Fieber.", "Ich hatte vor drei Tagen Fieber."],
+          "answerIndex": 0
+        },
+        {
+          "id": "dc5-e12",
+          "type": "TRANSLATE",
+          "source": "The doctor says that I should stay at home. (a female doctor)",
+          "sourceLanguage": "BASE",
+          "accepted": ["Die Ärztin sagt, dass ich zu Hause bleiben soll.", "Die Ärztin sagt dass ich zu Hause bleiben soll.", "Die Ärztin sagt, ich soll zu Hause bleiben.", "Die Ärztin sagt ich soll zu Hause bleiben."]
+        },
+        {
+          "id": "dc5-e13",
+          "type": "TRANSLATE",
+          "source": "Mir ist seit gestern übel.",
+          "sourceLanguage": "TARGET",
+          "accepted": ["I've been feeling sick since yesterday.", "I have been feeling sick since yesterday.", "I've felt sick since yesterday.", "I have felt sick since yesterday.", "I've been feeling nauseous since yesterday.", "I have been feeling nauseous since yesterday.", "I've felt nauseous since yesterday.", "I have felt nauseous since yesterday.", "I've been feeling queasy since yesterday.", "Since yesterday I've been feeling sick.", "Since yesterday I have felt sick."]
+        },
+        {
+          "id": "dc5-e14",
+          "type": "TRANSLATE",
+          "source": "Please take a seat in the waiting room. (formal)",
+          "sourceLanguage": "BASE",
+          "accepted": ["Nehmen Sie bitte im Wartezimmer Platz.", "Bitte nehmen Sie im Wartezimmer Platz.", "Nehmen Sie im Wartezimmer bitte Platz.", "Nehmen Sie bitte Platz im Wartezimmer.", "Bitte nehmen Sie Platz im Wartezimmer."]
+        },
+        {
+          "id": "dc5-e15",
+          "type": "LISTEN_TYPE",
+          "text": "Seit wann haben Sie Fieber?",
+          "translation": "How long have you had a temperature?"
+        },
+        {
+          "id": "dc5-e16",
+          "type": "SHADOW",
+          "text": "Die Ärztin sagt, dass ich eine Woche zu Hause bleiben soll.",
+          "translation": "The doctor says I should stay at home for a week.",
+          "hint": "Ärztin: AIRTS-tin. Pause at the comma, then let your voice fall on soll at the very end."
+        }
+      ]
+    }
+  ]
+}
