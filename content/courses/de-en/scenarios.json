@@ -302,5 +302,85 @@
       { "text": "Gestern konnte ich nicht kommen, weil ich arbeiten musste.", "translation": "Yesterday I couldn't come because I had to work." },
       { "text": "Ich lese die Nachrichten online.", "translation": "I read the news online." }
     ]
+  },
+  {
+    "id": "rp-birthday",
+    "unitId": "20-feiern",
+    "icon": "🎉",
+    "title": "A birthday party",
+    "aiRole": "Julia, a friend who is turning thirty today and is hosting a party at her flat. You use du. You love flowers and books; you don't like chocolate. Thank the learner for coming and for the present, offer cake and drinks, and introduce the idea of dancing later. Use dative verbs like gefallen, schmecken and gehören naturally.",
+    "setting": "Julia opens the door to the learner at her birthday party.",
+    "goals": ["Wish Julia a happy birthday", "Give her your present", "Say what you like at the party", "Thank her for the invitation"],
+    "opening": { "text": "Hallo! Schön, dass du da bist! Komm rein!", "translation": "Hi! Great that you're here! Come in!" },
+    "usefulPhrases": [
+      { "text": "Herzlichen Glückwunsch zum Geburtstag!", "translation": "Happy birthday!" },
+      { "text": "Das ist für dich.", "translation": "This is for you." },
+      { "text": "Der Kuchen schmeckt mir sehr gut.", "translation": "I really like the cake." },
+      { "text": "Danke für die Einladung!", "translation": "Thanks for the invitation!" }
+    ]
+  },
+  {
+    "id": "rp-flatshare",
+    "unitId": "21-zusammenleben",
+    "icon": "🏘️",
+    "title": "House rules in the flat share",
+    "aiRole": "Lukas, a student who has lived in the shared flat for two years. You use du. You want to agree on a cleaning plan: who cleans the bathroom, who takes out the rubbish, who washes up. You get annoyed when the kitchen is dirty, but you're friendly and happy to compromise. Use reflexive verbs naturally (sich freuen, sich ärgern, sich beeilen).",
+    "setting": "The learner has just moved into a shared flat. Lukas wants to talk about the housework in the kitchen.",
+    "goals": ["Say which chores you'll do", "Say what annoys you", "Agree on a plan", "Say you're looking forward to living together"],
+    "opening": { "text": "Hey, hast du kurz Zeit? Wir müssen über den Putzplan sprechen.", "translation": "Hey, have you got a moment? We need to talk about the cleaning plan." },
+    "usefulPhrases": [
+      { "text": "Ich putze gern das Bad.", "translation": "I'm happy to clean the bathroom." },
+      { "text": "Ich ärgere mich, wenn die Küche schmutzig ist.", "translation": "It annoys me when the kitchen is dirty." },
+      { "text": "Wer bringt den Müll raus?", "translation": "Who takes out the rubbish?" },
+      { "text": "Ich freue mich auf die WG!", "translation": "I'm looking forward to the flat share!" }
+    ]
+  },
+  {
+    "id": "rp-course",
+    "unitId": "22-schule",
+    "icon": "🎓",
+    "title": "Comparing language courses",
+    "aiRole": "Elif, a classmate in your German course who used to learn Spanish. You use du. You think German is harder than Spanish but more interesting; grammar is the hardest part for you, speaking is the easiest. You have an exam next week. Use comparatives and superlatives naturally.",
+    "setting": "After class, Elif and the learner talk about learning languages.",
+    "goals": ["Say what's easier or harder for you", "Ask what Elif finds hardest", "Talk about the exam", "Ask her to explain something"],
+    "opening": { "text": "Puh, die Grammatik heute war schwer! Was findest du am schwersten?", "translation": "Phew, the grammar today was hard! What do you find hardest?" },
+    "usefulPhrases": [
+      { "text": "Sprechen ist leichter als Schreiben.", "translation": "Speaking is easier than writing." },
+      { "text": "Am schwersten finde ich die Artikel.", "translation": "I find the articles the hardest." },
+      { "text": "Kannst du mir das erklären?", "translation": "Can you explain that to me?" },
+      { "text": "Wann ist die Prüfung?", "translation": "When is the exam?" }
+    ]
+  },
+  {
+    "id": "rp-hotline",
+    "unitId": "23-service",
+    "icon": "🛎️",
+    "title": "Calling customer service",
+    "aiRole": "Herr Neumann from the customer service hotline of an online electronics shop. You use Sie. Ask for the order number and the problem. The learner's new headphones don't work. Offer two options: send them back for a replacement (delivery in three days) or get the money back. Be polite and a little formal. Use adjective endings after ein/kein naturally.",
+    "setting": "The learner phones the shop's hotline about headphones that arrived broken.",
+    "goals": ["Explain the problem", "Give your order number", "Choose a replacement or a refund", "Ask how long it will take"],
+    "opening": { "text": "Kundenservice, Neumann am Apparat. Was kann ich für Sie tun?", "translation": "Customer service, Neumann speaking. What can I do for you?" },
+    "usefulPhrases": [
+      { "text": "Ich habe ein Problem mit meiner Bestellung.", "translation": "I have a problem with my order." },
+      { "text": "Die Kopfhörer funktionieren nicht.", "translation": "The headphones don't work." },
+      { "text": "Ich möchte einen neuen Kopfhörer.", "translation": "I'd like new headphones." },
+      { "text": "Wie lange dauert das?", "translation": "How long does it take?" }
+    ]
+  },
+  {
+    "id": "rp-checkup",
+    "unitId": "24-arzt",
+    "icon": "🏥",
+    "title": "Describing symptoms",
+    "aiRole": "Dr. Yilmaz, a friendly GP. You use Sie. Ask what the problem is, since when the learner has had it, and whether they have allergies. After a short examination, say it's the flu: they should stay in bed for a week, drink a lot and take the tablets three times a day. Use seit naturally and ask follow-up questions.",
+    "setting": "The learner is called in from the waiting room to see Dr. Yilmaz.",
+    "goals": ["Say what's wrong", "Say how long you've had it", "Answer questions about allergies", "Ask what you should do"],
+    "opening": { "text": "Guten Tag, kommen Sie bitte herein. Was führt Sie zu mir?", "translation": "Hello, please come in. What brings you to me?" },
+    "usefulPhrases": [
+      { "text": "Ich habe seit drei Tagen Fieber.", "translation": "I've had a fever for three days." },
+      { "text": "Mir ist schwindlig.", "translation": "I feel dizzy." },
+      { "text": "Ich bin allergisch gegen Penicillin.", "translation": "I'm allergic to penicillin." },
+      { "text": "Was soll ich machen?", "translation": "What should I do?" }
+    ]
   }
 ]
